@@ -15,13 +15,15 @@ changed:
 A date is stale when the data it describes changed in a later commit: the page
 then dates data that changed after the date. For a ledger the comparison ignores
 commits that only rewrite the date line, so correcting a date cannot make the
-guard fail on itself. The guard reads git history, so it
-skips in a shallow clone (a workflow checkout at depth 1 makes every path's last
+guard fail on itself. Byte-identical ledgers at the imported root use
+their archived data-change dates. Later edits use ordinary Git history.
+The guard skips in a shallow clone (a workflow checkout at depth 1 makes every path's last
 commit the checkout itself, and the comparison would be noise). Set
 ``CHECK_DATES_LEDGER_DIR`` to a copy of ``docs/numbers`` to run the ledger scan
 against a copy; that is how the guard was shown to fail.
 """
 
+import hashlib
 import json
 import os
 import re
@@ -30,6 +32,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
+
+from tools import ledger_history
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER_DIR = Path(os.environ.get("CHECK_DATES_LEDGER_DIR") or (ROOT / "docs" / "numbers"))
@@ -55,52 +59,8 @@ def last_commit_date(path):
     return git("log", "-1", "--format=%cs", "--", path).strip()
 
 
-def _json_without_checked_on(text):
-    data = json.loads(text)
-    if isinstance(data, dict):
-        data.pop("checked_on", None)
-    return data
-
-
-def _file_at(revision, path):
-    result = subprocess.run(
-        ["git", "show", revision + ":" + path],
-        cwd=str(ROOT), capture_output=True, text=True, check=False,
-    )
-    if result.returncode != 0:
-        return None
-    return result.stdout
-
-
 def last_data_change(path):
-    """Return the date of the newest commit that changed the data of a ledger.
-
-    Each revision is compared with its parent after parsing the JSON and
-    removing the top-level ``checked_on`` key. Key order, whitespace and a
-    checked_on-only commit therefore do not count. A commit that makes the
-    parsed object differ counts; the first commit of a file counts as a data
-    change. Commits with a missing or invalid file are ignored.
-    """
-
-    for line in git("log", "--format=%H %cs", "--", path).splitlines():
-        revision, date = line.split()
-        current_text = _file_at(revision, path)
-        if current_text is None:
-            continue
-        try:
-            current = _json_without_checked_on(current_text)
-        except (ValueError, TypeError):
-            continue
-        parent_text = _file_at(revision + "^", path)
-        if parent_text is None:
-            return date
-        try:
-            parent = _json_without_checked_on(parent_text)
-        except (ValueError, TypeError):
-            continue
-        if parent != current:
-            return date
-    return ""
+    return ledger_history.last_change(ROOT, path)
 
 
 def is_stale(dated, file_date):
@@ -149,6 +109,35 @@ class DateRuleTest(unittest.TestCase):
 
     def test_a_missing_commit_date_is_not_stale(self):
         self.assertFalse(is_stale("2026-12-09", ""))
+
+
+class ImportTest(unittest.TestCase):
+    def test_only_an_exact_import_can_use_the_archived_date(self):
+        raw = b'{"value":1}'
+        path = "sample.json"
+        baseline = {
+            "root": ledger_history.IMPORT,
+            "tree": ledger_history.IMPORT_TREE,
+            "ledgers": {path: {
+                "sha256": hashlib.sha256(raw).hexdigest(),
+                "last_data_change": "2026-12-11",
+            }},
+        }
+        recorded = ledger_history.imported_date(path, raw, "2026-12-24", baseline)
+        self.assertEqual(recorded, "2026-12-11")
+        self.assertTrue(is_stale("2026-12-10", recorded))
+        with self.assertRaisesRegex(ValueError, "digest mismatch"):
+            ledger_history.imported_date(path, raw + b" ", "2026-12-24", baseline)
+        self.assertEqual(ledger_history.imported_date(
+            "other.json", raw, "2026-12-24", baseline), "2026-12-24")
+
+    def test_later_data_edit_wins_over_the_import(self):
+        history = f"child 2026-12-25 {ledger_history.IMPORT}\n{ledger_history.IMPORT} 2026-12-24"
+        with mock.patch.object(ledger_history, "git", side_effect=[
+            history.encode(), b"child entry", b'{"value":2}',
+            b"parent entry", b'{"value":1}',
+        ]):
+            self.assertEqual(last_data_change("docs/numbers/bib.json"), "2026-12-25")
 
 
 class LastDataChangeTest(unittest.TestCase):

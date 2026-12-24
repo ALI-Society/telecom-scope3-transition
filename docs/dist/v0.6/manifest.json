@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-21T14:38:29+00:00",
+  "generated_at": "2026-12-24T13:20:26+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
   "chunk_count": 339,
-  "bibliography_keys": 93,
+  "bibliography_keys": 95,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -337,9 +337,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1009,
-      "tokens_est": 1342,
-      "sha256": "245ad44f9e85167c7c5b0feab8347e2228d06d39130c017a70fd73e27fcaef37"
+      "words": 1011,
+      "tokens_est": 1344,
+      "sha256": "517cfd52679dc38efa922fae835e985306d91bea74ea3de7c95a772ea9e4f88d"
     },
     {
       "id": "S3-TEL-07",
@@ -421,9 +421,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
-      "words": 969,
-      "tokens_est": 1287,
-      "sha256": "a06791a1885f40ec5ade764774e9b61924864abc9f40d82a8232080f6582e9e2"
+      "words": 1087,
+      "tokens_est": 1444,
+      "sha256": "3f1068d863835e1cca0265db5b28e786d4207e20a8847a190f8ce0e0ce7ce495"
     },
     {
       "id": "S3-TEL-09",
@@ -912,9 +912,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1574,
-      "tokens_est": 2093,
-      "sha256": "6a952856f6fb2e566c489e2277cfe52c361f31ca10379a105bedac238c3b205a"
+      "words": 1582,
+      "tokens_est": 2104,
+      "sha256": "bae4f169ffa2a549a346f280b1f11eb8bbb245fb6d794afff37a00c57e730e35"
     },
     {
       "id": "S3-TEL-20",
@@ -970,7 +970,7 @@
       "chunks": 20,
       "words": 1286,
       "tokens_est": 1710,
-      "sha256": "3a706405ac48610023b74dd97e669d7544a61f21c3b684c8a41875ea6513f7b3"
+      "sha256": "7ee19354edea7fa483aa042a56f828d164e4902e4ffb1a5ab7a96e72b24cc033"
     },
     {
       "id": "S3-TEL-21",
@@ -1006,9 +1006,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 11,
-      "words": 895,
-      "tokens_est": 1190,
-      "sha256": "5b7a557865e8dc293f17df4ff03e8541f529db4fa637e14d993214a7c28234fe"
+      "words": 897,
+      "tokens_est": 1193,
+      "sha256": "b6e2534ae7fe23020b18bdeddf28f17ed83584b4a82b589c39c43b1c4b61188f"
     },
     {
       "id": "S3-TEL-22",
@@ -1049,6 +1049,7 @@
       "key_sources": [
         "CSRD-2022-2464",
         "CSRD-2026-470",
+        "EU-ACCT-2013-34-2026",
         "ESRS-2023-2772",
         "ESRS-2026-1563",
         "ESRS-VC-2026-1560",
@@ -1058,9 +1059,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 4312,
-      "tokens_est": 5736,
-      "sha256": "f4392dfed22e302bd2d092270c730ff36ee4e21a320e73a26d2572233dbbb80c"
+      "words": 4501,
+      "tokens_est": 5988,
+      "sha256": "8206938919531a2759426214f18c6635cc073fe744b8a1abccd062731aa50bdb"
     },
     {
       "id": "S3-TEL-23",
@@ -1147,6 +1148,7 @@
         "IEA-ENERGY-AI",
         "IEA-KEY-AI-2026",
         "EU-DC-2024",
+        "EU-DC-RATING-2026",
         "ISO-IEC-30134-2",
         "ESRS-2026-1563",
         "GHGP-S2",
@@ -1154,9 +1156,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 2249,
-      "tokens_est": 2989,
-      "sha256": "cc50c4a41bbfcf845ded8e07e40d1491a125fab9828c2099dd09ca6dececd7a1"
+      "words": 2394,
+      "tokens_est": 3182,
+      "sha256": "62b195f8de7752a735915ce325f5e26d6346b5d98c16861f7ff3450465e54bac"
     },
     {
       "id": "S3-TEL-REF-01",
@@ -1216,7 +1218,7 @@
       "chunks": 22,
       "words": 5798,
       "tokens_est": 7712,
-      "sha256": "d09a1b4b370b82f47cb1a91dfbb33f292619bd5c9c684431f33f2ff05cfdbf86"
+      "sha256": "4772378b523c3ce3e7ed99f703c8231b02fdb3f2d2b56b70bec3d0820a77f489"
     },
     {
       "id": "S3-TEL-REF-04",

@@ -3,7 +3,7 @@
   "schema_version": "1.3",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "d09a1b4b370b82f47cb1a91dfbb33f292619bd5c9c684431f33f2ff05cfdbf86"
+    "sha256": "4772378b523c3ce3e7ed99f703c8231b02fdb3f2d2b56b70bec3d0820a77f489"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
@@ -11,7 +11,7 @@
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "f2ae93c0e4a384ad3265d9d9392e1990da3d163aeb8a4b5e5af15e737e03ec43"
+    "sha256": "bd3a6be3a95a3c5ca244810f16e968f7b4c944250e5c3e52ac6bcc27fea17d27"
   },
   "csv": {
     "path": "dist/tables.csv",

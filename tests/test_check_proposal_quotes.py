@@ -158,6 +158,14 @@ class CheckerCliTest(unittest.TestCase):
         self.assertIn("Found on another page: 1", out)
         self.assertEqual(rc, 1, out)
 
+    def test_each_separately_labelled_quote_must_match(self):
+        passage = "GHGP-S2 p. 5: `First passage.` GHGP-S2 p. 5: `Second passage.`"
+        rc, out = self.run_sheet("Second passage. First passage.", passage)
+        self.assertEqual(rc, 0, out)
+        rc, out = self.run_sheet("First passage.", passage)
+        self.assertEqual(rc, 1, out)
+        self.assertIn("Not found: 1", out)
+
     def test_empty_or_truncated_sheet_cannot_pass(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "sheet.md"

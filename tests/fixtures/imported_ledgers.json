@@ -1,0 +1,82 @@
+{
+  "ledgers": {
+    "docs/numbers/bib.json": {
+      "last_data_change": "2026-12-21",
+      "sha256": "5a875c6eadbb1133162b38671411d9a85ba4f59f40db2ab6f8d601548d2f2975"
+    },
+    "docs/numbers/calculation-recipes.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "40c270602adc6903b9b306231749e494f467028b377f0d0381af2e6910b2bf87"
+    },
+    "docs/numbers/cat1.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "ea3a40dc38e2620afb83df6ad5502ced03566328695f7772fd893c47d8b0d56d"
+    },
+    "docs/numbers/cat11.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "348d7b944fc914f08d4106ae6401cb2bf18811e756889b47ee1e7a648109ac62"
+    },
+    "docs/numbers/cat2.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "f24cb5fea79590112ec57499aade7dab20e4454ec603ba4520449063b8bf3cb6"
+    },
+    "docs/numbers/cat3.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "88158e3958ca08921186baa9fcbd07242503e151261e4eefe1f6c7353372427e"
+    },
+    "docs/numbers/company-data-cards.json": {
+      "last_data_change": "2026-12-21",
+      "sha256": "e269bd35fe13dd1cebc743df5cb6e5be85b3b7ad3a68d936b209d598c06ec632"
+    },
+    "docs/numbers/data-centres.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "d0d99cf7f56baa98e955be501766593f99785048655b1710b726e3a8648fc57d"
+    },
+    "docs/numbers/dn09.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "59eaf4429faae4bda71c495cf37d9880800cc6b6027cdffd985b3dd10a1a679f"
+    },
+    "docs/numbers/emission-factors.json": {
+      "last_data_change": "2026-12-10",
+      "sha256": "1d0794bc630b9a0926beb07529fa8637856cf8a90316e22c991467a350075698"
+    },
+    "docs/numbers/en21.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "57f5f495ad7cd9d9eda9a90eb07b232a7589f550c19e1b33f97fc05df993ba23"
+    },
+    "docs/numbers/es22.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "c6c0d5fea94ac1479303f645c251b14adde24f63b332192f673cb9d46a02d340"
+    },
+    "docs/numbers/esrs-e1-1.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "d1eef80e31a645ae04fd918fde01ffee604720695a74128b65dcc394550e1e8f"
+    },
+    "docs/numbers/in11.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "e6ecbdde70126c79783909c62567dd474ea76e978a1a9824856f708b62640265"
+    },
+    "docs/numbers/net12.json": {
+      "last_data_change": "2026-12-10",
+      "sha256": "ce4d14d25aa4099cabf90e375acb21e24b799646459ffe5562c8dc233c3ea547"
+    },
+    "docs/numbers/renewables.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "9dfb22c08ff250b03aa94814120faf5bc7bdf3ea05605e6fb72144afb3fc570c"
+    },
+    "docs/numbers/scope3-totals.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "d7c465da1b619831bb742f343fe2ff6dcc0fee58ef9ad7ad13d5087692a58887"
+    },
+    "docs/numbers/substitutions.json": {
+      "last_data_change": "2026-12-09",
+      "sha256": "95715ea20ef4d6c9277bd72c7e1d3084bd4aef7b6901884857da304b9f643b0e"
+    },
+    "docs/numbers/verification.json": {
+      "last_data_change": "2026-12-11",
+      "sha256": "42d178ec5a9d31574bd23ad937dd973ef69de16e3cc0cbd60dfb13ffa97fddf4"
+    }
+  },
+  "root": "f6f18b8034b5d57c144a2bee73ae648442579be5",
+  "tree": "25b734855cbf406e6c46b64f0d889086612a5d88"
+}

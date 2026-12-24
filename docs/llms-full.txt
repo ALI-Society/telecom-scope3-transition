@@ -874,7 +874,7 @@ Supplier data for radio and data-centre equipment, average factors for civil wor
 
 ## Sharing, transfers and leases
 
-- **Shared sites.** Allocate the embodied emissions of shared infrastructure according to the sharing agreement. ITU-T Supplement 64 describes allocation by ownership and control: under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally. `[ITU-SUP64, §10]`
+- **Shared sites.** Allocate the embodied emissions of shared infrastructure according to the sharing agreement. ITU-T Supplement 64 describes allocation by ownership and control: under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally. `[ITU-SUP64, §8.2, p. 9]`
 - **Acquired assets.** A used asset bought from another operator is a capital good acquired in the year, even if another company counted its manufacture earlier. Double counting across companies is inherent in value-chain accounting.
 - **Finance leases.** If the company capitalises the asset, treat it as a capital good and disclose the treatment. If it is an operating lease, the asset is likely Category 8 for the lessee.
 - **Decommissioning and transfers out.** Removing an asset does not create a negative Category 2 entry. Report disposals in Category 5 or 12 as appropriate.
@@ -1091,7 +1091,7 @@ Treatment routes: recycling, composting, incineration with or without energy rec
 
 **Definition.** Transportation of employees for business-related activities in vehicles owned or operated by third parties, such as aircraft, trains, buses and cars. `[GHGP-S3, §5.5, Categories 4-8]`
 
-**Telecom relevance.** Low. Air travel usually dominates. Company-owned or leased vehicles are Scope 1, not Category 6.
+**Telecom relevance.** Low. Air travel usually dominates. Company-owned vehicles are Scope 1. A leased vehicle is not Category 6 either: its category depends on the lease type and on the consolidation approach. Under the equity share or financial control approach a finance or capital lease is Scope 1 for fuel combustion and Scope 2 for purchased electricity, while an operating lease is Category 8 (upstream leased assets). Under the operational control approach a leased asset the company controls is Scope 1 and Scope 2, and a company that can demonstrate it does not have operational control over an asset held under an operating lease may report it as Category 8 if the decision is disclosed and justified in the public report. `[GHGP-S3, §5.5, Category 8; Appendix A, Table A.1]`
 
 **Methods.**
 
@@ -1142,7 +1142,7 @@ For a tower lease, the split matters:
 | Shared site, operator-operated | Operator, allocated share | Scope 1-2 for its share |
 | Shared site, TowerCo-operated | TowerCo | Category 8 for the leased share |
 
-ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64, §10]`
+ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64, §8.2, p. 9; Table 8-3, p. 11]`
 
 **Contract clause.** State in the lease who measures, who reports and how the share is calculated. Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`
 
@@ -2490,7 +2490,7 @@ The ITU-T Scope 3 guidance for telecommunication operators sits under that recom
 
 ## Life cycle assessment of goods, networks and services
 
-A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, cl. 7.2-7.3, p. 19]`
+A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, cl. 6.1, p. 13; cl. 7.2.3, pp. 23-24; cl. 7.3.3.9, p. 46]`
 
 An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, Introduction, p. viii]`
 
@@ -2626,7 +2626,6 @@ market-based   = sum over instruments (kWh x instrument factor)
 
 Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
-
 Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
@@ -2637,7 +2636,6 @@ Category 3  = litres x well-to-tank factor
 ```
 
 Combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, "Fuels" and "WTT- fuels"]` Multiply the metered litres by each factor for its own scope.
-
 
 ## Recipe 3: electricity well-to-tank and T&D losses (Category 3)
 
@@ -2656,7 +2654,6 @@ If the electricity factor you used already includes losses, do not add the T&D l
 emissions = units purchased x cradle-to-gate footprint per unit
 ```
 
-
 Check that the footprint's functional unit is one unit as purchased, and that the boundary is cradle-to-gate.
 
 ## Recipe 5: purchased services with a spend factor (Category 1)
@@ -2665,7 +2662,6 @@ Check that the footprint's functional unit is one unit as purchased, and that th
 emissions = spend x EEIO factor
 ```
 
-
 Spend factors are sector averages. Use them for screening and for small categories.
 
 ## Recipe 6: network build (Category 2)
@@ -2673,7 +2669,6 @@ Spend factors are sector averages. Use them for screening and for small categori
 ```text
 emissions = sum over asset types (quantity x cradle-to-gate factor)
 ```
-
 
 Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3, §5.5, Category 2]`
 
@@ -2711,7 +2706,6 @@ If you apply a radiative forcing multiplier, state it and keep it consistent acr
 emissions = sum over modes (passenger-km x mode factor)
 ```
 
-
 Use a survey where possible. Company cars belong in Scope 1, not here.
 
 ## Recipe 11: leased tower energy (Category 8)
@@ -2719,7 +2713,6 @@ Use a survey where possible. Company cars belong in Scope 1, not here.
 ```text
 emissions = sites x energy per site (kWh) x factor
 ```
-
 
 Use the energy per site that the tower company discloses, reconciled to the sites in the contract.
 
@@ -2740,13 +2733,11 @@ emissions per unit  = lifetime kWh x grid factor
 total               = units sold x emissions per unit
 ```
 
-
 ## Recipe 13: end-of-life of sold devices (Category 12)
 
 ```text
 emissions = units sold x mass per unit (t) x treatment factor (tCO2e per t)
 ```
-
 
 Use the actual treatment route for collected devices and country averages for the rest.
 
@@ -2756,7 +2747,6 @@ Use the actual treatment route for collected devices and country averages for th
 attribution factor = outstanding investment / enterprise value including cash
 financed emissions = attribution factor x investee Scope 1+2
 ```
-
 
 For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 67]`
 
@@ -2863,7 +2853,7 @@ Guardrails:
 
 ## Critique
 
-A 2024 review of telecommunication operators' enablement assessments found inconsistency in denominators, scope coverage and methods, which limits comparability. Some operators excluded Scope 3 from the footprint used to calculate the enablement factor, which mechanically raises the ratio. `[BIESER-2024, abstract]`
+A 2024 review of telecommunication operators' enablement assessments found inconsistency in denominators, scope coverage and methods, which limits comparability. Some operators excluded Scope 3 from the footprint used to calculate the enablement factor, which mechanically raises the ratio. `[BIESER-2024, §5.9, p. 12]`
 
 The lesson is not that enablement is invalid; it is that a claim needs a transparent method, a conservative baseline and third-party review.
 
@@ -2909,7 +2899,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, data centre operator, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [CSRD-2022-2464, CSRD-2026-470, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
+key_sources: [CSRD-2022-2464, CSRD-2026-470, EU-ACCT-2013-34-2026, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
 last_reviewed: 2026-12-04
 status: v0.6
 part: regulation
@@ -2940,6 +2930,8 @@ After Omnibus I, the individual reporting duty in Article 19a(1) of the Accounti
 The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`. Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.
 
 The earlier scope applies to financial years 2024 to 2026, with different start dates by category of undertaking and subject to national transposition. A company that reported in that period may fall outside the new scope from 2027; conversely, a company that did not report earlier may enter if it exceeds both new thresholds. The two tests should not be blended. The group and the individual undertaking are separate tests, and a group can be in scope even when a subsidiary is not.
+
+**Third-country groups.** The Article 40a(1) duty is narrower than the duty of Articles 19a and 29a. A subsidiary in the Union of a third-country undertaking reports only where it exceeded a net turnover of EUR 200 million in the preceding financial year; a branch reports only where the third-country undertaking has no such subsidiary and the branch itself exceeded EUR 200 million in that year `[CSRD-2026-470, Art. 2(13)]`. Either case applies only where the third-country undertaking, at group level or, if not applicable, at individual level, generated a net turnover in the Union above EUR 450 million for each of the last two consecutive financial years, raised from EUR 150 million `[CSRD-2026-470, recital 26; Art. 2(13)]`. What the subsidiary or branch publishes is the sustainability report of the third-country undertaking, not a report of its own, which is why the thresholds differ from those of Articles 19a and 29a `[CSRD-2026-470, recital 26]`. A third-country financial holding undertaking whose subsidiaries' business models and operations are independent of one another may decide, by way of derogation, not to publish that report `[CSRD-2026-470, Art. 2(13)]`.
 
 | Financial years | Who reports under the amended CSRD | ESRS version |
 |---|---|---|
@@ -3015,7 +3007,7 @@ A practical request pack has five parts: the legal basis, the Annex II field lis
 
 ## Assurance
 
-CSRD assurance is **limited assurance only**. The opinion is normally expressed by the statutory auditor or audit firm that audits the financial statements; a Member State may allow another statutory auditor or audit firm, or an accredited independent assurance services provider (IASP) `[CSRD-2026-470, Art. 2(12)(a); Art. 34(1)(aa), (3)-(4)]`. The opinion covers four objects: compliance with the Directive and the ESRS, the process used to identify the reported information, the Article 29d mark-up requirement where applicable, and the EU Taxonomy disclosures `[CSRD-2026-470, Art. 34(1)(aa)]`. The previous path to reasonable assurance was removed, and the Commission's limited assurance standards are due by 1 July 2027 `[CSRD-2026-470, recitals 4-5; Art. 1(3)]`.
+CSRD assurance is **limited assurance only**. The opinion is normally expressed by the statutory auditor or audit firm that audits the financial statements; a Member State may allow another statutory auditor or audit firm, or an accredited independent assurance services provider (IASP) `[EU-ACCT-2013-34-2026, Art. 34(3)-(4), p. 69; Art. 34(1)(aa), p. 68; Art. 2(20), p. 6]`. The opinion covers four objects: compliance with the Directive and the ESRS, the process used to identify the reported information, the Article 29d mark-up requirement where applicable, and the EU Taxonomy disclosures `[CSRD-2026-470, Art. 34(1)(aa)]`. The previous path to reasonable assurance was removed, and the Commission's limited assurance standards are due by 1 July 2027 `[CSRD-2026-470, recitals 4-5; Art. 1(3)]`.
 
 Until the harmonised standard is adopted, national requirements and professional standards govern the engagement. That does not make the opinion optional. It means the evidence pack should be built to the four objects, not only to the emissions number.
 
@@ -3235,7 +3227,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, data centre operator, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563, GHGP-S2, GHGP-S3-GUIDE]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, EU-DC-RATING-2026, ISO-IEC-30134-2, ESRS-2026-1563, GHGP-S2, GHGP-S3-GUIDE]
 last_reviewed: 2026-12-04
 status: v0.6
 part: deep-dives
@@ -3273,6 +3265,8 @@ AI also changes the hardware mix. Accelerated servers have higher embodied emiss
 Power usage effectiveness (PUE) is the ratio of total data-centre energy to information-technology (IT) equipment energy over a 12-month period. `[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself.
 
 The European Union's Delegated Regulation (EU) 2024/1364 requires operators of data centres with an installed IT power demand of at least 500 kW to report energy and sustainability indicators to the European database. The regulation defines the PUE calculation as total data-centre energy divided by IT energy, and sets out the reporting indicators in its annexes. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III(a)]` The public database information is specified in Annex IV. `[EU-DC-2024, Annex IV]`
+
+The Commission adopted this amending act, Commission Delegated Regulation C(2026) 3472 final, on 21 September 2026; it supplements Directive (EU) 2023/1791 and amends Commission Delegated Regulation (EU) 2024/1364 as regards the establishment of a common Union rating scheme for data centres. `[EU-DC-RATING-2026, title page, PDF p. 1; Art. 1, p. 10; signature, p. 14]` Annex I sets energy-efficiency classes A to G on Power Usage Effectiveness (PUE), from A at PUE ≤ 1.15 to G at PUE > 1.9, and water-efficiency classes A to G, both on the Annex III methodology of Delegated Regulation (EU) 2024/1364. `[EU-DC-RATING-2026, Art. 1(2), p. 10; Annex I, pp. 1-2]` The act is not yet in force because it awaits publication in the Official Journal of the European Union; Article 7 sets entry into force on the twentieth day following that publication. `[EU-DC-RATING-2026, Art. 7, p. 14; status checked 2026-12-24]`
 
 PUE is necessary but not sufficient. A low PUE at low utilisation can waste more energy than a higher PUE at high utilisation. Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
 
@@ -3542,6 +3536,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | FY2026 routes | The 2026 ESRS described as available for all earlier reports | A FY2026 reporter within the 2023 ESRS scope chooses one of three Article 2 routes and states which one; the 2026 set is mandatory from FY2027 | ESRS-2026-1563, Art. 1, Art. 2(1)-(2) |
 | TPT principles | Five principles and 19 sub-elements | Three guiding principles (ambition, action, accountability), five elements and 19 sub-elements | TPT, pp. 15-16, 21 |
 | SBTi V2 exclusions | The 5% test presented as the only boundary rule | V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic | SBTI-CNZS-V2, §3.4, p. 10 |
+
 **v0.6 corrections.** The independent E1-1 and IFRS S2 check and the company-card cross-check in v0.6 corrected eight statements.
 
 | Item | Original text | Correction | Source and locator |
@@ -3558,7 +3553,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 93 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 95 entries, all cited.
 
 ## 3. Verified figures
 

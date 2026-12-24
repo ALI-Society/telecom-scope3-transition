@@ -4,7 +4,7 @@
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "source": "corpus/reference/bibliography.md",
-  "entry_count": 93,
+  "entry_count": 95,
   "entries": {
     "GHGP-CORP": {
       "key": "GHGP-CORP",
@@ -104,6 +104,13 @@
       "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj/eng",
       "citation": "European Commission. *Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres*, Official Journal of the European Union, 2024.\n<https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj/eng>"
     },
+    "EU-DC-RATING-2026": {
+      "key": "EU-DC-RATING-2026",
+      "section": "Standards and protocol guidance",
+      "year": 2026,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=PI_COM:C(2026)3472",
+      "citation": "European Commission. *Commission Delegated Regulation (EU) …/… of 21 September 2026 supplementing Directive (EU) 2023/1791 of the European Parliament and of the Council and amending Commission Delegated Regulation (EU) 2024/1364 as regards the establishment of a common Union rating scheme for data centres* (C(2026) 3472 final). Adopted 21 September 2026; not yet published in the Official Journal of the European Union, so not yet in force under Article 7 (entry into force on the twentieth day following publication). Accessed 2026-12-24.\n<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=PI_COM:C(2026)3472>"
+    },
     "ISO-IEC-30134-2": {
       "key": "ISO-IEC-30134-2",
       "section": "Standards and protocol guidance",
@@ -180,6 +187,13 @@
       "year": 2026,
       "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng",
       "citation": "European Parliament and Council of the European Union. *Directive (EU) 2026/470 of 24 February 2026 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 as regards certain corporate sustainability reporting requirements and certain corporate sustainability due diligence requirements* (Omnibus I). Official Journal of the European Union, OJ L, 2026/470, 26.2.2026.\n<https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng>"
+    },
+    "EU-ACCT-2013-34-2026": {
+      "key": "EU-ACCT-2013-34-2026",
+      "section": "EU sustainability reporting",
+      "year": 2026,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013L0034-20260318",
+      "citation": "European Parliament and Council of the European Union. *Directive 2013/34/EU of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings* (consolidated text of 18 March 2026). Official Journal of the European Union, OJ L 182, 29.6.2013, p. 19, as amended by Directive (EU) 2026/470. Accessed 2026-12-24.\n<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013L0034-20260318>"
     },
     "ESRS-2026-1563": {
       "key": "ESRS-2026-1563",
