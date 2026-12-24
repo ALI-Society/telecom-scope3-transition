@@ -47,7 +47,7 @@ A company setting a target in 2026 should state which version it is using and wh
 
 `[SBTI-CNZS, C4-C20, pp. 35-39]`
 
-For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+Assess the threshold using the operator's own inventory. GSMA estimates that Scope 3 accounts for about three quarters of the industry's footprint. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## V2.0 changes that matter for telecom
 

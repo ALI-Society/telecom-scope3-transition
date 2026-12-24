@@ -6,13 +6,9 @@ sheet, the claim-replacements review, and the signature sheet. Reports every
 mismatch as "document:line: message" so the offending row is easy to find.
 
 Checks:
-  1. Every queue row with verdict overstated or unsupported has a proposal;
-     every proposal points to a queue row with verdict overstated/unsupported.
-  2. Every sentence in the signature sheet has the same text in the queue
-     (when it appears there) and the same verdict, and its SHA-256 matches
-     the normalised corpus sentence.
-  3. Every locator cited in the proposal sheet and claim-replacements points
-     at a corpus line whose text contains the exiting sentence.
+  1. Identify unresolved negative verdicts in the live queue.
+  2. Verify signature text and hashes.
+  3. Check both historical sheets and their decisions against the live lines.
 
 Usage:
     python3 tools/check_claim_check_consistency.py           # exit 1 on mismatch
@@ -30,11 +26,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from build_claim_check_queue import split_sentences
+from pathlib import Path
+import editorial_decisions
 
 QUEUE = os.path.join(ROOT, "docs", "reports", "claim-check-queue.json")
-PROPOSAL_SHEET = os.path.join(ROOT, "docs", "reports", "proposal-sheet.md")
-CLAIM_REPLACEMENTS = os.path.join(ROOT, "docs", "reports", "claim-replacements.md")
 SIGNATURE_SHEET = os.path.join(ROOT, "docs", "reports", "signature-sheet.md")
 
 
@@ -58,47 +53,12 @@ def check_one():
     bad_verdicts = {"overstated", "unsupported"}
     bad_orders = {o for o, c in queue.items() if c["verdict"] in bad_verdicts}
 
-    # --- Check 1: proposal sheet <-> queue ---
-    # proposal sheet ids
-    proposal_ids = set()
-    proposal_lines = {}
-    with open(PROPOSAL_SHEET, encoding="utf-8") as handle:
-        for idx, line in enumerate(handle, 1):
-            m = re.match(r"^\|\s*(\d+)\s*\|", line.strip())
-            if m:
-                rid = int(m.group(1))
-                proposal_ids.add(rid)
-                proposal_lines[rid] = idx
-    # (claim-replacements.md is the detailed record; the sign-off sheet is
-    # proposal-sheet.md, which is what check 1 compares against the queue.)
-    proposed = proposal_ids
-
-    # every bad row must be proposed
+    # Historical numbers and queue orders belong to different namespaces.
+    problems.extend(editorial_decisions.check(Path(ROOT)))
     for order in sorted(bad_orders):
-        if order not in proposed:
-            problems.append(issue("claim-check-queue.json", 1,
-                                  "row %d has verdict %s but no proposal in proposal-sheet.md or claim-replacements.md"
-                                  % (order, queue[order]["verdict"])))
-
-    # every proposal must point to a bad row
-    for rid in sorted(proposed):
-        if rid not in queue:
-            problems.append(issue("proposal-sheet.md", proposal_lines.get(rid, 1),
-                                  "proposal %d points to a queue row that does not exist" % rid))
-            continue
-        if queue[rid]["verdict"] not in bad_verdicts:
-            problems.append(issue("proposal-sheet.md", proposal_lines.get(rid, 1),
-                                  "proposal %d points to queue row with verdict %s, not overstated/unsupported"
-                                  % (rid, queue[rid]["verdict"])))
-
-    # proposal sheet vs review page count
-    review_ids = set()
-    review_lines = {}
-    with open(os.path.join(ROOT, "docs", "reports", "claim-replacements-review.md"), encoding="utf-8") as handle:
-        for idx, line in enumerate(handle, 1):
-            m = re.search(r"\brow\s+(\d+)\b", line)
-            # only count explicit "row N" references in the review page table
-    # The review page lists row numbers differently; skip strict count check here.
+        c = queue[order]
+        problems.append(issue(c["file"], c["line"],
+                              f"queue {order}: unresolved {c['verdict']}"))
 
     # --- Check 2: signature sheet <-> queue + corpus ---
     # parse signature sheet
@@ -147,34 +107,6 @@ def check_one():
                 problems.append(issue("signature-sheet.md", ln,
                                       "row %d sentence is in queue row %d but has no verdict"
                                       % (rid, qorder)))
-
-    # --- Check 3: locators in proposal sheet & claim-replacements ---
-    # proposal sheet: exiting text must be found in corpus at location
-    with open(PROPOSAL_SHEET, encoding="utf-8") as handle:
-        for idx, line in enumerate(handle, 1):
-            m = re.match(r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*([0-9a-f]{64})\s*\|\s*([0-9a-f]{64})\s*\|\s*(.+?)\s*\|$",
-                         line.strip())
-            if not m:
-                continue
-            rid = int(m.group(1))
-            loc = m.group(2).strip()
-            exiting = m.group(3).strip().replace("\\|", "|")
-            if ":" in loc:
-                path_part, line_part = loc.rsplit(":", 1)
-                try:
-                    line_no = int(line_part)
-                    full_path = os.path.join(ROOT, path_part)
-                    with open(full_path, encoding="utf-8") as handle2:
-                        corpus_lines = handle2.read().splitlines()
-                    corpus_line = corpus_lines[line_no - 1]
-                    if norm(exiting) not in norm(corpus_line) and norm(corpus_line) not in norm(exiting):
-                        # exiting may span; check substring
-                        if norm(exiting) not in norm(" ".join(corpus_lines[max(0, line_no-2):line_no+1])):
-                            problems.append(issue("proposal-sheet.md", idx,
-                                                  "row %d exiting text does not match corpus at %s" % (rid, loc)))
-                except (ValueError, IndexError, OSError):
-                    problems.append(issue("proposal-sheet.md", idx,
-                                          "row %d cannot read corpus location %s" % (rid, loc)))
 
     return problems
 

@@ -3,7 +3,7 @@
   "schema_version": 1,
   "reference_date": "2026-12-22",
   "cutoff_date": "2025-06-22",
-  "base_main_sha": "c0404159d2a3e38953c1990e2fd1a8f7f5442245",
+  "base_main_sha": "730ccf8a30c18e0f086946d0fa962af7bee4775c",
   "scope": {
     "read_only": "No corpus, ledger, source card, bibliography or claim-check-queue file was edited; no source was refreshed, deleted or marked unusable; no figure was changed and no replacement is proposed.",
     "identities": "All bibliography keys, all card-only corpus keys and every keyless card referenced by a numeric ledger row or company table cell.",
@@ -31,8 +31,8 @@
     "downstream": {
       "ledger_rows": 161,
       "company_cells": 266,
-      "prose_passages": 316,
-      "total": 743
+      "prose_passages": 317,
+      "total": 744
     }
   },
   "zero_dependency_omitted": [
@@ -50,24 +50,24 @@
       "BT-AR-2025",
       "VODAFONE-AR-2025",
       "GHGP-S2",
-      "ITU-SUP57",
       "TIM-SR-2023",
       "TELEFONICA-AR-2023",
-      "IEA-ENERGY-AI",
+      "ITU-SUP57",
       "DT-AR-2024",
       "GHGP-CORP",
+      "IEA-ENERGY-AI",
       "GSMA-MNZ-2025",
       "IFRS-S2",
       "BT-ESG-2025",
       "CORDELLA-2021",
-      "GHGP-ICT",
+      "GHGP-S3-GUIDE",
       "TPT",
       "card:gsmai-going-green-4e-2025",
       "EU-DC-2024",
       "GHGP-FAQ",
+      "GHGP-ICT",
       "GHGP-PRODUCT",
-      "GHGP-S3-GUIDE",
-      "NGMN-ESR",
+      "ITU-L1420",
       "TIM-AR-2024",
       "VODAFONE-ESG-2025",
       "ADEME-ARCEP",
@@ -82,10 +82,10 @@
       "GSMAI-EE",
       "ITU-L1024",
       "ITU-L1410",
-      "ITU-L1420",
       "ITU-L1470",
       "ITU-L1480",
       "JRC-2020",
+      "NGMN-ESR",
       "OECD-NETWORKS",
       "SBTI-ICT",
       "UNCTAD-DER-2024"
@@ -105,8 +105,8 @@
       "CELLNEX-2024",
       "TIM-SR-2023",
       "TELEFONICA-AR-2023",
-      "DT-AR-2024",
       "AMERICAN-TOWER-2025",
+      "DT-AR-2024",
       "IHS-2025",
       "TIM-CTP-2026",
       "TMOBILE-CRR-2025",
@@ -152,28 +152,6 @@
       }
     },
     {
-      "id": "ESRS-2026-1563",
-      "key": "ESRS-2026-1563",
-      "cards": [
-        "esrs-2026-1563"
-      ],
-      "document_type": "Regulation",
-      "stated_period": "Regulation of 3 July 2026; OJ 21 September 2026",
-      "anchor_date": "2026-09-21",
-      "anchor_precision": "day",
-      "anchor_basis": "OJ L, 2026/1563, 21.9.2026; regulation dated 3 July 2026",
-      "age_months": 3.0,
-      "older_than_18_months": false,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 34,
-        "total": 34
-      }
-    },
-    {
       "id": "GHGP-S3",
       "key": "GHGP-S3",
       "cards": [
@@ -186,6 +164,28 @@
       "anchor_basis": "September 2011 edition",
       "age_months": 183.2,
       "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 38,
+        "total": 38
+      }
+    },
+    {
+      "id": "ESRS-2026-1563",
+      "key": "ESRS-2026-1563",
+      "cards": [
+        "esrs-2026-1563"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Regulation of 3 July 2026; OJ 21 September 2026",
+      "anchor_date": "2026-09-21",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L, 2026/1563, 21.9.2026; regulation dated 3 July 2026",
+      "age_months": 3.0,
+      "older_than_18_months": false,
       "period_ambiguous": false,
       "ambiguity_reasons": [],
       "downstream": {
@@ -506,8 +506,8 @@
       "downstream": {
         "ledger_rows": 0,
         "company_cells": 0,
-        "prose_passages": 18,
-        "total": 18
+        "prose_passages": 17,
+        "total": 17
       }
     },
     {
@@ -587,28 +587,6 @@
       }
     },
     {
-      "id": "ITU-SUP57",
-      "key": "ITU-SUP57",
-      "cards": [
-        "itu-sup57-2023"
-      ],
-      "document_type": "Technical supplement",
-      "stated_period": "Approved June 2023 (L Suppl. 57, 06/2023)",
-      "anchor_date": "2023-06-15",
-      "anchor_precision": "month_midpoint",
-      "anchor_basis": "approved June 2023",
-      "age_months": 42.3,
-      "older_than_18_months": true,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 11,
-        "total": 11
-      }
-    },
-    {
       "id": "TIM-SR-2023",
       "key": "TIM-SR-2023",
       "cards": [
@@ -682,6 +660,28 @@
       }
     },
     {
+      "id": "ITU-SUP57",
+      "key": "ITU-SUP57",
+      "cards": [
+        "itu-sup57-2023"
+      ],
+      "document_type": "Technical supplement",
+      "stated_period": "Approved June 2023 (L Suppl. 57, 06/2023)",
+      "anchor_date": "2023-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "approved June 2023",
+      "age_months": 42.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 9,
+        "total": 9
+      }
+    },
+    {
       "id": "BT-CDP-2025",
       "key": "BT-CDP-2025",
       "cards": [
@@ -748,25 +748,28 @@
       }
     },
     {
-      "id": "IEA-ENERGY-AI",
-      "key": "IEA-ENERGY-AI",
+      "id": "AMERICAN-TOWER-2025",
+      "key": "AMERICAN-TOWER-2025",
       "cards": [
-        "iea-energy-ai"
+        "american-tower-energy-ghg-data-supplement-2025",
+        "american-tower-sustainability-report-2025"
       ],
-      "document_type": "Sector report",
-      "stated_period": "Published 10 April 2025",
-      "anchor_date": "2025-04-10",
-      "anchor_precision": "day",
-      "anchor_basis": "10 April 2025",
-      "age_months": 20.4,
-      "older_than_18_months": true,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
+      "document_type": "Sustainability report and data supplement",
+      "stated_period": "Fiscal year ended 31 December 2025; published 2025 (year only)",
+      "anchor_date": "2025-12-31",
+      "anchor_precision": "fiscal_period_end",
+      "anchor_basis": "fiscal year ended 31 December 2025; publication year 2025 only",
+      "age_months": 11.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "publication year 2025 conflicts with fiscal year ended 31 December 2025"
+      ],
       "downstream": {
-        "ledger_rows": 4,
+        "ledger_rows": 5,
         "company_cells": 0,
-        "prose_passages": 4,
-        "total": 8
+        "prose_passages": 2,
+        "total": 7
       }
     },
     {
@@ -794,31 +797,6 @@
       }
     },
     {
-      "id": "AMERICAN-TOWER-2025",
-      "key": "AMERICAN-TOWER-2025",
-      "cards": [
-        "american-tower-energy-ghg-data-supplement-2025",
-        "american-tower-sustainability-report-2025"
-      ],
-      "document_type": "Sustainability report and data supplement",
-      "stated_period": "Fiscal year ended 31 December 2025; published 2025 (year only)",
-      "anchor_date": "2025-12-31",
-      "anchor_precision": "fiscal_period_end",
-      "anchor_basis": "fiscal year ended 31 December 2025; publication year 2025 only",
-      "age_months": 11.7,
-      "older_than_18_months": false,
-      "period_ambiguous": true,
-      "ambiguity_reasons": [
-        "publication year 2025 conflicts with fiscal year ended 31 December 2025"
-      ],
-      "downstream": {
-        "ledger_rows": 5,
-        "company_cells": 0,
-        "prose_passages": 1,
-        "total": 6
-      }
-    },
-    {
       "id": "GHGP-CORP",
       "key": "GHGP-CORP",
       "cards": [
@@ -836,8 +814,30 @@
       "downstream": {
         "ledger_rows": 0,
         "company_cells": 0,
-        "prose_passages": 6,
-        "total": 6
+        "prose_passages": 7,
+        "total": 7
+      }
+    },
+    {
+      "id": "IEA-ENERGY-AI",
+      "key": "IEA-ENERGY-AI",
+      "cards": [
+        "iea-energy-ai"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 10 April 2025",
+      "anchor_date": "2025-04-10",
+      "anchor_precision": "day",
+      "anchor_basis": "10 April 2025",
+      "age_months": 20.4,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 7
       }
     },
     {
@@ -1147,28 +1147,6 @@
       }
     },
     {
-      "id": "GHGP-ICT",
-      "key": "GHGP-ICT",
-      "cards": [
-        "ghgp-ict-sector-guidance-2017"
-      ],
-      "document_type": "Sector guidance",
-      "stated_period": "Published July 2017",
-      "anchor_date": "2017-07-15",
-      "anchor_precision": "month_midpoint",
-      "anchor_basis": "July 2017 edition",
-      "age_months": 113.2,
-      "older_than_18_months": true,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 3,
-        "total": 3
-      }
-    },
-    {
       "id": "GHGP-ISO-2026",
       "key": "GHGP-ISO-2026",
       "cards": [
@@ -1181,6 +1159,28 @@
       "anchor_basis": "announcement dated 29 July 2026",
       "age_months": 4.8,
       "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "GHGP-S3-GUIDE",
+      "key": "GHGP-S3-GUIDE",
+      "cards": [
+        "ghgp-scope3-calculation-guidance-2013"
+      ],
+      "document_type": "Technical guidance",
+      "stated_period": "2013 edition",
+      "anchor_date": "2013-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2013 only; midpoint 1 July",
+      "age_months": 161.7,
+      "older_than_18_months": true,
       "period_ambiguous": false,
       "ambiguity_reasons": [],
       "downstream": {
@@ -1368,6 +1368,28 @@
       }
     },
     {
+      "id": "GHGP-ICT",
+      "key": "GHGP-ICT",
+      "cards": [
+        "ghgp-ict-sector-guidance-2017"
+      ],
+      "document_type": "Sector guidance",
+      "stated_period": "Published July 2017",
+      "anchor_date": "2017-07-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "July 2017 edition",
+      "age_months": 113.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
       "id": "GHGP-PRODUCT",
       "key": "GHGP-PRODUCT",
       "cards": [
@@ -1390,61 +1412,17 @@
       }
     },
     {
-      "id": "GHGP-S3-GUIDE",
-      "key": "GHGP-S3-GUIDE",
+      "id": "ITU-L1420",
+      "key": "ITU-L1420",
       "cards": [
-        "ghgp-scope3-calculation-guidance-2013"
+        "itu-l1420-2012"
       ],
-      "document_type": "Technical guidance",
-      "stated_period": "2013 edition",
-      "anchor_date": "2013-07-01",
-      "anchor_precision": "year_midpoint",
-      "anchor_basis": "publication year 2013 only; midpoint 1 July",
-      "age_months": 161.7,
-      "older_than_18_months": true,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 2,
-        "total": 2
-      }
-    },
-    {
-      "id": "ISO-IEC-30134-2",
-      "key": "ISO-IEC-30134-2",
-      "cards": [
-        "iso-30134-2"
-      ],
-      "document_type": "Standard",
-      "stated_period": "Published 2026 (year only)",
-      "anchor_date": "2026-07-01",
-      "anchor_precision": "year_midpoint",
-      "anchor_basis": "publication year 2026 only; midpoint 1 July",
-      "age_months": 5.7,
-      "older_than_18_months": false,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 2,
-        "total": 2
-      }
-    },
-    {
-      "id": "NGMN-ESR",
-      "key": "NGMN-ESR",
-      "cards": [
-        "ngmn-esr"
-      ],
-      "document_type": "Industry guidance",
-      "stated_period": "Published 20 May 2025",
-      "anchor_date": "2025-05-20",
-      "anchor_precision": "day",
-      "anchor_basis": "version 1.0, 20 May 2025",
-      "age_months": 19.1,
+      "document_type": "Recommendation",
+      "stated_period": "Approved February 2012 (ITU-T L.1420 02/2012)",
+      "anchor_date": "2012-02-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "approved February 2012",
+      "age_months": 178.2,
       "older_than_18_months": true,
       "period_ambiguous": false,
       "ambiguity_reasons": [],
@@ -2044,6 +2022,28 @@
       }
     },
     {
+      "id": "ISO-IEC-30134-2",
+      "key": "ISO-IEC-30134-2",
+      "cards": [
+        "iso-30134-2"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
       "id": "ITU-EWASTE-2025",
       "key": "ITU-EWASTE-2025",
       "cards": [
@@ -2099,28 +2099,6 @@
       "anchor_precision": "month_midpoint",
       "anchor_basis": "approved November 2024",
       "age_months": 25.2,
-      "older_than_18_months": true,
-      "period_ambiguous": false,
-      "ambiguity_reasons": [],
-      "downstream": {
-        "ledger_rows": 0,
-        "company_cells": 0,
-        "prose_passages": 1,
-        "total": 1
-      }
-    },
-    {
-      "id": "ITU-L1420",
-      "key": "ITU-L1420",
-      "cards": [
-        "itu-l1420-2012"
-      ],
-      "document_type": "Recommendation",
-      "stated_period": "Approved February 2012 (ITU-T L.1420 02/2012)",
-      "anchor_date": "2012-02-15",
-      "anchor_precision": "month_midpoint",
-      "anchor_basis": "approved February 2012",
-      "age_months": 178.2,
       "older_than_18_months": true,
       "period_ambiguous": false,
       "ambiguity_reasons": [],
@@ -2218,6 +2196,28 @@
         "ledger_rows": 1,
         "company_cells": 0,
         "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "NGMN-ESR",
+      "key": "NGMN-ESR",
+      "cards": [
+        "ngmn-esr"
+      ],
+      "document_type": "Industry guidance",
+      "stated_period": "Published 20 May 2025",
+      "anchor_date": "2025-05-20",
+      "anchor_precision": "day",
+      "anchor_basis": "version 1.0, 20 May 2025",
+      "age_months": 19.1,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
         "total": 1
       }
     },

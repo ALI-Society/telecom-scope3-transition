@@ -15,12 +15,12 @@ Structural numbers are excluded from every list: years, page and section locator
 | List | Numbers |
 |---|---:|
 | in the register | 722 |
-| declared text | 871 |
+| declared text | 869 |
 | declared structural | 0 |
 | excluded by shape | 171 |
 | orphans | 1 |
-| structural, excluded | 4918 |
-| number tokens read | 1765 |
+| structural, excluded | 4920 |
+| number tokens read | 1763 |
 
 Pages read: 36.
 
@@ -270,7 +270,7 @@ A number that says something about the world needs a source, or it leaves the si
 | `bibliography.html` | 10 | 45 | 2 | 0 |
 | `corpus.html` | 13 | 16 | 38 | 0 |
 | `data.html` | 0 | 2 | 6 | 0 |
-| `estimates.html` | 18 | 95 | 25 | 0 |
+| `estimates.html` | 18 | 94 | 25 | 0 |
 | `findings.html` | 10 | 65 | 0 | 0 |
 | `glossary.html` | 0 | 14 | 0 | 1 |
 | `index.html` | 4 | 27 | 3 | 0 |
@@ -297,4 +297,4 @@ A number that says something about the world needs a source, or it leaves the si
 | `rows.html` | 118 | 26 | 2 | 0 |
 | `sources.html` | 8 | 73 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |
-| `verification.html` | 42 | 134 | 3 | 0 |
+| `verification.html` | 42 | 133 | 3 | 0 |

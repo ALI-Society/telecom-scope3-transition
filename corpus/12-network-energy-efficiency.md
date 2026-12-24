@@ -20,7 +20,7 @@ questions: ["Where does a telecom network use the most energy?", "Which intensit
 
 Mobile operators consumed around 300 TWh of electricity in 2024, about 1% of global electricity use. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` For most operators, networks account for the majority of electricity use; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` Data transmission energy intensity fell by an average of 15% per year between 2019 and 2025 across 18 operators, even as traffic grew. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
-Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## Where the energy goes
 
@@ -80,7 +80,7 @@ Efficiency gains can be offset by growth in traffic, devices and services. This 
 - Define traffic: total bytes, busy-hour bytes, or downlink plus uplink.
 - Normalise weather and site mix when comparing years.
 - Reconcile energy invoices with meter data; bill variance is a common assurance finding.
-- Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`
+- If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Related documents
 

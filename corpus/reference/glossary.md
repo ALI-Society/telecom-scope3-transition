@@ -28,7 +28,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Base year.** The reference year against which targets and progress are measured. Under the SBTi Corporate Net-Zero Standard, the base year must not be earlier than 2015. `[SBTI-CNZS, C16, p. 38]`
 
-**Capital goods.** Final goods with a useful life of more than one year that are used by the reporting company to produce or provide goods and services. In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`
+**Capital goods.** Final goods with a useful life of more than one year that are used by the reporting company to produce or provide goods and services. Examples for telecom operators include capitalised network equipment, buildings and vehicles. `[GHGP-S3, §5.5, Category 2, p. 39]`
 
 **CO2e (carbon dioxide equivalent).** A common unit that converts the global warming potential of each greenhouse gas to the equivalent amount of carbon dioxide. The conversion depends on the IPCC Assessment Report used (AR5 or AR6).
 
@@ -56,7 +56,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Global warming potential (GWP).** A factor that expresses the warming effect of a greenhouse gas relative to carbon dioxide over a chosen horizon, usually 100 years.
 
-**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`
+**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The original six gases or groups were carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6), and the amended Scope 3 requirements also include nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`
 
 ## I-O
 
@@ -64,7 +64,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
-**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`
+**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include optional activities and must disclose and justify any exclusion from the minimum boundary. `[GHGP-S3, §5.4, p. 31]`
 
 **Mobile network operator (MNO).** A company that owns or controls radio spectrum and operates a mobile network. An MVNO (mobile virtual network operator) resells access without owning the radio network.
 

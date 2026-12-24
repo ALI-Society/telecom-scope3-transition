@@ -2,6 +2,10 @@
 
 Date: 2026-12-14.
 
+**Historical input.** The states and positions below describe the earlier
+review only. See [the current decision register](editorial-decisions.md)
+for the disposition of all 43 requests and the exact text retained.
+
 This file holds the sixty-two chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The

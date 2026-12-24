@@ -221,7 +221,7 @@ DESNZ 2026 also gives WTT factors of 0.03682 kgCO2e/kWh for UK electricity gener
 | AI-focused data-centre electricity, 2025 | up 50% year on year | IEA-KEY-AI-2026, Executive summary, p. 9 | M |
 | Indirect CO2 from data-centre electricity, 2024 | 180 MtCO2, about 0.5% of fuel-combustion CO2; excludes backup generation and embodied emissions | IEA-ENERGY-AI, §5.8.1, Figure 5.28, p. 246 | M |
 | EU data-centre reporting threshold | installed IT power demand of at least 500 kW | EU-DC-2024, Art. 1 | R |
-| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |
+| PUE definition | total data-centre energy divided by IT equipment energy (EDC/EIT) | EU-DC-2024, Annex III(a) | R |
 
 ### 3.8 CSRD and ESRS (2026)
 

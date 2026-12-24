@@ -38,7 +38,7 @@ A company must choose one approach and apply it consistently:
 
 The choice changes the inventory materially. A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`
 
-The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`
+The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9, p. 63]`
 
 The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
 
@@ -62,7 +62,7 @@ Tower companies create the hardest boundary questions in telecom.
 
 **Network sharing.** ITU-T Supplement 64 (June 2026) sets out allocation methods for shared base station sites. It distinguishes passive sharing (masts, power, shelters), active sharing models — MORAN (multiple operators, shared radio access network), MOCN (multiple operators, shared core network), GWCN (gateway core network) and INS (infrastructure sharing) — and roles: MOP (master or main operator) and POP (participating operator). Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are allocated proportionally, often by telecommunications equipment electricity use. In active sharing, participating operators lease radio capacity from the main operator and report proportional Category 8 emissions; allocation can use traffic or carrier counts. `[ITU-SUP64, §10]`
 
-**Avoiding "disappearing" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from the combined total. Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`
+**Allocation on shared sites.** Record who measures and reports each share in the lease as a practical safeguard. NGMN suggests including the split in the contract and providing for metering to support accurate reporting. `[NGMN-ESR, §2.2, p. 15]`
 
 ## Organizational boundary checklist
 

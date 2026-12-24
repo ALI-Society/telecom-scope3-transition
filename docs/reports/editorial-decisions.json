@@ -1,0 +1,1192 @@
+[
+  {
+    "id": 15,
+    "proposal_sha256": "3de133c8b7764f4c77a1dc53bf886bb2a2f568ccc59281872442eabcd5c4233a",
+    "decision": "applicata",
+    "review": "-",
+    "reason": "Il cap. 9 p. 63 richiede di indicare il criterio di consolidamento insieme al perimetro. Aggiunto il punto preciso.",
+    "bindings": [
+      {
+        "order": 15,
+        "location": "corpus/01-scopes-boundaries-consolidation.md:41",
+        "before": "The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`",
+        "line_sha256": "3dbda797920290bd86ad3d10f18a98d1d201103c73bf9c020c838bf91d97d64f",
+        "proof_sha256": "af1cacfd1c9b4da008273bfa45ee6bd4351ea56c4e3f62618198eac92c8e61a6"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "proposal_sha256": "10ba11e7b5cdc686e17452e33695fc8c6b1917fc7930b4638bd0842c93db9df6",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "NGMN §2.2 p. 15 ammette di indicare la ripartizione e raccomanda la misurazione. Specificare i responsabili è un consiglio pratico.",
+    "bindings": [
+      {
+        "order": 17,
+        "location": "corpus/01-scopes-boundaries-consolidation.md:65",
+        "before": "Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`",
+        "line_sha256": "7faf0801040aff1249b281e4dc45fffe115f5a9d477e6c4d94b60f1f23446a8a",
+        "proof_sha256": "64758659b3d2ad2300b7e824d18cba251404196a5a16ea1ad4554c20a28c9fe3"
+      }
+    ],
+    "review_sha256": "a63fb47689b3da4758946bc7da00e6270bfe1ada015fb971b278dc986e861080",
+    "section_sha256": "19a551d53d00393a4c198ced4843391dd25a4120492ef440cf1a42ef5861b9b9"
+  },
+  {
+    "id": 24,
+    "proposal_sha256": "7859aac2f4808a9c211e1d1d70850bc7fdede364a1f7d74e053974ef20b1ee1a",
+    "decision": "corretta",
+    "review": "respinta",
+    "reason": "Il §5.4 p. 31 riguarda le categorie di una stessa impresa. Cambiare il rinvio senza limitare il soggetto non risolveva il problema.",
+    "bindings": [
+      {
+        "order": 24,
+        "location": "corpus/02-scope3-categories.md:76",
+        "before": "The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`",
+        "line_sha256": "621168367beca299ee29d3a08593e2288f0a057a178a87113ccb52546cbf0f81",
+        "proof_sha256": "e45be4fb872b2ce0c3f2f5558933462ee4d8567ff0d15e9ab3a34a865780393b"
+      }
+    ],
+    "review_sha256": "9779ca171403502f1dc1fa789fcfd4ba41be9e6bcc79d02f3678a1be7ecfc3cc",
+    "section_sha256": "7b7a5eea970ac64fb97486b20c3ae3b0c15a6771dec508c6a3eaf9545e45cf82"
+  },
+  {
+    "id": 26,
+    "proposal_sha256": "b16354bb01e085b8bbf0e3753d6b895e18e250c29203016f7b4e5d3ca1dd4b2d",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "L’appendice B p. 96 descrive il consumatore. La tabella 5.5(d) contempla anche la rivendita, perciò cade l’esclusiva.",
+    "bindings": [
+      {
+        "order": 26,
+        "location": "corpus/02-scope3-categories.md:78",
+        "before": "**Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, Appendix B, p. 96]`",
+        "line_sha256": "e35e826b2e569058b3791b71916f2bace5ee8ef1205fad9381432f1b4a1716ac",
+        "proof_sha256": "bde8dd37a7591f7240600eb491e758de4828e90c5c976561ad8bb299a429d621"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "proposal_sha256": "e3d057ffb90c536a3f32e778baa76269fd5a181835a4437fb1ebf4b32fac990b",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "GHGP-S3 p. 51 esclude gli investimenti già negli Scope 1 e 2. PCAF p. 41 illustra separatamente il rapporto per azioni quotate e obbligazioni.",
+    "bindings": [
+      {
+        "order": 27,
+        "location": "corpus/02-scope3-categories.md:80",
+        "before": "**Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, \"Attribution of emissions\", p. 41]`",
+        "line_sha256": "02d91883b258102227d1d593490a183a67a2fa32978404b1e8fd3873ebf28463",
+        "proof_sha256": "b2f3be6d1ab8b5a9838d9af03b8858d46209313286daef6dc6c9accf5d0a1e10"
+      }
+    ],
+    "review_sha256": "67497c6b57da39af8fbe573fbc7beb77e63ef69cff4074333aa7d50d3f945fb4",
+    "section_sha256": "5acd97a46f97241cdf0adc8540ba3d27c2c2cd84e4da41feb4253866ddbd01a1"
+  },
+  {
+    "id": 30,
+    "proposal_sha256": "23fe45d6226da93aadef3896ed0b5b06f3441037111a9afc350ee5aabbc101b9",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Box 7.2 distingue gli indicatori. Tecnologia o area differenti valgono Fair, oltre dieci anni vale Poor per il tempo.",
+    "bindings": [
+      {
+        "order": 30,
+        "location": "corpus/03-data-quality-uncertainty.md:31",
+        "before": "The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]`",
+        "line_sha256": "438f381df7d9fb1f8f1e3152859773882edc63c016a7cfce3277cc3597105b1d",
+        "proof_sha256": "37a6786cb3673da57cb806cac2f32884af5ac79b913bf9f9825db64a248d52f4"
+      }
+    ],
+    "review_sha256": "894709ab00de72b2dc767d1b5cfa937633cde8b2126bd66df14033317bfeddb7",
+    "section_sha256": "538adebcfe71653da05de4b1dc72185e69cbc8efbb93a3e61fcd7fe87e23badf"
+  },
+  {
+    "id": 32,
+    "proposal_sha256": "cddf410262395e8a10d23c31a7652177f42cfd7ffa3d35bbb10cec31fa07e0b2",
+    "decision": "applicata",
+    "review": "accolta",
+    "reason": "I due fogli WTT indicano Scope 3. La precisazione di categoria richiederebbe un altro riferimento.",
+    "bindings": [
+      {
+        "order": 32,
+        "location": "corpus/04-emission-factors.md:56",
+        "before": "These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, \"WTT- UK electricity\" and \"WTT- fuels\" worksheets]`",
+        "line_sha256": "bfa17dcafd16b01cdfdbe39c0b351ddfa19a5ddc68bb389b4f7e1df40dd6546c",
+        "proof_sha256": "c48518c39cd66fd2f2355e0c5e9b384aac0080bf71daaf4f959734f9387a5b88"
+      }
+    ],
+    "review_sha256": "8a6e6ed48413c72c241b3ea4753d98a5a45ce782ea8e1557c9198aa4a6c5ce91",
+    "section_sha256": "495024e63552233aefd23ef6f1e5b2980c48cb1fdd8a01a246dbeba2019dfe55"
+  },
+  {
+    "id": 33,
+    "proposal_sha256": "9f745df7f6256528e9e99249ace1737d961041c06afa36298e3c25e977e39a18",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "La condizione del §1.5.1 riguarda i mercati che forniscono dati specifici mediante strumenti contrattuali. Sono richiesti due risultati identificati.",
+    "bindings": [
+      {
+        "order": 33,
+        "location": "corpus/04-emission-factors.md:100",
+        "before": "Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`",
+        "line_sha256": "a10652dffb74b2704a93bd88f88c008a44f04d8bcf6cd926e587ac01f18fd4ad",
+        "proof_sha256": "58358fd054f766b01cd05cfeee5a0f2df73f15f55d4dc3b5dccafbbcd4e3732e"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "proposal_sha256": "55759cd431e206367de0ff83bdb88cb3717e2f9db0c8be1f754d3a323e4e02c7",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Tabella 5.5(d) riguarda la generazione acquistata e rivenduta a utenti finali da utility o rivenditori. La sola presenza di inquilini non basta.",
+    "bindings": [
+      {
+        "order": 43,
+        "location": "corpus/07-cat3-fuel-energy-related.md:26",
+        "before": "Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`",
+        "line_sha256": "128e8edfa12192560889774847040b104616cf55506b3330e289fb6c3523280a",
+        "proof_sha256": "7dd28e96c1dcfd90f423aaa56e0a75f2a79f68c3a9dbf870f3d5be223fb7ccbf"
+      }
+    ],
+    "review_sha256": "38d5541b883ee5ddb6b20e6adf349517f7ed9e4f4c0f4dbecbeaaa762219b164",
+    "section_sha256": "5dcaed54f65a596d278b924e349d1af4c209cd5a671bff3c04df826c4fa0a7ec"
+  },
+  {
+    "id": 46,
+    "proposal_sha256": "c7d0dca5421d600af9fd081054552509c228b360c0fe8924738a82bbf6f4057d",
+    "decision": "applicata",
+    "review": "riformulata",
+    "reason": "Il criterio 6 tratta l’uso di certificati nel fattore del fornitore. Ometto la prescrizione non dimostrata sulle perdite.",
+    "bindings": [
+      {
+        "order": 46,
+        "location": "corpus/07-cat3-fuel-energy-related.md:79",
+        "before": "Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`",
+        "line_sha256": "d328fad80a89206cd11877c4e16b9cf6113de6af98a0012011e86fed2ee35ced",
+        "proof_sha256": "43d7562cb8981b9c47d9ad43084c6f2ff421dd80a552a98d567a8e7f1d05cb55"
+      }
+    ],
+    "review_sha256": "991ac451c0bf058471d2c4a4033b3ab891057ae9b959cd03a21e1c28a4235899",
+    "section_sha256": "2410a7f700760b57b2460044b8001e5b18ec5e591c46d9755adfa04b0bbb4d3c"
+  },
+  {
+    "id": 51,
+    "proposal_sha256": "8f04be996a089897cd39e15924aa1c18aaaf0950f787d1688cc5cb6d2c73b2d4",
+    "decision": "applicata",
+    "review": "-",
+    "reason": "NGMN p. 15 sostiene la clausola di ripartizione e la misurazione. Non ne deduco la scomparsa automatica delle emissioni.",
+    "bindings": [
+      {
+        "order": 51,
+        "location": "corpus/08-other-upstream.md:112",
+        "before": "Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`",
+        "line_sha256": "37c2931927a72384a738b3df6f80ae87488ab7643b8fc5c5b44cfdf6b9575e29",
+        "proof_sha256": "bf49a779fec6841c560eaabd3ea34be0ce7e884e513f41eedd45a48bfc150d76"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "proposal_sha256": "79ae381ccbee856c514e163bc2c4737a509121a065a9c2b20274da1ea94c1925",
+    "decision": "applicata",
+    "review": "accolta",
+    "reason": "Il §2.3 riguarda unità funzionale e confine del servizio di rete. Tolta l’estensione alla rivendita di apparati.",
+    "bindings": [
+      {
+        "order": 60,
+        "location": "corpus/10-cat11-use-of-sold-products.md:37",
+        "before": "The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`",
+        "line_sha256": "6368e4cc49f08ac06887afafc24f34d4720d05ae836075c23885817dddece4d6",
+        "proof_sha256": "270c58802ff4eafc96a471347cff395f2a526b241ba099317e1f73922f4d965a"
+      }
+    ],
+    "review_sha256": "050e8d5c4639752d024aa74427a774b210b1527f33c403ee09b1093f65be59fe",
+    "section_sha256": "94b09d9a10ad0aad262ab292c349bdfe52d0c9c795f2d449116c1c29040b2212"
+  },
+  {
+    "id": 67,
+    "proposal_sha256": "6694816056b5fee4410d6445527e817ddd4373f85cd964a7e5904e11f954d3f5",
+    "decision": "applicata",
+    "review": "accolta",
+    "reason": "GSMA p. 3 attribuisce alle rinnovabili il ruolo principale nel calo del 13%. Confermati connessioni +10% e traffico oltre quattro volte.",
+    "bindings": [
+      {
+        "order": 67,
+        "location": "corpus/12-network-energy-efficiency.md:23",
+        "before": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+        "line_sha256": "c5d117793bd8de0ca443a86050b4d062961e8a9d7b781957a2db36aba1aa4d8e",
+        "proof_sha256": "06cfced925970c399ee3e467c722764364fe2c96aa1bce51573967731c3e60c5"
+      }
+    ],
+    "review_sha256": "29da47eff83f3785e3bda522ce3b32c8adec79b0340465e6afb492726dac5596",
+    "section_sha256": "58c512771adb24be1dd0bd9d169b39926235f5bd39e1c3e616a3c3ebe9ca13df"
+  },
+  {
+    "id": 69,
+    "proposal_sha256": "ae2d58b5c44955c8373e54e975dd645563a2ac175a2d26fdc142a62a34c9ee66",
+    "decision": "duplicata",
+    "review": "-",
+    "reason": "Stessa condizione di 33. La formula assoluta del capitolo 12 è sostituita dalla regola condizionata del §1.5.1.",
+    "bindings": [
+      {
+        "order": 69,
+        "location": "corpus/12-network-energy-efficiency.md:83",
+        "before": "Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`",
+        "line_sha256": "5d9c3e60172737dcac5ccd523c84343f91d09f3389ff9de7436e54203136e781",
+        "proof_sha256": "817b5255a5548a81d518aa1377d7e538f5725665a6b5719ccd56c91df72d0928"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "proposal_sha256": "eb00ced176a59921f635bdca0a2da3c51a9f5909bb7a433a88ccafcef6fa6165",
+    "decision": "applicata",
+    "review": "accolta",
+    "reason": "Il criterio 8 richiede di segnalare l’assenza del fattore rettificato e il possibile doppio conteggio.",
+    "bindings": [
+      {
+        "order": 72,
+        "location": "corpus/13-renewables-self-generation.md:58",
+        "before": "If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`",
+        "line_sha256": "ed2d8eaf83aa02efd609171326f5a64d1e95e0f4d4d9f6291fd372a497427c0f",
+        "proof_sha256": "a1a5c38925bd75be7c7ff672b2459b679764e7b40ca0d48b531749f2fe93a39f"
+      }
+    ],
+    "review_sha256": "6cfb32d89c244a1381df2058874dbd4faa28f8c4f9e6a02f113a8e63c0c79234",
+    "section_sha256": "4e62f0b1a005ec213dec68031e06e5349241ea231c1247fc342beda7406cae8b"
+  },
+  {
+    "id": 73,
+    "proposal_sha256": "e84a1f6c38ffb3b422b703bf51484131ded7bd2ebfa16e863d005bae94efbe1f",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "Le pp. 38–39 distinguono acquisti e beni capitali secondo la contabilità. Il Box 5.4 colloca le emissioni nell’anno di acquisizione.",
+    "bindings": [
+      {
+        "order": 73,
+        "location": "corpus/13-renewables-self-generation.md:68",
+        "before": "The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1-2]`",
+        "line_sha256": "0da8cdcbacd67d22226c5e8d4c4aea992da34cecf842c110e601ce72742deba4",
+        "proof_sha256": "2a62b00a732ce6127298c6209a32a4e809812afb1d987f321c1f5c4363f15bd3"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "proposal_sha256": "65520ebc8aca6bb4327e8b9469ae706bcdc28815839e1807b68bcea86c7925c6",
+    "decision": "applicata",
+    "review": "respinta",
+    "reason": "GSMA confronta il 10% con il 24%. Aggiungere una seconda fonte non rende la misura location-based una descrizione fisica esaustiva.",
+    "bindings": [
+      {
+        "order": 74,
+        "location": "corpus/13-renewables-self-generation.md:82",
+        "before": "The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+        "line_sha256": "33cd1a8f074c4a4d9b4ff0bb8980ce3c9d602dc23329924739c20b38e1f0008b",
+        "proof_sha256": "38d3ed9d35b6d1af98e3c45b72dc3561848a5b50c3a4a4bb11e3dccebc20e80b"
+      }
+    ],
+    "review_sha256": "3ee599289c76caf3eb8be61ce7a33e5d157a48898cbf947ec0680c31d668d639",
+    "section_sha256": "a28eaece55145f0e27c088dcbd3df7d13b781b155cd0f78151b76f784599b35a"
+  },
+  {
+    "id": 77,
+    "proposal_sha256": "b946aa038151000ec824f5be175a297a9047e915110260ac51089b3289329fc2",
+    "decision": "già_applicata",
+    "review": "-",
+    "reason": "Le tabelle 29–30 sono sulla pagina stampata 20. I due intervalli e la diversa base temporale coincidono già.",
+    "bindings": [
+      {
+        "order": 77,
+        "location": "corpus/14-circular-economy.md:66",
+        "before": "ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30, p. 20]`",
+        "line_sha256": "6670820c7997b1078aba1bbd614b20dfd2270cf483fd0f60f6207530c45375aa",
+        "proof_sha256": "431eb8787cae6c4fcc57e7327463131544bdafc5af1aefeb768b5bc02a3df530"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "proposal_sha256": "7159738e34a3d755d98ae26b02c43994e55f7505184376684d0a982cc30ef32b",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "C23 della V1.3.2 p. 40 consente la quota di spesa solo se la percentuale di emissioni non è disponibile.",
+    "bindings": [
+      {
+        "order": 81,
+        "location": "corpus/15-supplier-engagement.md:101",
+        "before": "Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C6, p. 36; C17, p. 38]`",
+        "line_sha256": "cd6c0a8a9061c65a9208f097bdbbd79f507c3b411e6f889e4b1d3694a12577c3",
+        "proof_sha256": "1d957d100dbebaa9444c804a8799703073bb740e82bcb2a355bf8c5852820199"
+      }
+    ],
+    "review_sha256": "e1276ab15f4b4992ea68a019868a304f677f6c1a25db951e9ad8eb5abdb5c288",
+    "section_sha256": "2a0540d72d265f743c7abf83233a1b1315cebb6be4ce20d6a671790e092dc59a"
+  },
+  {
+    "id": 83,
+    "proposal_sha256": "aa68ce4bd42e0a73fb426fa7aeb01d6316ac2e6648916bc838487ea8a6e1e4a5",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "Tre quarti è una media settoriale GSMA. Il superamento della soglia va accertato sul singolo inventario.",
+    "bindings": [
+      {
+        "order": 83,
+        "location": "corpus/16-target-setting-sbti.md:50",
+        "before": "For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+        "line_sha256": "f05c9c3c0ae848119a1a1e4c075bc664d231b75cbb87ad9f28925eb6a9e00324",
+        "proof_sha256": "230a2e58f87a6329d17c96a944c87316e7829e04bc863e5bb1e19b7b42080054"
+      }
+    ],
+    "review_sha256": "01bba325240db89d902487d1c992ba0fd617fb24e3b9da7a747e264887b68ce2",
+    "section_sha256": "a1edb9c5f2cb021d6eb149bca9cd680516a1bb3f1d29c364828af40e1c35a593"
+  },
+  {
+    "id": 86,
+    "proposal_sha256": "ca904757555de2fef969dce4526c3561f77a804ae5e566c71c055e2971fe24fe",
+    "decision": "già_applicata",
+    "review": "-",
+    "reason": "La guida di giugno 2025 p. 2 conferma il passaggio nel 2024. La variante possessiva è equivalente.",
+    "bindings": [
+      {
+        "order": 86,
+        "location": "corpus/17-transition-plan-frameworks.md:32",
+        "before": "The IFRS Foundation assumed responsibility for the TPT's disclosure-specific materials in 2024. `[IFRS-S2, June 2025 guidance, p. 2]`",
+        "line_sha256": "649e1a65c04a26445f8854160b3312816395f1bcb3d75d2446df8ba65dd5f661",
+        "proof_sha256": "14f6e9b20b103c2bf3bd0998bc3d77476aabfe4bee167a8ee0ff0893f5c6b626"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "proposal_sha256": "119d1b8948101e1b8643dc0d9bc6316818d35dce98bf12e1b07bfe2430e836d9",
+    "decision": "applicata",
+    "review": "riformulata",
+    "reason": "Il paragrafo 14(a)(iv) p. 9 copre il piano esistente, ipotesi e dipendenze. Il riferimento TPT non è necessario per questa regola.",
+    "bindings": [
+      {
+        "order": 87,
+        "location": "corpus/17-transition-plan-frameworks.md:54",
+        "before": "The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 9]`",
+        "line_sha256": "3472049bee8852d8c4743b3f605a0c0dd0e1921c174e0c07f63f6e5c56303899",
+        "proof_sha256": "c3ca50541eeeaafc6770a05b01812ead3da74e38e4feef87f4691efbe4bdc06d"
+      }
+    ],
+    "review_sha256": "20078121882f6528e794c8ae065d65ee8035f1adc3d7fa037ad5619903325d12",
+    "section_sha256": "bd14526f898e9e58cdb43069216f062b1a6762e32fe704ee6751e3ad5afeb5e5"
+  },
+  {
+    "id": 88,
+    "proposal_sha256": "c63aa92967282a764060633da0ad3e16e87d0df34529ef115a23de494413c180",
+    "decision": "applicata",
+    "review": "-",
+    "reason": "La guida p. 2 dichiara il debito verso i materiali TPT. Evitata l’ulteriore generalizzazione sull’adattamento globale.",
+    "bindings": [
+      {
+        "order": 88,
+        "location": "corpus/17-transition-plan-frameworks.md:56",
+        "before": "The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 2]`",
+        "line_sha256": "30248bb42ea9d5dddc796776ae9d730f97c734e9b0246b235bc8c8e88c153edb",
+        "proof_sha256": "2be68902cc1601a85e6ba882c4a24660d6b35f7b5651a7a9a1b2ddb05185ef5d"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "proposal_sha256": "5caaa7ef5197c96df6768c50dc2f61e3ab4933fb65e2a365766df72f93e117c7",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Il §8.8.5 avverte sul totale settoriale comprensivo di Scope 3. Non autorizza una somma automatica delle reti.",
+    "bindings": [
+      {
+        "order": 91,
+        "location": "corpus/19-measurement-workflow.md:100",
+        "before": "L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §7.2]`",
+        "line_sha256": "df609d7a81acbdf1073685d9de0eec08f0440505b766553bebf3922ffc1b7d03",
+        "proof_sha256": "25a93bf9f4824014fda14dd3d6c5f14062e108adebd9b5ee57567675dad80d35"
+      }
+    ],
+    "review_sha256": "454d7a2f278782e56e711209543386f0ab2422524e9c8d147ef49d3c6e42544b",
+    "section_sha256": "7189170552a8c98a2ecaf4ed9b9ab237f6e61daeb3b12d2dbbd1add6c34b8683"
+  },
+  {
+    "id": 94,
+    "proposal_sha256": "b66795048732dbca0e3b482369f41fd1db3968bc149144fb6e3d1e3962a66538",
+    "decision": "duplicata",
+    "review": "-",
+    "reason": "Come 33, il §1.5.1 contiene la condizione di mercato. Uniformata anche la ricetta di calcolo.",
+    "bindings": [
+      {
+        "order": 94,
+        "location": "corpus/20-calculation-recipes.md:44",
+        "before": "Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`",
+        "line_sha256": "91c4789ef62658baf8fdb29942c55fc562ac1a167ffff6f33776fbf5b92103d9",
+        "proof_sha256": "f1702f330e5e1f358697a33bad72f37816ef2f1f46a35f26519c3f1293ba1bf0"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "proposal_sha256": "88f15913800d8ae762e34bb79583774dd033985a595718a320409ee20823cf85",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "IHS pp. 4 e 31 distinguono torri a fine anno, energia del gruppo e diesel. 3.833.903 / 37.590 arrotonda a 102,0, calcolo redazionale.",
+    "bindings": [
+      {
+        "order": 100,
+        "location": "corpus/20-calculation-recipes.md:134",
+        "before": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`.",
+        "line_sha256": "aa42ff67afde257bd8a3fdfa18a2eac4eaf8c74ac5d35b445c94b5d664beda81",
+        "proof_sha256": "977b27e1257240b834e9b4f12e042f9972528251dd2bef8b15aedca50f69071c"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "proposal_sha256": "19920916098903b562c47dc34e5a2e9a816404d0fa2065dc74a71748461c788f",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "American Tower nota 4 distingue la Categoria 13. Cellnex p. 97 misura energia degli apparati e IHS p. 31 il diesel. Non attribuisco proprietà o utenze.",
+    "bindings": [
+      {
+        "order": 101,
+        "location": "corpus/20-calculation-recipes.md:138",
+        "before": "American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`.",
+        "line_sha256": "d223f6244d0c30460d336263f34ae29baad2042ef7f7f8c31d4b33d0559b9c70",
+        "proof_sha256": "6824ceb2516622e4c2df24a6d6103712b059ea77347259cf2612b9cbbf861cc4"
+      }
+    ],
+    "review_sha256": "1146e5fa2ec7ee390d664d38e5da17da6ec92efb1679cbbeeb89a1983ca39fcf",
+    "section_sha256": "a4fb3bcaa659ea56f5b3055b03fd7c176e351c9451bdde8666dc9cb882472a99"
+  },
+  {
+    "id": 102,
+    "proposal_sha256": "92fd9cf837988e09aaccf5853eec69d14328185121b293b22ae92413a816ba39",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "PCAF §5.3 p. 67 definisce il denominatore come capitale proprio più debito del progetto. Il costo totale non è la definizione.",
+    "bindings": [
+      {
+        "order": 102,
+        "location": "corpus/20-calculation-recipes.md:166",
+        "before": "For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, \"Attribution of emissions\", p. 67]`",
+        "line_sha256": "96b7d3431d56f4612d5c77eab64b7acdf918b008e24d08b1290275e3b496d8a4",
+        "proof_sha256": "5c9085b647cb1f80283809515c9aa9adb3dd4e0869080230e6db6d9f8a838662"
+      }
+    ],
+    "review_sha256": "f447bfaccf86f40d6d74606fb6c34f552908b27bbc08b69d0f49fe179c454faa",
+    "section_sha256": "a1492db33604fc1d6656fc1e2c3dfecbaf9c527d5885f5beaeb8fb5b74bd9767"
+  },
+  {
+    "id": 107,
+    "proposal_sha256": "c7050188ffa7a407db33ba66ce832fca1a57c594f019468d8fbcd4de29548785",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Art. 5(1) distingue il 19 marzo 2027 per gli artt. 1–3 e il 26 luglio 2028 per l’art. 4.",
+    "bindings": [
+      {
+        "order": 107,
+        "location": "corpus/22-csrd-esrs-2026.md:36",
+        "before": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.",
+        "line_sha256": "6bdecd5a9a87a2c375ff827fa5a6c383a58d0ceb942c4945aefb04b73c300a7c",
+        "proof_sha256": "e453fb8fcd81665fe562d932435690e9cded02f02f4b4a9c27cbb177e895ed39"
+      }
+    ],
+    "review_sha256": "78af657617443e6251a9656816ee53533e27cfb248e93bc3759e8060feecea2a",
+    "section_sha256": "9a41a1de45527d1fbf91077cf2e332666b963353b080df59cdeee0262a2b7e5b"
+  },
+  {
+    "id": 108,
+    "proposal_sha256": "3911e10c89e119bb801ef2a1e346eb1762d5ab6782daa2a9bf015223fcf8c15e",
+    "decision": "già_applicata",
+    "review": "accolta",
+    "reason": "Il considerando 31 è già indicato per l’esercizio che inizia dal 1 gennaio 2027.",
+    "bindings": [
+      {
+        "order": 108,
+        "location": "corpus/22-csrd-esrs-2026.md:36",
+        "before": "The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`.",
+        "line_sha256": "6bdecd5a9a87a2c375ff827fa5a6c383a58d0ceb942c4945aefb04b73c300a7c",
+        "proof_sha256": "9067e38322a5b839c617b68fe81a42159565813574430d957edb7fc0b1fbf4d1"
+      }
+    ],
+    "review_sha256": "69d28b813f39f6eb6a61a74651234f128b9e3b777dc1a750582e44d934bda461",
+    "section_sha256": "4e858434ae43125fcca33b94b75409686c2c722a2f1b339c7a7a9d274267323d"
+  },
+  {
+    "id": 123,
+    "proposal_sha256": "ddcfba5b6313e56f3701188d63a64a145ab72d8bb54b85a683ea0802cd245948",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "ESRS E1-8 30(a)(ii) e AR 23(b) richiedono entrambi i valori e le informazioni necessarie sugli strumenti. Non è un duplicato del solo §1.5.1.",
+    "bindings": [
+      {
+        "order": 123,
+        "location": "corpus/22-csrd-esrs-2026.md:81",
+        "before": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`.",
+        "line_sha256": "7781b257703d43e69b2a97680b94f63c3a23f7d7587be5b010877148562db360",
+        "proof_sha256": "09902a783462ae68b16b8c3601dfc9eb9b0c738535bb67dcd5d7a94cb5134694"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "proposal_sha256": "96518e44cf7d69b16cf1f1162b5e86495ca9e818ac281457932f685e730553ff",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "AR 24(e) distingue aggiornamento annuale con dati correnti e inventario completo triennale o per eventi significativi. AR 24(f) riguarda PCAF.",
+    "bindings": [
+      {
+        "order": 124,
+        "location": "corpus/22-csrd-esrs-2026.md:83",
+        "before": "Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.",
+        "line_sha256": "b62a603a86ee2b9a2a69022bf0836d1a2c55a30f28423810e0b5d17c4ee73c60",
+        "proof_sha256": "2550d377a75274be08b60586df3573cd4a9887cf7e906576a76194c5a9a23629"
+      }
+    ],
+    "review_sha256": "a3761edc040a95e4a7fb473954f44d06603c446f9e022075d0875427372ed56f",
+    "section_sha256": "5487a54a2f1d200d07da09b8e475d895d3767cd5a28423cf92ac9837a41a2af6"
+  },
+  {
+    "id": 125,
+    "proposal_sha256": "ecdbe3fb3d0c1293c7f2e31606f0f545646b48f019cf43f550cfc81b4920f54d",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "Paragrafo 30 e GDR-M 49(a) distinguono emissioni per categoria, metodi e fonti. Evitata una prescrizione autonoma sulla descrizione dello screening.",
+    "bindings": [
+      {
+        "order": 125,
+        "location": "corpus/22-csrd-esrs-2026.md:83",
+        "before": "The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`.",
+        "line_sha256": "b62a603a86ee2b9a2a69022bf0836d1a2c55a30f28423810e0b5d17c4ee73c60",
+        "proof_sha256": "7516d1287ba4559d1274964a326ec46e6db92093ab68f87a10b9e05cf9847b6c"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "proposal_sha256": "79cf942c1fbbf5638f42f5fd8d333b76878faa7daec653934f8c2bec1371dce1",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "AR 24(c) richiede di identificare e comunicare categorie significative in base a grandezza e altri criteri, fra cui spesa e influenza.",
+    "bindings": [
+      {
+        "order": 128,
+        "location": "corpus/22-csrd-esrs-2026.md:91",
+        "before": "The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`.",
+        "line_sha256": "665ea4f8b4a0f98d1a20ad5a477fd18d1ca71dad8fdcd4ed5673bb8f7ba51ede",
+        "proof_sha256": "31e68cc7d6f9d3d1c2f112418e8b033d7575502167be130f261cc2caca6ca4f5"
+      }
+    ],
+    "review_sha256": "48f3a3dc63099323d4a5bdc7ccddcff251f59a36ea75310e0b0fddbb293cc5f5",
+    "section_sha256": "5a2eee991f5c3a4d25616736d38131f8463c977b92995d628425703b25439b2a"
+  },
+  {
+    "id": 129,
+    "proposal_sha256": "97dad4b2a4c227fe990c51a4142436ea006e2b06db9f092b19bcd0c2a83bb3a1",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "AR 24(e) prescrive dati di attività correnti. GDR-M 49(a) precisa quando esporre metodologia di stima, ipotesi e limiti.",
+    "bindings": [
+      {
+        "order": 129,
+        "location": "corpus/22-csrd-esrs-2026.md:93",
+        "before": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`.",
+        "line_sha256": "da7f49dd1a0d50be896cb106bbb08ec30661bc6b4c1c509505343b17923bbc14",
+        "proof_sha256": "76a9bda298bbe3828bee050f1ab86574b8d72f9bb6bb2e040ad7f62f1f2ebf46"
+      }
+    ],
+    "review_sha256": "42d51322bd80ebb059643122dcb876ced2e10052e168c230a7f5ba2d3d13d66e",
+    "section_sha256": "4a3fafff4b4cd60e3838224aa338dc10ed9d0635476429d8e4c0bbd98e0c0b67"
+  },
+  {
+    "id": 130,
+    "proposal_sha256": "bc9c52c4a0db7cffe7fe904a1cc0cbb27f6cd301cdea4597fff0535c311a6bdb",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "ESRS 1 §123 impone la spiegazione se mancano informazioni necessarie nei primi tre esercizi soggetti alla rendicontazione.",
+    "bindings": [
+      {
+        "order": 130,
+        "location": "corpus/22-csrd-esrs-2026.md:95",
+        "before": "The ESRS transition allows an undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`.",
+        "line_sha256": "c2e0520882d82fb65d9d985dc63a133a4a0aa0eb12cad630800f2fc78118e15b",
+        "proof_sha256": "bc6b50f7b1a5402162f8aea6cae69bc0da3b4b6ad3de2b98429361ee3bffdad6"
+      }
+    ],
+    "review_sha256": "c77f7d0a0cc0a8d1f5f3b61534fcc3085c4a16194cbb4da197bf8b954fff4014",
+    "section_sha256": "920a227cbe21f996fe31f2e8f8a5624b6b5d9c9df01661d5ddd2d4e1fea8ae92"
+  },
+  {
+    "id": 138,
+    "proposal_sha256": "5b310d8f6dbfe4d61324b59ba8e93be32de05e42c57098491b8c0e637d0ea4db",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "AR 19 ammette controllo finanziario, quota di partecipazione e controllo operativo. Non vi attribuisco un obbligo generale di documentare deroghe.",
+    "bindings": [
+      {
+        "order": 138,
+        "location": "corpus/22-csrd-esrs-2026.md:122",
+        "before": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`.",
+        "line_sha256": "a9f05aaf7b6a3d950f64994718883ad8bf8f8baf1f46a26e7546003d2908b040",
+        "proof_sha256": "d8d6709d812692b338782ded3cd1c7ea6ae501a7bc33d241eb62f4f8ec51969b"
+      }
+    ],
+    "review_sha256": "9568a5442deab1c7738bd961aeeb4e056d4c9622c19f4427b70713fc4137a739",
+    "section_sha256": "c5d8d57e9cd495d0163b77f8d43171e53e11168d20e1ad742a9fcc1665dd2dd8"
+  },
+  {
+    "id": 139,
+    "proposal_sha256": "ff3adb2bb6d1973c17003345b42adfe9892fbcbba6d90ea93590d51ee4d5c0c3",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Paragrafo 30 e AR 23(b) coprono i due valori lordi e le informazioni sugli strumenti necessarie alla comprensione del valore market-based.",
+    "bindings": [
+      {
+        "order": 139,
+        "location": "corpus/22-csrd-esrs-2026.md:123",
+        "before": "**Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`.",
+        "line_sha256": "ed84a82f41642500f50fe9e71934f4b0d280d8538764a0db4b17de30a7d20f00",
+        "proof_sha256": "6506a0b807484c99dae87729e558e53dce66da2e0154191a7a5884dd41abe289"
+      }
+    ],
+    "review_sha256": "19458f700f5733ac7402c796f7af4372ffa59693a544a36efcedc89a8e87cb98",
+    "section_sha256": "b4648414b7942d513f652df491d9d9dd866cad5b7d5b660fa5a5aec6584d17d2"
+  },
+  {
+    "id": 149,
+    "proposal_sha256": "37df91a6ba4ba80d12ffb1e44d0b57bfbf39edc4dd4351fedb1f04423ad16216",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "E1-6 §24(a) precisa quali quote e ambiti indicare per obiettivi combinati. Evitato di attribuire a quel solo paragrafo il contenuto di AR 14.",
+    "bindings": [
+      {
+        "order": 149,
+        "location": "corpus/23-esrs-e1-1-transition-plan.md:50",
+        "before": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.",
+        "line_sha256": "7db8b689ddf9e32e48cb94bde1bc8b653b6772ae8f304593629f2e225a218772",
+        "proof_sha256": "9a9b3b379273c96a62a8819831bbb4d1555461119c23433147324edca6f3da9f"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "proposal_sha256": "f91f46cea3a2efc079b445bd99ca03ffd872cde03d8b107178efe330cba7129c",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "E1-1 §12(a) elenca leve, azioni, investimenti e finanziamenti. Le tappe sono un elemento del modello TPT.",
+    "bindings": [
+      {
+        "order": 157,
+        "location": "corpus/23-esrs-e1-1-transition-plan.md:96",
+        "before": "E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.",
+        "line_sha256": "380e91fd496208281eb8f7999c7d5edc31cf75362029b8ca2fab06fb1470f7bb",
+        "proof_sha256": "52c2451f705b7451f8f5e69a7987b2277f762f93e91a567f2f13da90ffceb202"
+      }
+    ],
+    "review_sha256": "fc5852bdebd3e2c2873b90b0ef70b3b19eb7f5c4da9c2b4c47463b396cd6e733",
+    "section_sha256": "2e30b0cdd02654566baf7e7404a09a2840c527135f560550bc443ca6cb48e5a6"
+  },
+  {
+    "id": 162,
+    "proposal_sha256": "99ffb271c4c4d3103c6531d7188570eb7ae8b2df18f1f9ebebc517156ab46b01",
+    "decision": "già_applicata",
+    "review": "-",
+    "reason": "Le due frasi coincidono. Il §5.5 p. 38 copre il servizio acquistato dal cliente, distinto dall’uso dei prodotti venduti.",
+    "bindings": [
+      {
+        "order": 162,
+        "location": "corpus/24-data-centres-ai-demand.md:27",
+        "before": "The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Category 1]`",
+        "line_sha256": "531f57253dc76fd82b0ed6b7d8bdf67ea0cc918859c8afab12b3fa063a120858",
+        "proof_sha256": "b491c11ef9a59a6ef72a8accd704139f8eb77d85890b6f72480c17e3f93d5ff5"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "proposal_sha256": "4f50147e2c447bb332c37067b5bea4a77ea7430b29e99d0cbbd9752fac7b3989",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Le due versioni della scheda coincidono. Gli allegati II e III definiscono energia IT e indicatori. L’utilizzo rimane un consiglio operativo.",
+    "bindings": [
+      {
+        "order": 165,
+        "location": "corpus/24-data-centres-ai-demand.md:49",
+        "before": "Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`",
+        "line_sha256": "a7fae553b67cafbeba64f539064be87822048406a77555973f986a4768999aea",
+        "proof_sha256": "9314ed5f6a832b2cb46403eba4b6504bfa3dfc95d01f901b7be6d4acf9dd8a13"
+      }
+    ],
+    "review_sha256": "19e499e8e40f3992af64f8fc1556d1e47b182e788139afe8a5f553f9c9dee04d",
+    "section_sha256": "b9efe17dfab26729b9c3475cb5ab2301f047b6edec7a37f4cd0d6690850011f4"
+  },
+  {
+    "id": 166,
+    "proposal_sha256": "1308ea64183e368f415a781fbc978c2a8dca3e58e887938d9cb6f74d18fad4c1",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "La guida p. 12 raccomanda di descrivere caratteristiche e certificazioni. Non le attribuisco una regola generale sul perimetro dello strumento.",
+    "bindings": [
+      {
+        "order": 166,
+        "location": "corpus/24-data-centres-ai-demand.md:51",
+        "before": "Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`",
+        "line_sha256": "d15c6276a5409f23270f309a471c8dff600a9daa36341bccc9847a69ad3406cf",
+        "proof_sha256": "1acbf2b652fcf2ded324ec747aa04b64853307c5c7d620caa2174cef0ecd22f6"
+      }
+    ],
+    "review_sha256": "ed72ff0201c892d79c194e348d3175555c81439401c1048cf9e6d62ab2a2fcc2",
+    "section_sha256": "d76cc9589c3ca2846e34c385a09bbd0382c6be029bf65a6ebdb4b5ef939dd98f"
+  },
+  {
+    "id": 167,
+    "proposal_sha256": "6e7d0eb81211550c4106ceeae310b0864bb300d85f71e1d8eca76d7af170f41c",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "La tabella 5.5 classifica gli acquisti energetici. Eliminato il giudizio sulla frequenza delle omissioni.",
+    "bindings": [
+      {
+        "order": 167,
+        "location": "corpus/24-data-centres-ai-demand.md:53",
+        "before": "These streams are easy to omit when the reporting focus is electricity. `[GHGP-S3, §5.5, Category 3]`",
+        "line_sha256": "9a0ae98320ebf82ca838521a3001f79160831542a94f5bcade6a12213cae58ec",
+        "proof_sha256": "179cbb9e9ff9e4f7ff8d793b7e0129d7f849af640278982070c352ea9db2ad94"
+      }
+    ],
+    "review_sha256": "b000958c2df6c21e5977140e19eaa50d830edea266650f4f3324b5b6bc4b5e1d",
+    "section_sha256": "ecefd630e19235e7f3285872715c25ec1e737f41698db9afcdc9460abbb20c9e"
+  },
+  {
+    "id": 168,
+    "proposal_sha256": "714a947a8cfc56748bea615f44260e4857895fdcfd13118a6411a85b2f5986fd",
+    "decision": "obsoleta",
+    "review": "-",
+    "reason": "Entrata e uscita coincidevano. Il corpus rinvia già al Box 5.4 pertinente, non al 5.3 della proposta.",
+    "bindings": [
+      {
+        "order": 168,
+        "location": "corpus/24-data-centres-ai-demand.md:57",
+        "before": "The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`",
+        "line_sha256": "3947d203492c68d4275099c37efd89c5567f68ef4218d8fe89fa3d230f82a4b5",
+        "proof_sha256": "0ea11f7e4a2dea160288459d4cfe5bd424205dc62f225ffa8100da764c228f7a"
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "proposal_sha256": "718911595ae28a38efcc79d52071580e0e75ce20fcd7c0d9c6e4d47da1423c75",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Il §5.5 p. 38 esclude dalla Categoria 1 quanto ricade nelle altre categorie a monte. Confrontare la PCF con il servizio è un consiglio.",
+    "bindings": [
+      {
+        "order": 169,
+        "location": "corpus/24-data-centres-ai-demand.md:59",
+        "before": "The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`",
+        "line_sha256": "89b2002732442adb5a422d000aca20036ea735f349486be67bbda94da4b0912e",
+        "proof_sha256": "98ebc725ad14e99d6f311ed2c83cbac88fa82d1713a15ebf1149096c8eb5dd55"
+      }
+    ],
+    "review_sha256": "e51cd04b27dc99d8e8eda1199fdde6881a5d31d4412db78565c53f4ee15d9874",
+    "section_sha256": "686201e16de13bebec7e881bc649401dc103b4c3ee9f2235dcc4a13cd1fb83b2"
+  },
+  {
+    "id": 172,
+    "proposal_sha256": "7b16824e7745668496d0983037ca5294367781e20702480e1b877408c2a54cd7",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "§7.3 e §11.1 richiedono tipi, fonti, qualità e quota calcolata da dati dei partner per categoria.",
+    "bindings": [
+      {
+        "order": 172,
+        "location": "corpus/24-data-centres-ai-demand.md:67",
+        "before": "Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`",
+        "line_sha256": "7eb4c1c2326a4ea983866872e7fd384fa5a967fac9bc7a6b978c105e777b930f",
+        "proof_sha256": "14df760237b32e0c27442ea1188906cfe857be43725b11550014c182e26b9c1d"
+      }
+    ],
+    "review_sha256": "900ae389969f26841e44ff98ef933ce42447013e27bf79aeb3b322804545b5d4",
+    "section_sha256": "2a4a042fe0e34b8562113b6d656e6234d3401496c82637b911a3e29da21dee05"
+  },
+  {
+    "id": 173,
+    "proposal_sha256": "69b92be2f92f083715c3db0c13ae7c0dc61b614c44b8fdadf299330350379550",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "Il §2.3 tratta unità funzionale e confine. Sostituita la previsione di un doppio conteggio automatico con questa indicazione.",
+    "bindings": [
+      {
+        "order": 173,
+        "location": "corpus/24-data-centres-ai-demand.md:69",
+        "before": "Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`",
+        "line_sha256": "0ad319dcfc78ba012f987e6098aaa78bf6771f9b0a9be337702fbbfe6b7b1c1c",
+        "proof_sha256": "5b61442e41e4fe2d1e40fbd37f40b099960f23c06dca5ae415240257406d6d4a"
+      }
+    ],
+    "review_sha256": "64d5f8ff5115d81ef83d2c457b976775492fba78617ef13118a37ce090b57ba5",
+    "section_sha256": "5db38a038dd903fcde2775488ff99f17ef81aef0ba6709ec633a6f0ce2f7328a"
+  },
+  {
+    "id": 175,
+    "proposal_sha256": "6a6b06b5ae42c9fba905a804e9bd11f4dcd8be9dd056e3c0698f702320164c4d",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "L’allegato II elenca grandezze energetiche. La richiesta al fornitore è operativa. GHGP-S3 §11.1 richiede comunque di descrivere i metodi di allocazione per categoria.",
+    "bindings": [
+      {
+        "order": 175,
+        "location": "corpus/24-data-centres-ai-demand.md:75",
+        "before": "For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`",
+        "line_sha256": "fd80c432cb31a4665d3b50ca1457439ea5da3ede7cf849981fb28d3201daf071",
+        "proof_sha256": "ac903370f30c466ee81bedf80bd48474613943331226c2ae87999be9bfd1643e"
+      }
+    ],
+    "review_sha256": "eb83eec8f6aae15d5332ebcca3e85d7ea52820ac34c19cbf8a3e2ede92e444b6",
+    "section_sha256": "f0d8392543d93e7219673f5723510aa634e0ef579d3ac59aa7c3b28333675395"
+  },
+  {
+    "id": 177,
+    "proposal_sha256": "6c2a215444ad34b33c6e993d6ca7257fd6e828924221f620a7f8ea2e9aa12de7",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "§7.3 p. 75 elenca cinque dimensioni di qualità. Le ipotesi per confronti AI sono consigli interni, senza conclusioni universali sulle metriche.",
+    "bindings": [
+      {
+        "order": 177,
+        "location": "corpus/24-data-centres-ai-demand.md:79",
+        "before": "A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`",
+        "line_sha256": "07e1a42d2b4509f7b231dc0b14b98ae9436bd74fb7b8db0fdcc25f702b460e2a",
+        "proof_sha256": "5b63a1b785ea81c9bbec9eafd68a6d14592ba71b1eca067230108e592d46ffda"
+      }
+    ],
+    "review_sha256": "11563daa8a6f2b711709173c3f62476f8d086bbbc599dd89bd60cbf008d30c16",
+    "section_sha256": "b94a6f9f32e627b1e1f5e2b7c0fcc620e0ce0c30265b3eaaf732a0481f1dfb0c"
+  },
+  {
+    "id": 179,
+    "proposal_sha256": "92edd7cc04b735822a3e2bec84e33b106318386489247e1a1205d7ac0b054b2c",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "AR 24(g) p. 74 riguarda servizi acquistati, ove applicabile. La sola proprietà non classifica tutti i consumi o gli apparati.",
+    "bindings": [
+      {
+        "order": 179,
+        "location": "corpus/24-data-centres-ai-demand.md:85",
+        "before": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`.",
+        "line_sha256": "871c9faece67c856d6911b5c28600096486fa62d151be8a51038adae6e9a0099",
+        "proof_sha256": "1c8b6c3a5650599aa362484e7a6bca1b50b8ed2b2f2b16d4311eb3231e2c9452"
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "proposal_sha256": "3c93c6dab4559e640bf96151c1b66ffed095651a0a9696ed1c8721be8e76c947",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "§11.1 p. 119 richiede metodi e ipotesi per categoria. Hardware, vita utile e distinzione addestramento/inferenza sono consigli. L’allegato IV riguarda dati aggregati.",
+    "bindings": [
+      {
+        "order": 182,
+        "location": "corpus/24-data-centres-ai-demand.md:87",
+        "before": "For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`",
+        "line_sha256": "e1860c2bad00f9ece4b05460aa7e861ed3a88e34ccaf7da6b1d7394141211f58",
+        "proof_sha256": "098e5711c2ebee0678ebdd1503ae44ad7c2c3fc92aaedb4a681ab52c6dc761a2"
+      }
+    ],
+    "review_sha256": "248ad512d07b6fcdc21e6e0bf003e0f88dd02de029f2b22fbe9fdb05bdefe320",
+    "section_sha256": "0901d5a8cca1db8b3c81aa4a6ed26264fdbf2c9e68a6ac4904cc7b4d5403bc84"
+  },
+  {
+    "id": 183,
+    "proposal_sha256": "9cbf814685e4607f97c0e44e3f3c515bad16047ac99a9f0b88cab11d095cd350",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "L’allegato III(a) definisce EDC/EIT. Il solo rapporto non determina intensità carbonica o emissioni incorporate. Resta da verificare il rinvio ISO.",
+    "bindings": [
+      {
+        "order": 183,
+        "location": "corpus/24-data-centres-ai-demand.md:91",
+        "before": "PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`",
+        "line_sha256": "0f90e40a100950a7d6acfa8867753220e0e60a383539188ca4a7b7781b77e0dc",
+        "proof_sha256": "601815adf8ec30cf42da43708cd0766f92143b94f600f7ebb3d00bf67ab409c5"
+      }
+    ],
+    "pending": "ISO-IEC-30134-2 §3.1.2"
+  },
+  {
+    "id": 184,
+    "proposal_sha256": "2e0d0d7c4d06bb2ac1a7998e19a89e940d91c1c8a598cb5722c11856abc9bcb2",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "Il Box 5.4 registra una volta l’acquisto. Una vita utile più lunga non ripartisce le emissioni nell’inventario.",
+    "bindings": [
+      {
+        "order": 184,
+        "location": "corpus/24-data-centres-ai-demand.md:93",
+        "before": "Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`",
+        "line_sha256": "59b1d236e1625c2f68400352a04a6e406dfb372ebb2f27ca8638937f9d876168",
+        "proof_sha256": "71fb1ba9cabd1ab35137a803c0792530de00bf34c5e5e8c65697aee38d525d23"
+      }
+    ],
+    "review_sha256": "8e08ddb7b2db462273ff69734735a4f147059d7b55b9eff1cff725944e1300f9",
+    "section_sha256": "ea7e55c193102df1ebbb878e9d91f9a58001968dab2a24d737aecb3e3bce3c0b"
+  },
+  {
+    "id": 185,
+    "proposal_sha256": "670a26feb472056bcb3e0a17a4a1c139ea413f1c8439749cd5cecdb88e8ee007",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Il §7.5 sostiene i criteri per gli strumenti contrattuali. Non deduco prescrizioni su materiali da costruzione o PCF.",
+    "bindings": [
+      {
+        "order": 185,
+        "location": "corpus/24-data-centres-ai-demand.md:95",
+        "before": "Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`",
+        "line_sha256": "37f9904e3f1146580672a908d9593bc15861435c61702bf0be80616994940281",
+        "proof_sha256": "b4581469e3c0b5be8ea37607d0aa36756cb2a0e320e51d3674b57c712545f7f5"
+      }
+    ],
+    "review_sha256": "0e55c0585c7b80f937d7a5b691dc2e50d8286b215c4bf2649b585f2fb13401f8",
+    "section_sha256": "121f417c282ac9360ecd5b1ffd6a6c03a70264ae0939e49c7c8b686c4ade4888"
+  },
+  {
+    "id": 186,
+    "proposal_sha256": "d47be2b5a6c5c1fa8d59e402c4038ef774f8766683e858b65f838d44cd632989",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "Il criterio 8 documenta il rischio di doppio conteggio. La formula PUE non dimostra diffusione o frequenza di errori.",
+    "bindings": [
+      {
+        "order": 186,
+        "location": "corpus/24-data-centres-ai-demand.md:97",
+        "before": "The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, \"Energy for AI\"]`",
+        "line_sha256": "3441aa33e84e492478c18dcd1d29cdbfdc71f0a422587ad3d3a43b556d7cd8d3",
+        "proof_sha256": "acf6e4194521b86c1cf9a08d90e5a09e53986883dddd9ecee789bb4593aadc71"
+      }
+    ],
+    "review_sha256": "6bb1286f600c093dab515d3d8e30b5a82d9bcef78610b62fc0798071b1e83204",
+    "section_sha256": "d6f0a6531bef7a5e8dcce3209e963e4d7f4ec719b8742b7a3ebf48b9494af73b"
+  },
+  {
+    "id": 187,
+    "proposal_sha256": "ccc701cfaf7abca59eb803336db3cee581c5b3885718a44c9199603bf0855f92",
+    "decision": "corretta",
+    "review": "riformulata",
+    "reason": "GHGP-S3 pp. 39–41 distingue beni acquisiti e filiera energetica. EDC include combustibili, quindi non vale come elettricità acquistata. Nessun ammortamento. Rinvio ISO in sospeso.",
+    "bindings": [
+      {
+        "order": 187,
+        "location": "corpus/24-data-centres-ai-demand.md:101",
+        "before": "Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`",
+        "line_sha256": "5b244c5882ca1a842303fc2aef29f6305bb671a095c663582205bf213ab04f38",
+        "proof_sha256": "e73894531217cc6e7c95e44057902a251f83a411ecca3474dee9b0ddcaebf866"
+      }
+    ],
+    "review_sha256": "206ed949ad80b3e71615782b0223214b450005d7827f086fb64f60b4784b9f28",
+    "section_sha256": "f9a094b6e7f15c9efa4d14e1d23b81f55240f227a8426c1cc500d4a49399e471",
+    "pending": "ISO-IEC-30134-2 §3.1.2"
+  },
+  {
+    "id": 200,
+    "proposal_sha256": "d5c2fcddfe139654f2df358228005eb291dd4c4723a09cdac42d9ee3b1bb1408",
+    "decision": "respinta",
+    "review": "-",
+    "reason": "Il documento è Telefónica. Le cinque categorie a p. 113 sommano 1.970.583 e la Categoria 15 a p. 114 aggiunge 35.060. Totale derivato 2.005.643. Rifiutato il rinvio a Orange.",
+    "bindings": [
+      {
+        "order": 200,
+        "location": "corpus/reference/company-data-cards.md:150",
+        "before": "The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, pp. 113-114].",
+        "line_sha256": "18e19b78e011b3d40ed1bec0f044ef962ed2d2f0f00c98de3ff37a02b241bc5c",
+        "proof_sha256": "6b31bf10cbc610a783a427eb5368f0687d50026e25c24bf585f4c1f1eb68a0a2"
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "proposal_sha256": "6f8542872d952836bf6c1d4c8782ea13543d8ce5d9d6db977d7532a134baffb5",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "Orange URD p. 381 esclude Orange Energia dal 100% del fatturato consolidato. Conservata la chiave bibliografica registrata.",
+    "bindings": [
+      {
+        "order": 201,
+        "location": "corpus/reference/company-data-cards.md:160",
+        "before": "Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]",
+        "line_sha256": "c7015e84afa47400b5201e98a4a02345f9af04aab3aa54776cab62ff935c6cff",
+        "proof_sha256": "07883cf8b38f3a6f408ea76613cdd9d688346c4a09f52a2d010d6830a47b3318"
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "proposal_sha256": "a0baf0f12a6956439b25db5db25424b551972fc3769abae93b62530de00442ea",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "La tabella Orange p. 381 conferma il 79% di dati primari. Circoscritto il rinvio con la chiave URD registrata.",
+    "bindings": [
+      {
+        "order": 202,
+        "location": "corpus/reference/company-data-cards.md:162",
+        "before": "The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 381-392]",
+        "line_sha256": "9e3dc6c7bb6b238c125896db647f218d919a90701c6a2363a6d530566297bbb4",
+        "proof_sha256": "0d90e764f4c96cad842ab669e13cc89236068be7afaa0b4763428856ce22d5c5"
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "proposal_sha256": "1312a7b1b6eef6a88c487032d3e196c5d6ed53f97934b94a989316b71797e940",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "L’art. 3 del regolamento ESRS, non quello della direttiva CSRD, stabilisce la decorrenza. Tolte le dichiarazioni di conformità non provate da questo articolo.",
+    "bindings": [
+      {
+        "order": 215,
+        "location": "corpus/reference/company-data-cards.md:200",
+        "before": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`.",
+        "line_sha256": "dc20db876726594368a43f0fc5ecfb5faff867cf3d38647c6455d16d7ccc1f2d",
+        "proof_sha256": "3d1285367a21efbfe743f46df6182b51efcb1cd7fcd12def6e93562b3b0e740a"
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "proposal_sha256": "cfe106a2a0677fc3a0383d6894380e0e274357d3ee3e727b42d94cb000fe5ad0",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "TIM p. 193 indica otto categorie aggiunte e rettifiche ai dati 2024. Non prova che le altre cinque siano rimaste invariate.",
+    "bindings": [
+      {
+        "order": 219,
+        "location": "corpus/reference/company-data-cards.md:202",
+        "before": "The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, p. 193]",
+        "line_sha256": "dfe7bb07a778cf54f8198e4e9522fb5f248eb1d63fc1cc978e6afef9d16b21a9",
+        "proof_sha256": "34ff8f73f5c1b42de85f2f9febc0e83d8dd348d1cb3cbadbf8182e05fbaa2b3c"
+      }
+    ],
+    "review_sha256": "2aadfaa03c6d8cfdf12ef1a6f98e8d2bd6591831c79cc42e8ce15bce61b58b9c",
+    "section_sha256": "d378482f53dc573e0e6c5c9ee5cf186b28314ba23ba58364405f0e9cb7b3df24"
+  },
+  {
+    "id": 245,
+    "proposal_sha256": "a334e1cace3282c2e6f68b9d8daea774f3e27ec7ede9a88694794e77b46b4d70",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Equinix p. 3 spiega gli scostamenti con l’aggiornamento del perimetro senza datarlo. Corretta anche la ripetizione a riga 347.",
+    "bindings": [
+      {
+        "order": 245,
+        "location": "corpus/reference/company-data-cards.md:290",
+        "before": "The page states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]",
+        "line_sha256": "f16a36abc2b3a682d08121cfd9b071e169b63597984be18c0224fa15d6d18981",
+        "proof_sha256": "0bd0fd2634c9ba07df8ae3d4cf5ed42bb0d68f9023d00e07673bbe0c2ee0a629"
+      },
+      {
+        "order": 330,
+        "location": "corpus/reference/company-data-cards.md:347",
+        "before": "Equinix states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025. [EQUINIX-2025, p. 3]",
+        "line_sha256": "4db271dcd1f5a426d02af8c9ee178c44ce1ad2e5653c0c4b62159311cb6371a0",
+        "proof_sha256": "e051fab1befff75d5981f94ef7a04261167159fa3f2c727fb3dd071641041070"
+      }
+    ],
+    "review_sha256": "122d03a2c0873330abee7f8306ca123996b3e30cf77eab3823bc49183d6a2548",
+    "section_sha256": "8ec1726076cc0da7b8745c39626af6bc8e2757ff30276b0ee8a0317a76a6fa7c"
+  },
+  {
+    "id": 254,
+    "proposal_sha256": "1646952331b2264ee89edfc8a7bdcc412f19e5bfc7ec1dbb4d0a9a5fe3f859bc",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "Il §5.5 p. 39 fornisce esempi generali. Gli apparati capitalizzati sono un’applicazione al settore.",
+    "bindings": [
+      {
+        "order": 254,
+        "location": "corpus/reference/glossary.md:31",
+        "before": "In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`",
+        "line_sha256": "a08501df7ec57f6d3d00e0dd5ac19c4b99b8316a2bf1dcf5c654a18745061691",
+        "proof_sha256": "150894d5f30f4bca3d1dc5ae54fa476e44f15ff0ce4f5b6656cf80ac7f5f8062"
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "proposal_sha256": "e094a514b97a32722ae20379931672f2fd05956dd71b494eacabb41b2bb019dc",
+    "decision": "corretta",
+    "review": "respinta",
+    "reason": "La guida di calcolo pp. 14–15 conferma che l’emendamento richiede NF3. Il testo originario sui sei gas non dimostra facoltatività attuale.",
+    "bindings": [
+      {
+        "order": 301,
+        "location": "corpus/reference/glossary.md:59",
+        "before": "The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`",
+        "line_sha256": "14952b2082cb28aad57d3526c08ecea28fb29a93f4bd4334f097020d339e922d",
+        "proof_sha256": "66051703fa9d16dc527da7c070bd693bf6b8a1359ae641eec3dbc24007b61325"
+      }
+    ],
+    "review_sha256": "9a18ad0f9ded10d538ed4953fe39bfd30dbef8d4b2be60fc9b7718c12d7a088d",
+    "section_sha256": "14e832d952b4c2b08fb8b80c18c7b7b84f1ae2ff112da2220525fdf96fe9760d"
+  },
+  {
+    "id": 264,
+    "proposal_sha256": "827f379431f1def08e8c8cc56da2cd0c51acdf6b5ba32e432cbd4ca8d55a480b",
+    "decision": "corretta",
+    "review": "accolta",
+    "reason": "Il §5.4 p. 31 consente esclusioni di attività dal minimo se dichiarate e giustificate. Non estendo l’eccezione a esclusioni arbitrarie.",
+    "bindings": [
+      {
+        "order": 263,
+        "location": "corpus/reference/glossary.md:67",
+        "before": "Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`",
+        "line_sha256": "6a1705f6cad5a70be06a84b5ab4b2637981685845601d8c62cf9f7b2f1c14b50",
+        "proof_sha256": "985788036f5e79d33162c3af6ba4996c15cb82e50ea77a6c2ab4f2d51e456df4"
+      }
+    ],
+    "review_sha256": "bee946df22feca39c4845dd959e43f65c2d1393634d4c8aca64c1be441bc28de",
+    "section_sha256": "8eca49ed0ba76c92b7ce0c2bb241fcbd7fc47c595f23a97b8085a57c643e9aab"
+  },
+  {
+    "id": 275,
+    "proposal_sha256": "911dfcd09972a4a07f965e2059a949fef4d5fed36ad67ffc7939c36ea5e5f6c2",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "Box 1.1 p. 22 distingue specificità e accuratezza. Non deduco una particolare causa. La coda 313 ripete 274, mentre 275 tratta un’altra frase.",
+    "bindings": [
+      {
+        "order": 274,
+        "location": "corpus/03-data-quality-uncertainty.md:51",
+        "before": "A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, \"Box [1.1]\"]` Judge specificity and accuracy separately.",
+        "line_sha256": "b32c3873ee40d4822f8ab72a93ba2ebe4d0529f9a9f8685c6e4e095cc065f347",
+        "proof_sha256": "80faf218c32639cce83239446e86b91632bb6211aed52465b872948f09433499"
+      },
+      {
+        "order": 313,
+        "location": "corpus/03-data-quality-uncertainty.md:51",
+        "before": "A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, \"Box [1.1]\"]` Judge specificity and accuracy separately.",
+        "line_sha256": "b32c3873ee40d4822f8ab72a93ba2ebe4d0529f9a9f8685c6e4e095cc065f347",
+        "proof_sha256": "994d865f94304ef46db6ab4eb5fc963f73ce72475bd6d48bab85b351246c2ec2"
+      }
+    ]
+  },
+  {
+    "id": 278,
+    "proposal_sha256": "00e18616edf7f1edb8a11dded4a995abf5754f1686ceacb11599dfc8a582c9ce",
+    "decision": "corretta",
+    "review": "-",
+    "reason": "GSMA indica un obiettivo 2030 per dispositivi usati raccolti tramite operatori. Tolto l’obbligo generalizzato sul riciclo controllato.",
+    "bindings": [
+      {
+        "order": 277,
+        "location": "corpus/14-circular-economy.md:47",
+        "before": "**100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, \"Targets\"]`",
+        "line_sha256": "3a00ca5125cc80d5649a13802c3ba13bf762df3ddf531780b875436c32169372",
+        "proof_sha256": "1b15ae13b386aa4039472f164b3e03321b370bd63c94daa30d943ce4adf7282a"
+      }
+    ]
+  }
+]

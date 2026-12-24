@@ -73,11 +73,11 @@ The bands below are starting points for screening, not benchmarks. Every company
 
 ## Category rules that are often missed
 
-- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5. The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`
+- **No double counting inside the inventory.** The Scope 3 categories are mutually exclusive for a given reporting company. `[GHGP-S3, §5.4, p. 31]`
 - **Capital goods are counted once, in the year of acquisition.** The GHG Protocol does not allow depreciating capital goods emissions over their useful life. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
-- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, Appendix B, p. 96]`
+- For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2. `[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`
 - **Category 11 covers use, not the operator's own network.** A network operator's own electricity is Scope 2; the use of devices and CPE it sells is Category 11. See [Category 11](10-cat11-use-of-sold-products.md).
-- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+- **Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company's value. `[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`
 
 ## What must be reported
 

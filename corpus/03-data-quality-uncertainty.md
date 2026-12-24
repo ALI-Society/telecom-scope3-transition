@@ -28,7 +28,7 @@ The Scope 3 Standard defines five indicators. They are dimensions of representat
 | Completeness | Does it cover all relevant sites and normal fluctuations? |
 | Reliability | Are the sources, collection methods and verification dependable? |
 
-The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]` The scoring is judgemental and must be documented.
+Box 7.2 gives illustrative grades by indicator. A different technology or geographical area scores Fair for that indicator, while data more than ten years old score Poor for temporal representativeness. `[GHGP-S3, §7.3, Box 7.2, p. 77]` The scoring is judgemental and must be documented.
 
 ## A practical scoring rubric
 
@@ -48,7 +48,7 @@ The rubric below is a working aid, not a replacement for the standard. Score eac
 
 **Secondary data** is not specific: industry averages, spend-based factors from environmentally extended input-output (EEIO) models, literature values.
 
-The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Box [1.1]"]` Judge specificity and accuracy separately.
+Supplier-specific data can be less accurate than industry averages for a particular product. `[GHGP-S3-GUIDE, Box 1.1, p. 22]`
 
 A useful hierarchy for telecom procurement:
 

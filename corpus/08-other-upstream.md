@@ -109,7 +109,7 @@ For a tower lease, the split matters:
 
 ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64, §8.2, p. 9; Table 8-3, p. 11]`
 
-**Contract clause.** State in the lease who measures, who reports and how the share is calculated. Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`
+**Contract clause.** State in the lease who measures, who reports and how the share is calculated. The split can be mentioned in the contract, and metering provisions are desirable for accurate reporting. `[NGMN-ESR, §2.2, p. 15]`
 
 **Watch-outs.** Category 8 and Category 13 are mirror images. If the TowerCo reports the asset under Category 13 and the operator under Category 8, and neither reports Scope 1-2, the emissions vanish from the combined total. See [Downstream categories](09-downstream-non-use.md).
 

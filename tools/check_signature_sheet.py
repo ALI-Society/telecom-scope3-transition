@@ -35,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import build_evidence_coverage as bec
+import editorial_decisions
 from build_claim_check_queue import split_sentences
 from proposal_rows import proposals, read_rows
 
@@ -191,6 +192,7 @@ def find_issues(sheet_rows, derived, corpus=None, pending=None):
 
 
 def check_proposals():
+    """Check a live, unadjudicated sheet against the text it would replace."""
     issues = []
     try:
         rows = proposals(PROPOSAL_SHEET)
@@ -246,7 +248,7 @@ def main(argv=None):
     derived = derived_entries()
     sheet_rows = parse_sheet(SHEET)
 
-    issues = find_issues(sheet_rows, derived)
+    issues = find_issues(sheet_rows, derived, pending=set())
     verified = getattr(find_issues, "_verified", 0)
     pending = getattr(find_issues, "_pending", 0)
 
@@ -259,13 +261,15 @@ def main(argv=None):
     print("OK: signature sheet verified against corpus (%d), pending (%d)"
           % (verified, pending))
 
-    p_issues, p_count = check_proposals()
+    # The December sheets are frozen inputs. Validate their text, the
+    # dispositions and the actual current lines rather than applying them again.
+    p_issues = editorial_decisions.check(Path(ROOT))
     if p_issues:
         print("Proposal sheet issues: %d" % len(p_issues))
         for issue in p_issues:
             print("  %s" % issue)
         return 1
-    print("OK: proposal sheet matches the review page and corpus (%d)" % p_count)
+    print("OK: editorial register binds 68 proposals and 43 prior requests to corpus and evidence")
     return 0
 
 

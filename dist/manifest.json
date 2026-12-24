@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-24T13:20:26+00:00",
+  "generated_at": "2026-12-24T19:31:28+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -105,9 +105,9 @@
       ],
       "last_reviewed": "2026-12-11",
       "chunks": 11,
-      "words": 2108,
-      "tokens_est": 2804,
-      "sha256": "1f69866cb0e83febc9eed675e97c5db03d700946ff1ef376e1e295af4abd6847"
+      "words": 2098,
+      "tokens_est": 2791,
+      "sha256": "5885a6f336e46580fba0d9fac0d69b01b8ebbd95cf5f027a3d1a130849c8f4fc"
     },
     {
       "id": "S3-TEL-02",
@@ -159,9 +159,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 1379,
-      "tokens_est": 1835,
-      "sha256": "9919735127065612d443fe28091994926724a042ee1d3ca12a729f1af9cae4c4"
+      "words": 1388,
+      "tokens_est": 1847,
+      "sha256": "87d846e9cf3d4e71d5b0a487ec0e611d028dc0d42d24cb2ef1d713d1cf3e5a92"
     },
     {
       "id": "S3-TEL-03",
@@ -206,9 +206,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 10,
-      "words": 1287,
-      "tokens_est": 1711,
-      "sha256": "efd4f04b440f8e60230cbabdad6c4060b8823ff0e58b5b041743f69b7123e1b6"
+      "words": 1253,
+      "tokens_est": 1666,
+      "sha256": "66a4eb7bf91a7d9a9db12736cc5e88048a79b76b6b254b271edde055297a832b"
     },
     {
       "id": "S3-TEL-04",
@@ -254,9 +254,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1164,
-      "tokens_est": 1548,
-      "sha256": "cc76e2e0accb5659746e12bffe86f7df6e86bcae2623b865a003d1e67bfa16ff"
+      "words": 1181,
+      "tokens_est": 1571,
+      "sha256": "fb49e105fffb28dae598bc92901ae01033ba49294c5a14b5217e64dce89157d9"
     },
     {
       "id": "S3-TEL-05",
@@ -377,9 +377,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 877,
-      "tokens_est": 1166,
-      "sha256": "f68e93c6e8f503de34ae1650a2094f99257fe6ad926a7bcae9f0a581373bdca8"
+      "words": 888,
+      "tokens_est": 1181,
+      "sha256": "90064f0fa71c4dd13f7643e4ab0710eb2e5937e18712d88dc78cd569205f397d"
     },
     {
       "id": "S3-TEL-08",
@@ -421,9 +421,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
-      "words": 1087,
-      "tokens_est": 1444,
-      "sha256": "3f1068d863835e1cca0265db5b28e786d4207e20a8847a190f8ce0e0ce7ce495"
+      "words": 1094,
+      "tokens_est": 1454,
+      "sha256": "6985c5b0d1427a169fa57d2c6d4a2bb0b3a3b2775323235681ec5f245a1609f3"
     },
     {
       "id": "S3-TEL-09",
@@ -509,9 +509,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 13,
-      "words": 1035,
-      "tokens_est": 1376,
-      "sha256": "06030882d43181f1be0b9226da1287e931b85915defdebadfa9b0c10fa43cc0c"
+      "words": 1023,
+      "tokens_est": 1360,
+      "sha256": "f7cc48b0b8bb36626ac2fd53a335cd30c66d2e34142f1d7d8993939ce3514f4b"
     },
     {
       "id": "S3-TEL-11",
@@ -593,9 +593,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
-      "words": 882,
-      "tokens_est": 1172,
-      "sha256": "0c77f30cf3bc0056cef9da831f0b52d60b8a17ca4b3a6ce0dfd020e5b3c46269"
+      "words": 897,
+      "tokens_est": 1193,
+      "sha256": "87e84e52242fc4a00696a1bc8f51fc635eb1d14ea664fcca881c01a0454965d2"
     },
     {
       "id": "S3-TEL-13",
@@ -638,9 +638,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 15,
-      "words": 1410,
-      "tokens_est": 1877,
-      "sha256": "0d5faa9829f8a7c2166417417fa35c2f32a6f2df65b42bc39ff05b3d93bee8a9"
+      "words": 1448,
+      "tokens_est": 1927,
+      "sha256": "680ea1d89fddd5ace643e3a2bfc0c1077bb62e5e7a767b170327cd2dbbddd71c"
     },
     {
       "id": "S3-TEL-14",
@@ -685,9 +685,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 11,
-      "words": 1081,
-      "tokens_est": 1438,
-      "sha256": "7e8ea61440bb80521be57ed880430e73660a03f5415ae416083bdd87d8514a7e"
+      "words": 1085,
+      "tokens_est": 1443,
+      "sha256": "28a4d369535501c587dd5afa4c997667e50e222ed96a165fb30be9cadcc383bb"
     },
     {
       "id": "S3-TEL-15",
@@ -725,9 +725,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 12,
-      "words": 991,
-      "tokens_est": 1317,
-      "sha256": "ca5d965f41a94fda22624f94cb36a069e664cbdfb344d923dc8df749d97b6818"
+      "words": 990,
+      "tokens_est": 1316,
+      "sha256": "f880c3817be927f8498df0c1e108957ef0635ba0cff94a358ec67cf00156deed"
     },
     {
       "id": "S3-TEL-16",
@@ -773,9 +773,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 10,
-      "words": 1641,
-      "tokens_est": 2184,
-      "sha256": "03f585fe3ffdb9c3909c5601da11d9fc92a300dc45d1970a61a9a93f218a7349"
+      "words": 1642,
+      "tokens_est": 2185,
+      "sha256": "c272db3dbbc111962dc38efb9f1e7231f150afb8797efecd2e1b7ed085af3c56"
     },
     {
       "id": "S3-TEL-17",
@@ -815,9 +815,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 1020,
-      "tokens_est": 1357,
-      "sha256": "bc3b1ead8636e82538aff592a2502111bffc9442250ea4b0daec15e32fbcb18e"
+      "words": 1011,
+      "tokens_est": 1345,
+      "sha256": "ec6d346ae07b0221945c40022a8cbe2adf215436b7fbc4e418ad1a69bb529b0a"
     },
     {
       "id": "S3-TEL-18",
@@ -912,9 +912,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1582,
-      "tokens_est": 2104,
-      "sha256": "bae4f169ffa2a549a346f280b1f11eb8bbb245fb6d794afff37a00c57e730e35"
+      "words": 1572,
+      "tokens_est": 2091,
+      "sha256": "5e588e636ded421597d58ebb795e7c5c7275a2ecc8a00135f88cb8c5fe5dda43"
     },
     {
       "id": "S3-TEL-20",
@@ -968,9 +968,9 @@
       ],
       "last_reviewed": "2026-12-11",
       "chunks": 20,
-      "words": 1286,
-      "tokens_est": 1710,
-      "sha256": "7ee19354edea7fa483aa042a56f828d164e4902e4ffb1a5ab7a96e72b24cc033"
+      "words": 1255,
+      "tokens_est": 1669,
+      "sha256": "1a5130d5ca04cdfd44d90836aa5dc72fa932c0566cd811a085c3c0e5388bdd2d"
     },
     {
       "id": "S3-TEL-21",
@@ -1059,9 +1059,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 4501,
-      "tokens_est": 5988,
-      "sha256": "8206938919531a2759426214f18c6635cc073fe744b8a1abccd062731aa50bdb"
+      "words": 4496,
+      "tokens_est": 5981,
+      "sha256": "99b30511883938d4f307eaa21653ce5d3b98d3ef6d23d5ac0cbc6dd3738ecb31"
     },
     {
       "id": "S3-TEL-23",
@@ -1104,9 +1104,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 11,
-      "words": 2649,
-      "tokens_est": 3523,
-      "sha256": "8a34e3f81261e98cd47f47bb05ed305bb7b427ac99f1cdf686a2cccd7c7805f1"
+      "words": 2639,
+      "tokens_est": 3509,
+      "sha256": "72f53995b244ef68a25bf6881731da7952da4146396be886288b5dfdb0ed78a4"
     },
     {
       "id": "S3-TEL-24",
@@ -1156,9 +1156,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 2394,
-      "tokens_est": 3182,
-      "sha256": "62b195f8de7752a735915ce325f5e26d6346b5d98c16861f7ff3450465e54bac"
+      "words": 2176,
+      "tokens_est": 2894,
+      "sha256": "d5c9deba1f73d90d462b1312912ced8c40a963ad2c3d9f7a8a4d6bcc42edbe2a"
     },
     {
       "id": "S3-TEL-REF-01",
@@ -1189,9 +1189,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 7,
-      "words": 1188,
-      "tokens_est": 1580,
-      "sha256": "f2ca9e25479993b05e8c6e765f8ee3c4304deb51b7a5d1b4a40a9be23e67030e"
+      "words": 1210,
+      "tokens_est": 1608,
+      "sha256": "f4af0e4bf6502f509c9933976c8587338a034811ca21659190a21acef4926398"
     },
     {
       "id": "S3-TEL-REF-03",
@@ -1216,9 +1216,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 22,
-      "words": 5798,
-      "tokens_est": 7712,
-      "sha256": "4772378b523c3ce3e7ed99f703c8231b02fdb3f2d2b56b70bec3d0820a77f489"
+      "words": 5797,
+      "tokens_est": 7710,
+      "sha256": "56bb5fdbf714fe41abbe36614967c6087140378f33129fe162b705063f9025b9"
     },
     {
       "id": "S3-TEL-REF-04",
@@ -1300,9 +1300,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 17,
-      "words": 9078,
-      "tokens_est": 12074,
-      "sha256": "313f2d88bfa1c83e4ffacf511616ea3ffcc0ad50682a927603e9afcc3a282649"
+      "words": 9062,
+      "tokens_est": 12053,
+      "sha256": "1e31a680efb177bb4f2e9ec4ebe8064de85574dda5c2cb05920bebeb9a935c97"
     }
   ],
   "auxiliary": [

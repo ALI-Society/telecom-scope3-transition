@@ -41,7 +41,7 @@ market-based   = sum over instruments (kWh x instrument factor)
 
 Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
-Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`
+If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
 
@@ -131,11 +131,11 @@ emissions = sites x energy per site (kWh) x factor
 
 Use the energy per site that the tower company discloses, reconciled to the sites in the contract.
 
-What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`.
+What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`. IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p. 31]`.
 
 **Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure.
 
-The three values are not comparable with each other, and the reason is the boundary rather than the tower. American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`. Two operators on the same grid can therefore report a six-fold difference per site without either being wrong. Fix the boundary before comparing, and state whose equipment the number covers.
+Check the boundary before comparing these figures. American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energy `[CELLNEX-2025, p. 97]`, and IHS lists diesel used at towers separately `[IHS-2025, p. 31]`.
 
 If the TowerCo reports this energy in its Scope 1-2, the operator reports it in Category 8 to avoid a gap; confirm the contract and disclose the treatment. `[ITU-SUP57, Category 8]`
 
@@ -163,7 +163,7 @@ attribution factor = outstanding investment / enterprise value including cash
 financed emissions = attribution factor x investee Scope 1+2
 ```
 
-For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 67]`
+For project finance, divide the institution's outstanding amount by the financed project's total equity and debt. `[PCAF, Part A, §5.3, p. 67]`
 
 ## Quality checks before submission
 

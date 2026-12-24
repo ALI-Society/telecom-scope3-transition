@@ -157,7 +157,7 @@ A company must choose one approach and apply it consistently:
 
 The choice changes the inventory materially. A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`
 
-The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`
+The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9, p. 63]`
 
 The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
 
@@ -181,7 +181,7 @@ Tower companies create the hardest boundary questions in telecom.
 
 **Network sharing.** ITU-T Supplement 64 (June 2026) sets out allocation methods for shared base station sites. It distinguishes passive sharing (masts, power, shelters), active sharing models — MORAN (multiple operators, shared radio access network), MOCN (multiple operators, shared core network), GWCN (gateway core network) and INS (infrastructure sharing) — and roles: MOP (master or main operator) and POP (participating operator). Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are allocated proportionally, often by telecommunications equipment electricity use. In active sharing, participating operators lease radio capacity from the main operator and report proportional Category 8 emissions; allocation can use traffic or carrier counts. `[ITU-SUP64, §10]`
 
-**Avoiding "disappearing" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from the combined total. Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`
+**Allocation on shared sites.** Record who measures and reports each share in the lease as a practical safeguard. NGMN suggests including the split in the contract and providing for metering to support accurate reporting. `[NGMN-ESR, §2.2, p. 15]`
 
 ## Organizational boundary checklist
 
@@ -322,11 +322,11 @@ The bands below are starting points for screening, not benchmarks. Every company
 
 ## Category rules that are often missed
 
-- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5. The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`
+- **No double counting inside the inventory.** The Scope 3 categories are mutually exclusive for a given reporting company. `[GHGP-S3, §5.4, p. 31]`
 - **Capital goods are counted once, in the year of acquisition.** The GHG Protocol does not allow depreciating capital goods emissions over their useful life. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
-- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, Appendix B, p. 96]`
+- For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2. `[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`
 - **Category 11 covers use, not the operator's own network.** A network operator's own electricity is Scope 2; the use of devices and CPE it sells is Category 11. See [Category 11](10-cat11-use-of-sold-products.md).
-- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+- **Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company's value. `[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`
 
 ## What must be reported
 
@@ -400,7 +400,7 @@ The Scope 3 Standard defines five indicators. They are dimensions of representat
 | Completeness | Does it cover all relevant sites and normal fluctuations? |
 | Reliability | Are the sources, collection methods and verification dependable? |
 
-The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]` The scoring is judgemental and must be documented.
+Box 7.2 gives illustrative grades by indicator. A different technology or geographical area scores Fair for that indicator, while data more than ten years old score Poor for temporal representativeness. `[GHGP-S3, §7.3, Box 7.2, p. 77]` The scoring is judgemental and must be documented.
 
 ## A practical scoring rubric
 
@@ -420,7 +420,7 @@ The rubric below is a working aid, not a replacement for the standard. Score eac
 
 **Secondary data** is not specific: industry averages, spend-based factors from environmentally extended input-output (EEIO) models, literature values.
 
-The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Box [1.1]"]` Judge specificity and accuracy separately.
+Supplier-specific data can be less accurate than industry averages for a particular product. `[GHGP-S3-GUIDE, Box 1.1, p. 22]`
 
 A useful hierarchy for telecom procurement:
 
@@ -563,7 +563,7 @@ This mirrors the calculation-method hierarchy in the Scope 3 guidance: more spec
 
 The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Transmission and distribution", "Fuels" and "Passenger vehicles" worksheets; methodology paper, p. 35]` These are UK factors; do not apply them globally.
 
-DESNZ 2026 also gives the upstream well-to-tank (WTT) factors: 0.03682 kgCO2e per kWh for UK electricity generation and 0.61101 kgCO2e per litre for diesel (average biofuel blend). These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
+DESNZ 2026 also gives the upstream well-to-tank (WTT) factors: 0.03682 kgCO2e per kWh for UK electricity generation and 0.61101 kgCO2e per litre for diesel (average biofuel blend). These belong in Scope 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
 
 ## Matching rules
 
@@ -607,7 +607,7 @@ Unit identities are conversions, not measurements: one megawatt-hour is one thou
 
 ## Common errors
 
-1. **Using a market-based factor for a location-based result.** The two methods answer different questions. Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
+1. **Using a market-based factor for a location-based result.** The two methods answer different questions. If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`
 2. **Adding T&D losses twice.** Once in the consumed electricity factor, once in Category 3.
 3. **Mixing GWP sets.** AR5 and AR6 values differ, especially for methane. The GHG Protocol requires the seven Kyoto gases, each with a global warming potential; use one IPCC Assessment Report set consistently and disclose it.
 4. **Applying a UK factor to another country.** Grid intensity varies by an order of magnitude.
@@ -940,7 +940,7 @@ Category 3 covers emissions related to the production of fuels and energy purcha
 1. Extraction, production and transportation of fuels consumed (well-to-tank, WTT).
 2. Extraction, production and transportation of fuels used to generate purchased electricity, heat, steam or cooling (electricity WTT).
 3. Transmission and distribution (T&D) losses of purchased electricity.
-4. Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`
+4. Generation of purchased electricity sold to end users by a utility company or energy retailer. `[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`
 
 Category 3 is closely linked to Scope 1 and 2: every unit of energy has an upstream chain.
 
@@ -993,7 +993,7 @@ Two rules prevent double counting:
 
 ## Renewable electricity and Category 3
 
-Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`
+Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. The supplier or utility should disclose whether and how certificates are used in the emission factor calculation. `[GHGP-S2, §7.5, criterion 6]`
 
 For on-site renewable generation, there is no purchased electricity and no combustion. The embodied emissions of the panels, inverters and batteries belong in Category 2 (capital goods) if capitalised, or Category 1 if expensed. Do not report them in Category 3.
 
@@ -1144,7 +1144,7 @@ For a tower lease, the split matters:
 
 ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64, §8.2, p. 9; Table 8-3, p. 11]`
 
-**Contract clause.** State in the lease who measures, who reports and how the share is calculated. Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`
+**Contract clause.** State in the lease who measures, who reports and how the share is calculated. The split can be mentioned in the contract, and metering provisions are desirable for accurate reporting. `[NGMN-ESR, §2.2, p. 15]`
 
 **Watch-outs.** Category 8 and Category 13 are mirror images. If the TowerCo reports the asset under Category 13 and the operator under Category 8, and neither reports Scope 1-2, the emissions vanish from the combined total. See [Downstream categories](09-downstream-non-use.md).
 
@@ -1323,7 +1323,7 @@ The category is about products the company sells, not about the company's own op
 | Connectivity service (voice, data) | Generally no | The network energy is the operator's Scope 2; the customer's use of the service is not a product use phase |
 | Cloud and hosting service | Generally no in Category 11 | Data-centre energy is the provider's Scope 1-2; the customer reports purchased cloud in Category 1 |
 
-ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`
+ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary. `[GHGP-ICT, ch. 2, §2.3]`
 
 ## Methods
 
@@ -1526,7 +1526,7 @@ questions: ["Where does a telecom network use the most energy?", "Which intensit
 
 Mobile operators consumed around 300 TWh of electricity in 2024, about 1% of global electricity use. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` For most operators, networks account for the majority of electricity use; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` Data transmission energy intensity fell by an average of 15% per year between 2019 and 2025 across 18 operators, even as traffic grew. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
-Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## Where the energy goes
 
@@ -1586,7 +1586,7 @@ Efficiency gains can be offset by growth in traffic, devices and services. This 
 - Define traffic: total bytes, busy-hour bytes, or downlink plus uplink.
 - Normalise weather and site mix when comparing years.
 - Reconcile energy invoices with meter data; bill variance is a common assurance finding.
-- Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`
+- If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Related documents
 
@@ -1657,7 +1657,7 @@ An instrument that fails these criteria cannot be used in the market-based resul
 
 ## Residual mix
 
-Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
+Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If a residual mix is not available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated, and this may result in double counting between electricity consumers. `[GHGP-S2, §7.5, criterion 8]`
 
 ## Additionality
 
@@ -1667,7 +1667,7 @@ Additionality — the idea that a purchase causes new renewable generation that 
 
 ### Solar and wind
 
-On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1-2]`
+On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. Classify panels, inverters, structures and batteries according to their accounting treatment. For capital goods, recognise the full cradle-to-gate emissions in Category 2 in the year of acquisition. `[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`
 
 If the site also draws from the grid, only the purchased kWh enter Scope 2. If it exports to the grid, the export is not a negative Scope 2 entry; treat it under the applicable market rules and disclose.
 
@@ -1681,7 +1681,7 @@ Fuel cells using natural gas or hydrogen have Scope 1 combustion emissions (zero
 
 ## Telecom sector data
 
-In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025, Executive summary]` The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## What changes under SBTi V2.0
 
@@ -1763,7 +1763,7 @@ The first two are demand-side reductions inside the company's inventory. The thi
 GSMA's circularity commitment, signed by 17 leading operators as of December 2025, sets two targets for 2030:
 
 - Collected used mobile devices must amount to at least **20%** of new mobile devices distributed directly to customers.
-- **100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, "Targets"]`
+- The 2030 target is for **100%** of used mobile devices collected through operator take-back schemes to be repaired, reused or recycled. `[GSMA-CIRC, "Targets"]`
 
 These targets define the metrics. The emissions benefit comes from the devices that are refurbished and resold rather than newly manufactured.
 
@@ -1940,7 +1940,7 @@ Use the answers to rank suppliers, not to replace the emissions data.
 
 ## Targets
 
-Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
+Under SBTi V1.3.2, a near-term supplier or customer engagement target must state the percentage of relevant emissions covered or, if unavailable, the percentage of annual procurement spend covered. `[SBTI-CNZS, C23, p. 40]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
 
 For a telecom operator, the 5% test usually brings in Categories 1, 2, 3 and 11: Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 
@@ -2034,7 +2034,7 @@ A company setting a target in 2026 should state which version it is using and wh
 
 `[SBTI-CNZS, C4-C20, pp. 35-39]`
 
-For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+Assess the threshold using the operator's own inventory. GSMA estimates that Scope 3 accounts for about three quarters of the industry's footprint. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## V2.0 changes that matter for telecom
 
@@ -2174,9 +2174,9 @@ It is organised into five elements and 19 sub-elements:
 
 ## IFRS S2
 
-IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 9]`
+IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard requires disclosure of any climate-related transition plan the entity has, including key assumptions and dependencies. `[IFRS-S2, para. 14(a)(iv), p. 9]`
 
-In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 2]`
+In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials. `[IFRS-S2, June 2025 guidance, p. 2]`
 
 The practical implication: if a telecom operator publishes a transition plan, IFRS S2 adopters will expect the TPT-style structure — ambition, actions, capex, engagement, metrics and governance — with assumptions and dependencies made explicit.
 
@@ -2494,7 +2494,7 @@ A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a
 
 An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, Introduction, p. viii]`
 
-L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §7.2]`
+ITU-T L.1420 warns that aggregating reported emissions including Scope 3 cannot give an accurate sector total. `[ITU-L1420, §8.8.5]`
 
 ## Quality review
 
@@ -2626,7 +2626,7 @@ market-based   = sum over instruments (kWh x instrument factor)
 
 Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
-Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`
+If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
 
@@ -2716,11 +2716,11 @@ emissions = sites x energy per site (kWh) x factor
 
 Use the energy per site that the tower company discloses, reconciled to the sites in the contract.
 
-What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`.
+What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`. IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p. 31]`.
 
 **Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure.
 
-The three values are not comparable with each other, and the reason is the boundary rather than the tower. American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`. Two operators on the same grid can therefore report a six-fold difference per site without either being wrong. Fix the boundary before comparing, and state whose equipment the number covers.
+Check the boundary before comparing these figures. American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energy `[CELLNEX-2025, p. 97]`, and IHS lists diesel used at towers separately `[IHS-2025, p. 31]`.
 
 If the TowerCo reports this energy in its Scope 1-2, the operator reports it in Category 8 to avoid a gap; confirm the contract and disclose the treatment. `[ITU-SUP57, Category 8]`
 
@@ -2748,7 +2748,7 @@ attribution factor = outstanding investment / enterprise value including cash
 financed emissions = attribution factor x investee Scope 1+2
 ```
 
-For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 67]`
+For project finance, divide the institution's outstanding amount by the financed project's total equity and debt. `[PCAF, Part A, §5.3, p. 67]`
 
 ## Quality checks before submission
 
@@ -2927,7 +2927,7 @@ The package also narrows the companies in scope, caps what reporters may demand 
 
 After Omnibus I, the individual reporting duty in Article 19a(1) of the Accounting Directive applies to undertakings that exceed **both** a net turnover of EUR 450 million and an average of 1,000 employees during the financial year. Article 29a(1) applies the same test to a parent undertaking on a consolidated basis `[CSRD-2026-470, Art. 2(4)(a); Art. 19a(1)]` `[CSRD-2026-470, Art. 2(5)(a); Art. 29a(1)]`. The test is cumulative: a company with EUR 2 billion of turnover and 600 employees is out, and so is a company with 4,000 employees and EUR 300 million of turnover. The word is “exceed”, so a figure exactly at a threshold does not meet it.
 
-The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`. Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.
+The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`. Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`.
 
 The earlier scope applies to financial years 2024 to 2026, with different start dates by category of undertaking and subject to national transposition. A company that reported in that period may fall outside the new scope from 2027; conversely, a company that did not report earlier may enter if it exceeds both new thresholds. The two tests should not be blended. The group and the individual undertaking are separate tests, and a group can be in scope even when a subsidiary is not.
 
@@ -2972,9 +2972,9 @@ The inventory boundary defaults to financial control under the GHG Protocol Corp
 
 The methodology requirements are specific. The inventory follows the GHG Protocol Corporate Standard; ISO 14064-1 may also be considered, but the ESRS requirements remain binding. The seven greenhouse gases are covered, using the most recent IPCC 100-year global warming potentials; older factors may be used where they are more suitable and the basis is explained. Removals, credits and allowances are not netted against the gross figures `[ESRS-2026-1563, ESRS E1-8, AR 20]`.
 
-Scope 2 is dual. The location-based figure uses the grid average; the market-based figure uses contractual instruments that meet the Scope 2 quality criteria, with residual mix where no instrument is held. Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`. A market-based reduction is not a reduction in the location-based inventory, and the two should not be added.
+Scope 2 is dual. The location-based figure uses the grid average; the market-based figure uses contractual instruments that meet the Scope 2 quality criteria, with residual mix where no instrument is held. Report both gross Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`. A market-based reduction is not a reduction in the location-based inventory, and the two should not be added.
 
-Scope 3 starts with a screen of total emissions, either against the 15 GHG Protocol categories or against the categories in EN ISO 14064-1. The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`. Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.
+Scope 3 starts with a screen of total emissions, either against the 15 GHG Protocol categories or against the categories in EN ISO 14064-1. The undertaking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`. Update each significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.
 
 Cloud computing and data-centre services are a sub-category of Scope 3 Category 1 (purchased goods and services), not a separate category `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`. A telecom that buys cloud capacity should identify the purchased service and its allocation method; a telecom that owns data centres reports the electricity under Scope 2 and the embodied emissions of its own equipment under Scope 3 Category 2. The same emission must not be counted in both Category 1 and Category 2.
 
@@ -2982,11 +2982,11 @@ One relief does **not** apply here. ESRS 1 permits a partial reporting scope in 
 
 ## Scope 3 in practice: significant categories and data gaps
 
-Significance is a documented judgement, not a size ranking alone. The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`. For most telecom operators the material categories are 1, 2, 3, 11 and 15; under the 15-category route the screen still covers 4 to 10 and 12 to 14. A category can be immaterial in one year and material after an acquisition or a change in the product mix.
+Significance is a documented judgement, not a size ranking alone. The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`. For most telecom operators the material categories are 1, 2, 3, 11 and 15; under the 15-category route the screen still covers 4 to 10 and 12 to 14. A category can be immaterial in one year and material after an acquisition or a change in the product mix.
 
-The annual update rule has a practical consequence. A company can use a full inventory every three years for the smaller categories, but it must update each significant category every year. If Category 1 is significant, a three-year-old spend-based estimate is not enough for the current reporting year. The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`.
+The annual update rule has a practical consequence. A company can use a full inventory every three years for the smaller categories, but it must update each significant category every year. If Category 1 is significant, a three-year-old spend-based estimate is not enough for the current reporting year. Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`.
 
-Data gaps are normal in the value chain. The ESRS transition allows an undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`. That relief is about the explanation of the gap. It does not remove the E1-8 gross emissions disclosure, and it does not permit a partial inventory. The undertaking still reports the emissions it can calculate or estimate, and it explains the estimate.
+Data gaps are normal in the value chain. If necessary value-chain information is unavailable during the first three financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`. That relief is about the explanation of the gap. It does not remove the E1-8 gross emissions disclosure, and it does not permit a partial inventory. The undertaking still reports the emissions it can calculate or estimate, and it explains the estimate.
 
 The value-chain cap changes the request, not the inventory. A reporter can ask a protected supplier only for the Annex II datapoints, and it can use estimates for the rest. The estimate belongs in the reporter's inventory even when the supplier declines a request above the cap. The cap is not a licence to leave a significant category blank.
 
@@ -3013,8 +3013,8 @@ Until the harmonised standard is adopted, national requirements and professional
 
 For E1-6 and E1-8, an assurance provider is likely to test:
 
-- **Completeness of the inventory boundary.** Which entities, leases, joint arrangements and outsourced operations are in, and why. The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`.
-- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`.
+- **Completeness of the inventory boundary.** Which entities, leases, joint arrangements and outsourced operations are in, and why. The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`.
+- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`.
 - **Scope 3 screening and significance.** The Scope 3 screen (15 GHG Protocol categories or EN ISO 14064-1 categories), the criteria used, the significant categories, the annual update and the three-year full refresh `[ESRS-2026-1563, ESRS E1-8, AR 24]`.
 - **Estimates.** The method, the source data, the assumptions, the uncertainty and the reason direct data were not used. An estimate is acceptable; an unexplained estimate is not.
 - **Target arithmetic.** Base-year emissions, the target boundary, the Scope 2 basis, the coverage share and the reconciliation to the E1-8 inventory `[ESRS-2026-1563, ESRS E1-6, para. 24; AR 12, AR 14, AR 16]`.
@@ -3136,7 +3136,7 @@ The list is demanding because it connects four things that are often reported se
 
 E1-1 recognises that an undertaking may not yet have a transition plan. If it does not have a plan with the key features listed in paragraph 12(a), it must disclose that fact and indicate whether, and if so when, it expects to adopt one `[ESRS-2026-1563, ESRS E1-1, para. 13]`. This is not a loophole: it makes the absence visible. It is also not a requirement to set a date when the undertaking does not expect to adopt a plan; the disclosure then says so.
 
-The disclosure is also not a substitute for the climate targets. E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. A company that publishes a target without a plan can still comply with E1-1 by making the paragraph 13 statement; the plan itself is not mandatory. A company that publishes a plan without a target has an E1-1 narrative that cannot be tied to a measurable endpoint.
+The disclosure is also not a substitute for the climate targets. E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. A company that publishes a target without a plan can still comply with E1-1 by making the paragraph 13 statement; the plan itself is not mandatory. A company that publishes a plan without a target has an E1-1 narrative that cannot be tied to a measurable endpoint.
 
 For a group, the plan boundary should be explicit. If the plan covers the consolidated group but the target covers only some entities, or if the plan covers Scopes 1 and 2 but the largest exposure is Category 1, the reader needs to see the difference. The ESRS target disclosures require coverage information where the target boundary differs from the inventory `[ESRS-2026-1563, ESRS E1-6, para. 24(b)]`, and AR 16 requires the target boundary to be consistent with E1-8 `[ESRS-2026-1563, ESRS E1-6, AR 16]`. An E1-1 plan that uses a different perimeter needs an explicit bridge.
 
@@ -3182,7 +3182,7 @@ The accounting boundary is a common failure point. E1-8 defaults to financial co
 
 ## Reconciling E1-8, E1-6 and E1-1
 
-E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`. E1-6 supplies each target, its boundary, its base year and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`. E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
+E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`. E1-6 supplies each target, its boundary, its base year and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`. E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p. 22]`.
 
 For each target year, build the bridge in named quantities: the base-year inventory on the target boundary, current-year inventory, planned reductions from levers already funded, the target level obtained by applying the percentage reduction to the base, and the residual gap between the projected level and the target. State the gap in absolute terms and as a share of the base and of the target. A lever line that over-delivers against an allocated row target offsets a shortfall only where E1-6 sets a combined target covering both; it is not a credit against another scope or category outside that combination. The location-based Scope 2 line is a memo where the target basis is market-based: it is reported under E1-8 and is neither added to the market-based total nor used in the gap. Emissions outside the target boundary remain in E1-8 and are not part of the gap.
 
@@ -3262,23 +3262,23 @@ AI also changes the hardware mix. Accelerated servers have higher embodied emiss
 
 ## 3. Operational emissions and PUE
 
-Power usage effectiveness (PUE) is the ratio of total data-centre energy to information-technology (IT) equipment energy over a 12-month period. `[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself.
+ISO/IEC 30134-2 concerns power usage effectiveness (PUE). `[ISO-IEC-30134-2, catalogue title]` The calculation here follows the public EU regulation below.
 
 The European Union's Delegated Regulation (EU) 2024/1364 requires operators of data centres with an installed IT power demand of at least 500 kW to report energy and sustainability indicators to the European database. The regulation defines the PUE calculation as total data-centre energy divided by IT energy, and sets out the reporting indicators in its annexes. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III(a)]` The public database information is specified in Annex IV. `[EU-DC-2024, Annex IV]`
 
 The Commission adopted this amending act, Commission Delegated Regulation C(2026) 3472 final, on 21 September 2026; it supplements Directive (EU) 2023/1791 and amends Commission Delegated Regulation (EU) 2024/1364 as regards the establishment of a common Union rating scheme for data centres. `[EU-DC-RATING-2026, title page, PDF p. 1; Art. 1, p. 10; signature, p. 14]` Annex I sets energy-efficiency classes A to G on Power Usage Effectiveness (PUE), from A at PUE ≤ 1.15 to G at PUE > 1.9, and water-efficiency classes A to G, both on the Annex III methodology of Delegated Regulation (EU) 2024/1364. `[EU-DC-RATING-2026, Art. 1(2), p. 10; Annex I, pp. 1-2]` The act is not yet in force because it awaits publication in the Official Journal of the European Union; Article 7 sets entry into force on the twentieth day following that publication. `[EU-DC-RATING-2026, Art. 7, p. 14; status checked 2026-12-24]`
 
-PUE is necessary but not sufficient. A low PUE at low utilisation can waste more energy than a higher PUE at high utilisation. Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+PUE is necessary but not sufficient. A low PUE at low utilisation can waste more energy than a higher PUE at high utilisation. Track utilisation alongside these metrics for operational analysis. Annex II specifies IT energy and Annex III defines PUE, water usage effectiveness (WUE), the energy reuse factor (ERF) and the renewable energy factor (REF). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
 
-Scope 2 has two results. The location-based result uses the average grid factor; the market-based result uses contractual instruments that meet the GHG Protocol quality criteria. A renewable energy factor in a data-centre report is not automatically the same as a market-based Scope 2 claim. Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`
+Scope 2 has two results. The location-based result uses the average grid factor; the market-based result uses contractual instruments that meet the GHG Protocol quality criteria. A renewable energy factor in a data-centre report is not automatically the same as a market-based Scope 2 claim. Companies should disclose key features of contractual instruments, including certification labels where relevant. `[GHGP-S2, p. 12]`
 
-Backup generation is a separate stream. Fuel burned in on-site generators is Scope 1; the upstream fuel chain and transmission and distribution losses are Category 3. Refrigerant leakage is Scope 1. These streams are easy to omit when the reporting focus is electricity. `[GHGP-S3, §5.5, Category 3]`
+Backup generation is a separate stream. Fuel burned in on-site generators and refrigerant leakage are Scope 1. Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2. `[GHGP-S3, §5.5, Category 3, Table 5.5]`
 
 ## 4. Embodied emissions: hardware, buildings and accelerators
 
 Category 2 covers the extraction, production and transportation of capital goods acquired in the reporting year. The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
-For a data centre operator, the capital goods include servers, storage, network equipment, power distribution, cooling plant, generators and the building itself. For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2. The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`
+For a colocation customer, first distinguish a purchased service from a lease. Compare the provider's product carbon footprint (PCF) boundary with the service purchased. Category 1 covers upstream emissions of purchased goods and services outside Categories 2–8. `[GHGP-S3, §5.5, Category 1, p. 38]`
 
 AI accelerators are the hard case. Their embodied emissions can be material per unit, their refresh cycles can be short, and supplier PCFs vary in boundary and format across vendors. Ask for a cradle-to-gate PCF per unit with the declared lifetime, utilisation assumption and boundary. Where a PCF is unavailable, use an average-data factor or a spend-based estimate and label it as such. `[GHGP-S3, §7.3]` `[GHGP-S3-GUIDE, "Data quality"]`
 
@@ -3286,41 +3286,41 @@ Construction emissions are often missed because they sit in a capital project ra
 
 ## 5. Cloud, colocation and allocation
 
-A purchased cloud or colocation service is Category 1. The customer can use the provider's PCF, a metered allocation or a spend-based estimate. Metered allocation by IT load or by contracted capacity is more defensible than a revenue-based split when the provider can supply the data. Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`
+A purchased cloud or colocation service is Category 1. The customer can use the provider's PCF, a metered allocation or a spend-based estimate. Metered allocation by IT load or by contracted capacity is more defensible than a revenue-based split when the provider can supply the data. For each category, describe data types, sources and quality and report the share of emissions calculated using supplier or other value-chain partner data. `[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`
 
-Shared infrastructure needs an explicit allocation rule. A customer with racks in a colocation facility may control its own IT equipment but not the building's cooling plant. The contract should say who reports the electricity, the PUE and the embodied emissions, and on what share. Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`
+Shared infrastructure needs an explicit allocation rule. A customer with racks in a colocation facility may control its own IT equipment but not the building's cooling plant. The contract should say who reports the electricity, the PUE and the embodied emissions, and on what share. For a telecommunications network service, define the functional unit and inventory boundary. `[GHGP-ICT, ch. 2, §2.3]`
 
 Renewable electricity claims need the same discipline as any other Scope 2 claim. The customer cannot count the provider's renewable certificates as its own market-based reduction unless the contractual chain and the quality criteria support it. `[GHGP-S2, §7.5]`
 
 ## 6. Measurement and data quality
 
-The minimum data set for a data centre is total energy, IT energy, PUE, utilisation, the renewable energy factor and, where relevant, water consumption. For embodied emissions, add the asset inventory, the PCF or average factor, the declared lifetime and the utilisation assumption. For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`
+For internal analysis, record total and IT energy, utilisation, water use, asset footprints and, for cloud services, ask how the provider allocates the customer's share. The EU data-centre indicators include total energy consumption and IT equipment energy. `[EU-DC-2024, Annex II]`
 
 Data quality is multi-dimensional. The GHG Protocol's indicators cover technological representativeness, temporal representativeness, geographical representativeness, completeness and reliability. A recent PCF from a different technology or geography may be less representative than an older, better-matched average. Document the choice rather than treating "supplier-specific" as automatically better. `[GHGP-S3, §7.3]`
 
-AI workloads add a measurement problem. No common metric yet covers training and inference across hardware generations; energy per training run, per inference or per token depends on the model, the hardware, the batch size and the utilisation. A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`
+For internal comparisons of AI energy per training run, inference or token, specify the model, hardware, batch size and utilisation assumptions. The Scope 3 data quality indicators address technology, time, geography, completeness and reliability. `[GHGP-S3, §7.3, p. 75]`
 
 ## 7. Reporting and disclosure
 
 The EU data-centre reporting obligation is annual and applies to operators at or above 500 kW of installed IT power. The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1; Art. 3(1); Annex II; Annex III]` `[EU-DC-2024, Annex IV]`
 
-For a telecom operator subject to the Corporate Sustainability Reporting Directive (CSRD), the data-centre figures feed the climate statement rather than replacing it. Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`. Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`. The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.
+For a telecom operator subject to the Corporate Sustainability Reporting Directive (CSRD), the data-centre figures feed the climate statement rather than replacing it. Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`. Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`. The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.
 
-A useful disclosure states the boundary, the categories included, total and IT energy, PUE, utilisation, the renewable energy factor, the embodied data source, the allocation method for cloud and colocation, and the categories excluded. For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`
+For internal AI analysis, document the hardware mix and assumed lifetime and distinguish training from inference. For each Scope 3 category, the GHG Protocol requires a description of the methodologies, allocation methods and assumptions used to calculate emissions. `[GHGP-S3, §11.1, p. 119]`
 
 ## 8. Reduction levers and pitfalls
 
-The operational levers are cooling efficiency, power-distribution efficiency, free cooling, heat reuse and the choice of location. PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`
+The operational levers are cooling efficiency, power-distribution efficiency, free cooling, heat reuse and the choice of location. The EU formula divides total data-centre energy by IT equipment energy, so the ratio alone cannot determine grid carbon intensity or embodied emissions. `[EU-DC-2024, Annex III(a)]`
 
-Utilisation is the lever that PUE misses. Consolidating workloads, scheduling flexible training jobs and avoiding idle capacity can reduce total energy without changing PUE. Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`
+Utilisation is the lever that PUE misses. Consolidating workloads, scheduling flexible training jobs and avoiding idle capacity can reduce total energy without changing PUE. Extending hardware life does not spread its Category 2 footprint over additional years because capital goods are accounted for in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
-Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`
+For electricity procurement, check that contractual instruments used for market-based Scope 2 accounting meet the Scope 2 quality criteria. `[GHGP-S2, §7.1, Table 7.1]`
 
-The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
+Check for double counting of energy attributes. If a residual mix is unavailable, disclose the lack of an adjusted factor and the resulting risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
 
 ## 9. Applying the method
 
-Total facility energy is IT energy multiplied by power usage effectiveness. Location-based Scope 2 emissions are total energy multiplied by the grid factor. Capital-goods emissions are the sum over acquired assets of quantity multiplied by cradle-to-gate footprint per asset, including construction. Category 3 energy-related emissions are the upstream and losses share of total energy multiplied by the grid factor. A lower PUE reduces total energy in proportion; a longer asset life reduces the annual embodied charge in proportion. Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
+At fixed IT energy, total facility energy scales with PUE. For electricity, distinguish purchased power from on-site generation and use separate upstream and loss factors where applicable. Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2. `[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`
 
 ## 10. Checklist
 
@@ -3377,7 +3377,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Base year.** The reference year against which targets and progress are measured. Under the SBTi Corporate Net-Zero Standard, the base year must not be earlier than 2015. `[SBTI-CNZS, C16, p. 38]`
 
-**Capital goods.** Final goods with a useful life of more than one year that are used by the reporting company to produce or provide goods and services. In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`
+**Capital goods.** Final goods with a useful life of more than one year that are used by the reporting company to produce or provide goods and services. Examples for telecom operators include capitalised network equipment, buildings and vehicles. `[GHGP-S3, §5.5, Category 2, p. 39]`
 
 **CO2e (carbon dioxide equivalent).** A common unit that converts the global warming potential of each greenhouse gas to the equivalent amount of carbon dioxide. The conversion depends on the IPCC Assessment Report used (AR5 or AR6).
 
@@ -3405,7 +3405,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Global warming potential (GWP).** A factor that expresses the warming effect of a greenhouse gas relative to carbon dioxide over a chosen horizon, usually 100 years.
 
-**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`
+**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The original six gases or groups were carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6), and the amended Scope 3 requirements also include nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`
 
 ## I-O
 
@@ -3413,7 +3413,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
-**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`
+**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include optional activities and must disclose and justify any exclusion from the minimum boundary. `[GHGP-S3, §5.4, p. 31]`
 
 **Mobile network operator (MNO).** A company that owns or controls radio spectrum and operates a mobile network. An MVNO (mobile virtual network operator) resells access without owning the radio network.
 
@@ -3681,7 +3681,7 @@ DESNZ 2026 also gives WTT factors of 0.03682 kgCO2e/kWh for UK electricity gener
 | AI-focused data-centre electricity, 2025 | up 50% year on year | IEA-KEY-AI-2026, Executive summary, p. 9 | M |
 | Indirect CO2 from data-centre electricity, 2024 | 180 MtCO2, about 0.5% of fuel-combustion CO2; excludes backup generation and embodied emissions | IEA-ENERGY-AI, §5.8.1, Figure 5.28, p. 246 | M |
 | EU data-centre reporting threshold | installed IT power demand of at least 500 kW | EU-DC-2024, Art. 1 | R |
-| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |
+| PUE definition | total data-centre energy divided by IT equipment energy (EDC/EIT) | EU-DC-2024, Annex III(a) | R |
 
 ### 3.8 CSRD and ESRS (2026)
 
@@ -3936,9 +3936,9 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 | 2024 | 4,330,724 | 1,030,064 | 1,104,385 | 5,360,789 | 80.8% | [ORANGE-URD-2025, pp. 381-382] |
 | 2025 | 4,054,932 | 851,608 | 1,025,455 | 4,906,540 | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 
-**Perimeter.** Financial control, covering all financially consolidated subsidiaries. The 2023 and 2024 figures are restated for the deconsolidation of Orange Energia at the end of June 2025; the restated Group totals equal the digital-sector totals. Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]
+**Perimeter.** Financial control, covering all financially consolidated subsidiaries. The 2023 and 2024 figures are restated for the deconsolidation of Orange Energia at the end of June 2025; the restated Group totals equal the digital-sector totals. Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025. [ORANGE-URD-2025, p. 381]
 
-**Method.** GHG Protocol, supplemented by ITU L.1420 and the ITU/GSMA/GeSI Scope 3 guide. The assessed set is 10 categories: 1, 2, 3, 4, 5, 6, 7, 9, 11 and 13. Categories 8, 10, 12, 14 and 15 are not quantified as not material or not applicable. Market-based Scope 2 is the headline basis; location-based Scope 2 is also reported. The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 381-392]
+**Method.** GHG Protocol, supplemented by ITU L.1420 and the ITU/GSMA/GeSI Scope 3 guide. The assessed set is 10 categories: 1, 2, 3, 4, 5, 6, 7, 9, 11 and 13. Categories 8, 10, 12, 14 and 15 are not quantified as not material or not applicable. Market-based Scope 2 is the headline basis; location-based Scope 2 is also reported. The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, p. 381]
 
 **Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, p. 381]; the category values are on p. 381; the method and boundary text is at pp. 388-392. The by-scope table on p. 381 prints location-based Scope 2 of 1,063,777 tCO2e for 2023, 1,104,385 tCO2e for 2024 and 1,025,455 tCO2e for 2025. [ORANGE-URD-2025, p. 381]
 
@@ -3976,9 +3976,9 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Perimeter.** The 2023 inventory covers TIM S.p.A. and the companies consolidated line by line at 31 December 2023, before the disposal of FiberCop/NetCo; it reports only Categories 1, 2 and 11. The 2024 inventory is the post-NetCo Group; the 2024 row uses the 2025-report restatement, which covers 13 categories after adding Categories 4, 5, 6, 7, 9, 13, 14 and 15 to the five first reported. The 2025 inventory covers the same 13 categories, excluding Categories 8 and 10 as not relevant. Scope 1 and 2 are split by financial and operational control. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188-193]
 
-**Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`. They use the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188, 191-193]
+**Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`. They use the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188, 191-193]
 
-**Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; location-based Scope 2 is 408,431 tCO2e for 2023 (408,430.773 tCO2e; 408,430,773 kgCO2eq printed) [TIM-SR-2023, p. 140], and 350,081 tCO2e for 2024 and 302,249 tCO2e for 2025 (350,081.45 and 302,249.37 printed) [TIM-AR-2025, p. 188]. The category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, p. 193]
+**Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; location-based Scope 2 is 408,431 tCO2e for 2023 (408,430.773 tCO2e; 408,430,773 kgCO2eq printed) [TIM-SR-2023, p. 140], and 350,081 tCO2e for 2024 and 302,249 tCO2e for 2025 (350,081.45 and 302,249.37 printed) [TIM-AR-2025, p. 188]. The category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15). [TIM-AR-2025, p. 193]
 
 **GSMA comparison.** Scope 3 is 98.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3, Category 2 is 14.1% and Category 1+2 is 85.1%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 7.0%, Category 13 is 2.9% and Category 15 is 1.0%. The very high Category 1 share reflects the weight of network and device procurement and the narrow post-NetCo operational footprint.
 
@@ -4066,7 +4066,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 | 2024 | 1,441,900 | 273,263 | 2,482,200 | 1,715,200 | 84.07% | [EQUINIX-2025, p. 3] |
 | 2025 | 1,623,900 | 264,179 | 2,478,700 | 1,888,100 | 86.01% | [EQUINIX-2025, p. 3] |
 
-**Perimeter.** Equinix, Inc., global colocation and data-centre operations, on a calendar year. The 2025 Data Summary reports Scope 1, Scope 2 location-based and market-based, and Scope 3 market-based; it does not publish a Scope 3 category table. The page states: "Due to rounding, some of the totals and breakouts may differ." The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]
+**Perimeter.** Equinix, Inc., global colocation and data-centre operations, on a calendar year. The 2025 Data Summary reports Scope 1, Scope 2 location-based and market-based, and Scope 3 market-based; it does not publish a Scope 3 category table. The page states: "Due to rounding, some of the totals and breakouts may differ." The company updated its GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values. [EQUINIX-2025, p. 3]
 
 **Method.** GHG Protocol, with market-based Scope 2 in the table. The 2025 report says emissions are assured to ISO 14064-3:2019; about 46% of Scope 3 is upstream supplier activity related to purchased goods and services. The 2025 report gives more precise 2025 values than the rounded Data Summary. [EQUINIX-REPORT-2025, pp. 14, 20]
 
@@ -4123,7 +4123,7 @@ The comparison also exposes definitional differences that a reader should not sm
 - Verizon mixes the 2024 report for 2023-2024 with the 2025 assurance schedule for 2025; the 2019 baseline was recalculated in 2025, but 2023 and 2024 were not restated. Frontier is outside the 2025 perimeter.
 - T-Mobile US recast all years for 2025 acquisitions and extended renewable electricity procurement to consolidated subsidiaries in 2025, which is why market-based Scope 2 is zero.
 - Cellnex restated 2024 but not 2023, so its three-year series is not like-for-like.
-- Equinix states: "Due to rounding, some of the totals and breakouts may differ." The company updated its GHG boundary in 2025. [EQUINIX-2025, p. 3]
+- Equinix states: "Due to rounding, some of the totals and breakouts may differ." The company updated its GHG boundary. [EQUINIX-2025, p. 3]
 - Category 15 is not quantified by Orange, is zero in BT's reported set, is not calculated by Verizon and is 23% at Vodafone. Equinix does not publish a category table in its data summary. A comparison of Category 15 shares across the eleven would be meaningless without those boundary notes.
 
 ## What the cards do not establish

@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 36,
-  "numbers": 1765,
-  "excluded": 4918,
+  "numbers": 1763,
+  "excluded": 4920,
   "register": 722,
-  "text": 871,
+  "text": 869,
   "declared_structural": 0,
   "shapes": 171,
   "orphans": 1
@@ -408,7 +408,7 @@
    "number": "415",
    "unit": "TWh",
    "sentence": "The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are scenario estimates, not a company inventory.",
-   "block": "Data-centre emissions are not one Scope 3 category. Electricity for a facility the company controls is Scope 2; purchased cloud or colocation is Category 1; servers, cooling plant and construction are Category 2 when capitalised; upstream fuel and losses are Category 3. The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are scenario estimates, not a com",
+   "block": "Data-centre emissions are not one Scope 3 category. Purchased electricity consumed in a controlled facility is Scope 2. Purchased cloud and colocation services fall under Category 1, servers, cooling plant and construction are Category 2 when capitalised; upstream fuel and losses are Category 3. The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are sce",
    "key": "dc-01"
   },
   {
@@ -416,15 +416,15 @@
    "number": "485",
    "unit": "TWh",
    "sentence": "The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are scenario estimates, not a company inventory.",
-   "block": "Data-centre emissions are not one Scope 3 category. Electricity for a facility the company controls is Scope 2; purchased cloud or colocation is Category 1; servers, cooling plant and construction are Category 2 when capitalised; upstream fuel and losses are Category 3. The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are scenario estimates, not a com",
+   "block": "Data-centre emissions are not one Scope 3 category. Purchased electricity consumed in a controlled facility is Scope 2. Purchased cloud and colocation services fall under Category 1, servers, cooling plant and construction are Category 2 when capitalised; upstream fuel and losses are Category 3. The IEA estimated 415 TWh of data-centre electricity use in 2024 and 485 TWh in 2025, but those are sce",
    "key": "dc-03"
   },
   {
    "page": "findings.html",
    "number": "2",
    "unit": "",
-   "sentence": "2 and §5.8.1; IEA, Key Questions on AI and Energy, Executive summary; GHG Protocol, Scope 3 Standard, §5.5, Categories 1–3; ISO/IEC 30134-2, §3.1.2.",
-   "block": "Sources: IEA, Energy and AI, ch. 2 and §5.8.1; IEA, Key Questions on AI and Energy, Executive summary; GHG Protocol, Scope 3 Standard, §5.5, Categories 1–3; ISO/IEC 30134-2, §3.1.2.",
+   "sentence": "2 and §5.8.1; IEA, Key Questions on AI and Energy, Executive summary; GHG Protocol, Scope 3 Standard, §5.5, Categories 1–3; Delegated Regulation (EU) 2024/1364, Annex III(a).",
+   "block": "Sources: IEA, Energy and AI, ch. 2 and §5.8.1; IEA, Key Questions on AI and Energy, Executive summary; GHG Protocol, Scope 3 Standard, §5.5, Categories 1–3; Delegated Regulation (EU) 2024/1364, Annex III(a).",
    "key": "cr-59"
   },
   {
@@ -2313,49 +2313,49 @@
    "page": "numbers-recipes.html",
    "number": "37590",
    "unit": "",
-   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p.",
-   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.",
+   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4.",
+   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4. The energy total is on page 31.",
    "key": "cr-67"
   },
   {
    "page": "numbers-recipes.html",
    "number": "37590",
    "unit": "",
-   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p.",
-   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.",
+   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4.",
+   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4. The energy total is on page 31.",
    "key": "cr-67"
   },
   {
    "page": "numbers-recipes.html",
    "number": "37,590",
    "unit": "",
-   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p.",
-   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.",
+   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4.",
+   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4. The energy total is on page 31.",
    "key": "cr-67"
   },
   {
    "page": "numbers-recipes.html",
    "number": "37,590",
    "unit": "",
-   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p.",
-   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.",
+   "sentence": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4.",
+   "block": "37590 towers 37590 PDF page 4, 'of 37,590 positions us as one of the largest' “of 37,590 positions us as one of the largest” ihs-towers-sustainability-report-2025 matches Tower count at 31 December 2025, reported on page 4. The energy total is on page 31.",
    "key": "cr-67"
   },
   {
    "page": "numbers-recipes.html",
    "number": "3,426,268",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
    "key": "cr-69"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "3,833,903",
+   "number": "3,426,268",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "key": "cr-66"
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "key": "cr-69"
   },
   {
    "page": "numbers-recipes.html",
@@ -7089,14 +7089,6 @@
   },
   {
    "page": "estimates.html",
-   "number": "12",
-   "unit": "",
-   "sentence": "Power usage effectiveness (PUE) definition total data-centre energy divided by IT equipment energy over 12 months ISO/IEC 30134-2:2026, §3.1.2",
-   "block": "Power usage effectiveness (PUE) definition total data-centre energy divided by IT equipment energy over 12 months ISO/IEC 30134-2:2026, §3.1.2",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "estimates.html",
    "number": "450",
    "unit": "million",
    "sentence": "CSRD scope more than EUR 450 million net turnover and more than 1,000 average employees; both exceeded Directive (EU) 2026/470, Art.",
@@ -9516,7 +9508,7 @@
    "number": "21",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-24 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9524,7 +9516,7 @@
    "number": "21",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-24 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9532,7 +9524,7 @@
    "number": "0",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-24 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9540,7 +9532,7 @@
    "number": "0",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-24 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9548,7 +9540,7 @@
    "number": "9",
    "unit": "",
    "sentence": "9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-24 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9721,34 +9713,34 @@
   },
   {
    "page": "numbers-recipes.html",
-   "number": "3,915,085",
+   "number": "3,680,063",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
    "reason": "a link to the sources or bibliography page"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "3,991,324",
+   "number": "3,705,906",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
    "reason": "a link to the sources or bibliography page"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "3,869,806",
+   "number": "3,505,107",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
    "reason": "a link to the sources or bibliography page"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "3,819,455",
+   "number": "3,427,040",
    "unit": "",
-   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
-   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "sentence": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
+   "block": "3426268 MWh 3,426,268 PDF page 31, table 'Energy consumption (MWh)', row 'Diesel (tower)', 2025 column “Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268” ihs-towers-sustainability-report-2025 matches The diesel row of the same table, 2025 column.",
    "reason": "a link to the sources or bibliography page"
   },
   {
@@ -12141,14 +12133,6 @@
    "unit": "kW",
    "sentence": "EU data-centre reporting threshold 500 kW installed IT power demand Delegated Regulation (EU) 2024/1364, Art.",
    "block": "EU data-centre reporting threshold 500 kW installed IT power demand Delegated Regulation (EU) 2024/1364, Art. 1",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "verification.html",
-   "number": "12",
-   "unit": "",
-   "sentence": "PUE definition total data-centre energy divided by IT energy over 12 months ISO/IEC 30134-2:2026, §3.1.2",
-   "block": "PUE definition total data-centre energy divided by IT energy over 12 months ISO/IEC 30134-2:2026, §3.1.2",
    "reason": "a page, section or table locator in the block"
   },
   {

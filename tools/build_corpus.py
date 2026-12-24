@@ -24,6 +24,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -570,6 +571,14 @@ def build_flat_corpus(ordered_docs) -> bytes:
     return (header + "".join(sections)).encode("utf-8")
 
 
+def build_timestamp():
+    """Allow a build to be replayed with the original UTC timestamp."""
+    epoch = os.environ.get("SOURCE_DATE_EPOCH")
+    stamp = (dt.datetime.fromtimestamp(int(epoch), dt.timezone.utc)
+             if epoch is not None else dt.datetime.now(dt.timezone.utc))
+    return stamp.isoformat(timespec="seconds")
+
+
 def build_manifest(docs, doc_rows, all_chunks, bibliography) -> dict:
     bib_text = BIBLIOGRAPHY.read_text(encoding="utf-8")
     bib_meta, _ = split_frontmatter(bib_text)
@@ -593,7 +602,7 @@ def build_manifest(docs, doc_rows, all_chunks, bibliography) -> dict:
     return {
         "schema_version": SCHEMA_VERSION,
         "corpus_version": CORPUS_VERSION,
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "generated_at": build_timestamp(),
         "canonical_url": SITE_URL + "/",
         "license": "All rights reserved.",
         "document_count": len(docs),

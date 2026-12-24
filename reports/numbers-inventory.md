@@ -6,41 +6,41 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **4693 values** in 30 files.
-- **2012 in tables**, **2644 in prose**, **37 in fenced code blocks**.
+- **4707 values** in 30 files.
+- **2010 in tables**, **2660 in prose**, **37 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
-- 309 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
+- 306 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
 ## Ten files with the most values
 
 | Rank | File | Values | Table | Prose | Code |
 |---:|---|---:|---:|---:|---:|
-| 1 | `corpus/reference/company-data-cards.md` | 1567 | 579 | 988 | 0 |
-| 2 | `corpus/reference/verification.md` | 579 | 534 | 45 | 0 |
-| 3 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
+| 1 | `corpus/reference/company-data-cards.md` | 1572 | 579 | 993 | 0 |
+| 2 | `corpus/reference/verification.md` | 578 | 533 | 45 | 0 |
+| 3 | `dist/tables.csv` | 562 | 562 | 0 | 0 |
 | 4 | `corpus/reference/bibliography.md` | 518 | 0 | 518 | 0 |
-| 5 | `corpus/22-csrd-esrs-2026.md` | 187 | 35 | 152 | 0 |
-| 6 | `corpus/16-target-setting-sbti.md` | 139 | 54 | 75 | 10 |
+| 5 | `corpus/22-csrd-esrs-2026.md` | 193 | 35 | 158 | 0 |
+| 6 | `corpus/16-target-setting-sbti.md` | 137 | 54 | 73 | 10 |
 | 7 | `corpus/00-telecom-value-chain.md` | 115 | 29 | 86 | 0 |
-| 8 | `corpus/02-scope3-categories.md` | 104 | 36 | 58 | 10 |
-| 9 | `corpus/24-data-centres-ai-demand.md` | 95 | 0 | 95 | 0 |
-| 10 | `corpus/01-scopes-boundaries-consolidation.md` | 81 | 6 | 75 | 0 |
+| 8 | `corpus/02-scope3-categories.md` | 102 | 36 | 56 | 10 |
+| 9 | `corpus/24-data-centres-ai-demand.md` | 98 | 0 | 98 | 0 |
+| 10 | `corpus/01-scopes-boundaries-consolidation.md` | 78 | 6 | 72 | 0 |
 
 ## Values by meaning
 
 | Meaning | Values | What it covers |
 |---|---:|---|
 | emission | 531 | A mass of greenhouse gas, in a CO2e unit (tCO2e, ktCO2e, MtCO2e, kgCO2e). |
-| share | 237 | A proportion of a stated whole (a share of a total, in per cent). |
-| percentage | 442 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
-| year | 1054 | A calendar year, a fiscal year, a date or a target year. |
-| count | 654 | A number of things: operators, sites, categories, countries, units of equipment. |
+| share | 236 | A proportion of a stated whole (a share of a total, in per cent). |
+| percentage | 444 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
+| year | 1057 | A calendar year, a fiscal year, a date or a target year. |
+| count | 653 | A number of things: operators, sites, categories, countries, units of equipment. |
 | intensity | 64 | A quantity per unit: energy per data volume, emissions per connection or per kilometre. |
 | temperature | 16 | A temperature, in practice a climate threshold such as 1.5 C or 2 C. |
 | energy | 29 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
 | data | 0 | A data volume (GB, TB, PB). |
 | factor | 18 | A factor used to convert one quantity into another, including emission factors and currency amounts. |
-| reference | 1648 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
+| reference | 1659 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
 | other | 0 | A value the rules could not place; read the printed text. |
 
 ## Per document
@@ -48,10 +48,10 @@ Corpus release: `0.6`. Schema version: `1`.
 | File | Values | Table | Prose | Code |
 |---|---:|---:|---:|---:|
 | `corpus/00-telecom-value-chain.md` | 115 | 29 | 86 | 0 |
-| `corpus/01-scopes-boundaries-consolidation.md` | 81 | 6 | 75 | 0 |
-| `corpus/02-scope3-categories.md` | 104 | 36 | 58 | 10 |
+| `corpus/01-scopes-boundaries-consolidation.md` | 78 | 6 | 72 | 0 |
+| `corpus/02-scope3-categories.md` | 102 | 36 | 56 | 10 |
 | `corpus/03-data-quality-uncertainty.md` | 34 | 19 | 15 | 0 |
-| `corpus/04-emission-factors.md` | 33 | 7 | 26 | 0 |
+| `corpus/04-emission-factors.md` | 34 | 7 | 27 | 0 |
 | `corpus/05-cat1-purchased-goods-services.md` | 35 | 5 | 25 | 5 |
 | `corpus/06-cat2-capital-goods.md` | 25 | 3 | 21 | 1 |
 | `corpus/07-cat3-fuel-energy-related.md` | 44 | 9 | 34 | 1 |
@@ -60,30 +60,30 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/10-cat11-use-of-sold-products.md` | 36 | 14 | 22 | 0 |
 | `corpus/11-cat15-investments.md` | 45 | 8 | 35 | 2 |
 | `corpus/12-network-energy-efficiency.md` | 23 | 3 | 20 | 0 |
-| `corpus/13-renewables-self-generation.md` | 49 | 4 | 45 | 0 |
-| `corpus/14-circular-economy.md` | 49 | 22 | 27 | 0 |
-| `corpus/15-supplier-engagement.md` | 39 | 10 | 29 | 0 |
-| `corpus/16-target-setting-sbti.md` | 139 | 54 | 75 | 10 |
+| `corpus/13-renewables-self-generation.md` | 52 | 4 | 48 | 0 |
+| `corpus/14-circular-economy.md` | 50 | 22 | 28 | 0 |
+| `corpus/15-supplier-engagement.md` | 38 | 10 | 28 | 0 |
+| `corpus/16-target-setting-sbti.md` | 137 | 54 | 73 | 10 |
 | `corpus/17-transition-plan-frameworks.md` | 25 | 3 | 22 | 0 |
 | `corpus/18-transition-plan-components.md` | 35 | 31 | 4 | 0 |
-| `corpus/19-measurement-workflow.md` | 44 | 12 | 32 | 0 |
-| `corpus/20-calculation-recipes.md` | 70 | 0 | 65 | 5 |
+| `corpus/19-measurement-workflow.md` | 45 | 12 | 33 | 0 |
+| `corpus/20-calculation-recipes.md` | 73 | 0 | 68 | 5 |
 | `corpus/21-enablement-avoided-emissions.md` | 8 | 0 | 8 | 0 |
-| `corpus/22-csrd-esrs-2026.md` | 187 | 35 | 152 | 0 |
+| `corpus/22-csrd-esrs-2026.md` | 193 | 35 | 158 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 37 | 2 | 35 | 0 |
-| `corpus/24-data-centres-ai-demand.md` | 95 | 0 | 95 | 0 |
+| `corpus/24-data-centres-ai-demand.md` | 98 | 0 | 98 | 0 |
 | `corpus/reference/bibliography.md` | 518 | 0 | 518 | 0 |
-| `corpus/reference/company-data-cards.md` | 1567 | 579 | 988 | 0 |
-| `corpus/reference/glossary.md` | 26 | 0 | 26 | 0 |
-| `corpus/reference/verification.md` | 579 | 534 | 45 | 0 |
-| `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| **Total** | **4693** | **2012** | **2644** | **37** |
+| `corpus/reference/company-data-cards.md` | 1572 | 579 | 993 | 0 |
+| `corpus/reference/glossary.md` | 27 | 0 | 27 | 0 |
+| `corpus/reference/verification.md` | 578 | 533 | 45 | 0 |
+| `dist/tables.csv` | 562 | 562 | 0 | 0 |
+| **Total** | **4707** | **2010** | **2660** | **37** |
 
 ## Exported table values by source column
 
 | Export column | Values |
 |---|---:|
-| `value` | 255 |
+| `value` | 254 |
 | `year` | 93 |
 | `reported_scope3` | 33 |
 | `scope1_2_tco2e` | 33 |
@@ -102,7 +102,7 @@ A value is never adjusted here. Where the printed form can be read in more than 
 | Note | Values |
 |---|---:|
 | printed as a range | 145 |
-| stated approximately | 142 |
+| stated approximately | 139 |
 | marked derived | 13 |
 | dot and three decimals: could be a thousands separator, read as printed | 11 |
 | percentage points, not per cent | 1 |

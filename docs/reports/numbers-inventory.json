@@ -2,48 +2,48 @@
   "schema_version": 1,
   "source": "corpus",
   "description": "Complete census of numeric tokens in active Markdown text under corpus/, excluding front matter and fenced code blocks.",
-  "total_tokens": 6678,
+  "total_tokens": 6694,
   "file_count": 29,
   "by_type": {
-    "year": 1533,
-    "percentage": 563,
+    "year": 1537,
+    "percentage": 564,
     "emissions": 140,
     "energy": 20,
     "money": 11,
-    "count": 4075,
+    "count": 4085,
     "ratio": 51,
-    "other": 285
+    "other": 286
   },
   "per_file": {
     "corpus/00-telecom-value-chain.md": 166,
-    "corpus/01-scopes-boundaries-consolidation.md": 154,
-    "corpus/02-scope3-categories.md": 132,
-    "corpus/03-data-quality-uncertainty.md": 67,
-    "corpus/04-emission-factors.md": 59,
+    "corpus/01-scopes-boundaries-consolidation.md": 150,
+    "corpus/02-scope3-categories.md": 134,
+    "corpus/03-data-quality-uncertainty.md": 70,
+    "corpus/04-emission-factors.md": 60,
     "corpus/05-cat1-purchased-goods-services.md": 56,
     "corpus/06-cat2-capital-goods.md": 46,
-    "corpus/07-cat3-fuel-energy-related.md": 65,
+    "corpus/07-cat3-fuel-energy-related.md": 66,
     "corpus/08-other-upstream.md": 76,
     "corpus/09-downstream-non-use.md": 70,
     "corpus/10-cat11-use-of-sold-products.md": 69,
     "corpus/11-cat15-investments.md": 64,
     "corpus/12-network-energy-efficiency.md": 46,
-    "corpus/13-renewables-self-generation.md": 88,
-    "corpus/14-circular-economy.md": 68,
-    "corpus/15-supplier-engagement.md": 68,
-    "corpus/16-target-setting-sbti.md": 188,
+    "corpus/13-renewables-self-generation.md": 92,
+    "corpus/14-circular-economy.md": 69,
+    "corpus/15-supplier-engagement.md": 66,
+    "corpus/16-target-setting-sbti.md": 186,
     "corpus/17-transition-plan-frameworks.md": 62,
     "corpus/18-transition-plan-components.md": 56,
-    "corpus/19-measurement-workflow.md": 118,
-    "corpus/20-calculation-recipes.md": 107,
+    "corpus/19-measurement-workflow.md": 119,
+    "corpus/20-calculation-recipes.md": 114,
     "corpus/21-enablement-avoided-emissions.md": 30,
-    "corpus/22-csrd-esrs-2026.md": 535,
-    "corpus/23-esrs-e1-1-transition-plan.md": 197,
-    "corpus/24-data-centres-ai-demand.md": 236,
+    "corpus/22-csrd-esrs-2026.md": 541,
+    "corpus/23-esrs-e1-1-transition-plan.md": 195,
+    "corpus/24-data-centres-ai-demand.md": 230,
     "corpus/reference/bibliography.md": 876,
-    "corpus/reference/company-data-cards.md": 2035,
-    "corpus/reference/glossary.md": 67,
-    "corpus/reference/verification.md": 877
+    "corpus/reference/company-data-cards.md": 2038,
+    "corpus/reference/glossary.md": 73,
+    "corpus/reference/verification.md": 874
   },
   "top_emissions_energy": [
     {
@@ -108,7 +108,6 @@
     }
   ],
   "files_under_60": [
-    "corpus/04-emission-factors.md",
     "corpus/05-cat1-purchased-goods-services.md",
     "corpus/06-cat2-capital-goods.md",
     "corpus/12-network-energy-efficiency.md",
@@ -1934,7 +1933,17 @@
       "normalised_value": "9",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-CORP, ch. 9]`"
+      "sentence": "`[GHGP-CORP, ch. 9, p. 63]`"
+    },
+    {
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 41,
+      "column": 128,
+      "raw": "63",
+      "normalised_value": "63",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-CORP, ch. 9, p. 63]`"
     },
     {
       "file": "corpus/01-scopes-boundaries-consolidation.md",
@@ -2279,72 +2288,22 @@
     {
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 65,
-      "column": 96,
-      "raw": "13",
-      "normalised_value": "13",
-      "unit": "",
-      "type": "count",
-      "sentence": "**Avoiding \"disappearing\" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from th..."
-    },
-    {
-      "file": "corpus/01-scopes-boundaries-consolidation.md",
-      "line": 65,
-      "column": 156,
-      "raw": "8",
-      "normalised_value": "8",
-      "unit": "",
-      "type": "count",
-      "sentence": "...pearing\" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from the combined total."
-    },
-    {
-      "file": "corpus/01-scopes-boundaries-consolidation.md",
-      "line": 65,
-      "column": 185,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "**Avoiding \"disappearing\" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from th..."
-    },
-    {
-      "file": "corpus/01-scopes-boundaries-consolidation.md",
-      "line": 65,
-      "column": 187,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "...pearing\" emissions.** If a TowerCo reports leased-asset emissions in Category 13 while the operator reports the same activity in Category 8, and neither reports Scope 1-2, the emissions disappear from the combined total."
-    },
-    {
-      "file": "corpus/01-scopes-boundaries-consolidation.md",
-      "line": 65,
-      "column": 321,
-      "raw": "8",
-      "normalised_value": "8",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`"
-    },
-    {
-      "file": "corpus/01-scopes-boundaries-consolidation.md",
-      "line": 65,
-      "column": 338,
+      "column": 236,
       "raw": "2.2",
       "normalised_value": "2.2",
       "unit": "",
       "type": "other",
-      "sentence": "`[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`"
+      "sentence": "`[NGMN-ESR, §2.2, p. 15]`"
     },
     {
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 65,
-      "column": 346,
+      "column": 244,
       "raw": "15",
       "normalised_value": "15",
       "unit": "",
       "type": "count",
-      "sentence": "`[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`"
+      "sentence": "`[NGMN-ESR, §2.2, p. 15]`"
     },
     {
       "file": "corpus/01-scopes-boundaries-consolidation.md",
@@ -4219,62 +4178,32 @@
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 76,
-      "column": 104,
-      "raw": "1",
-      "normalised_value": "1",
+      "column": 58,
+      "raw": "3",
+      "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5."
+      "sentence": "- **No double counting inside the inventory.** The Scope 3 categories are mutually exclusive for a given reporting company."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 76,
-      "column": 128,
-      "raw": "4",
-      "normalised_value": "4",
-      "unit": "",
-      "type": "count",
-      "sentence": "- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5."
-    },
-    {
-      "file": "corpus/02-scope3-categories.md",
-      "line": 76,
-      "column": 133,
-      "raw": "5",
-      "normalised_value": "5",
-      "unit": "",
-      "type": "count",
-      "sentence": "- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5."
-    },
-    {
-      "file": "corpus/02-scope3-categories.md",
-      "line": 76,
-      "column": 200,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "The supplier reports its own operational emissions in its Scope 1-2."
-    },
-    {
-      "file": "corpus/02-scope3-categories.md",
-      "line": 76,
-      "column": 202,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "The supplier reports its own operational emissions in its Scope 1-2."
-    },
-    {
-      "file": "corpus/02-scope3-categories.md",
-      "line": 76,
-      "column": 217,
+      "column": 137,
       "raw": "5.4",
       "normalised_value": "5.4",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.4]`"
+      "sentence": "`[GHGP-S3, §5.4, p. 31]`"
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 76,
+      "column": 145,
+      "raw": "31",
+      "normalised_value": "31",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.4, p. 31]`"
     },
     {
       "file": "corpus/02-scope3-categories.md",
@@ -4309,42 +4238,62 @@
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 78,
-      "column": 14,
+      "column": 36,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only."
+      "sentence": "- For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 78,
-      "column": 67,
+      "column": 174,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only."
+      "sentence": "- For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 78,
-      "column": 72,
+      "column": 179,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only."
+      "sentence": "- For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 78,
-      "column": 159,
+      "column": 208,
       "raw": "96",
       "normalised_value": "96",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S2, Appendix B, p. 96]`"
+      "sentence": "`[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`"
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 78,
+      "column": 225,
+      "raw": "5.5",
+      "normalised_value": "5.5",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`"
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 78,
+      "column": 239,
+      "raw": "3",
+      "normalised_value": "3",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`"
     },
     {
       "file": "corpus/02-scope3-categories.md",
@@ -4404,27 +4353,57 @@
       "normalised_value": "15",
       "unit": "",
       "type": "count",
-      "sentence": "- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1."
+      "sentence": "- **Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company..."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 80,
-      "column": 112,
+      "column": 74,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1."
+      "sentence": "- **Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company..."
     },
     {
       "file": "corpus/02-scope3-categories.md",
       "line": 80,
-      "column": 162,
+      "column": 80,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "- **Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company..."
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 80,
+      "column": 243,
+      "raw": "5.5",
+      "normalised_value": "5.5",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`"
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 80,
+      "column": 257,
+      "raw": "15",
+      "normalised_value": "15",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`"
+    },
+    {
+      "file": "corpus/02-scope3-categories.md",
+      "line": 80,
+      "column": 281,
       "raw": "41",
       "normalised_value": "41",
       "unit": "",
       "type": "count",
-      "sentence": "`[PCAF, Part A, \"Attribution of emissions\", p. 41]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`"
     },
     {
       "file": "corpus/02-scope3-categories.md",
@@ -4659,22 +4638,42 @@
     {
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 31,
-      "column": 56,
+      "column": 5,
       "raw": "7.2",
       "normalised_value": "7.2",
       "unit": "",
       "type": "other",
-      "sentence": "The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a d..."
+      "sentence": "Box 7.2 gives illustrative grades by indicator."
     },
     {
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 31,
-      "column": 314,
+      "column": 216,
       "raw": "7.3",
       "normalised_value": "7.3",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §7.3]` The scoring is judgemental and must be documented."
+      "sentence": "`[GHGP-S3, §7.3, Box 7.2, p. 77]` The scoring is judgemental and must be documented."
+    },
+    {
+      "file": "corpus/03-data-quality-uncertainty.md",
+      "line": 31,
+      "column": 225,
+      "raw": "7.2",
+      "normalised_value": "7.2",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §7.3, Box 7.2, p. 77]` The scoring is judgemental and must be documented."
+    },
+    {
+      "file": "corpus/03-data-quality-uncertainty.md",
+      "line": 31,
+      "column": 233,
+      "raw": "77",
+      "normalised_value": "77",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §7.3, Box 7.2, p. 77]` The scoring is judgemental and must be documented."
     },
     {
       "file": "corpus/03-data-quality-uncertainty.md",
@@ -4879,12 +4878,22 @@
     {
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 51,
-      "column": 214,
+      "column": 115,
       "raw": "1.1",
       "normalised_value": "1.1",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3-GUIDE, \"Box [1.1]\"]` Judge specificity and accuracy separately."
+      "sentence": "`[GHGP-S3-GUIDE, Box 1.1, p. 22]`"
+    },
+    {
+      "file": "corpus/03-data-quality-uncertainty.md",
+      "line": 51,
+      "column": 123,
+      "raw": "22",
+      "normalised_value": "22",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3-GUIDE, Box 1.1, p. 22]`"
     },
     {
       "file": "corpus/03-data-quality-uncertainty.md",
@@ -5549,37 +5558,37 @@
     {
       "file": "corpus/04-emission-factors.md",
       "line": 56,
-      "column": 207,
+      "column": 204,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "These belong in Category 3, not in the Scope 1 or Scope 2 totals."
+      "sentence": "These belong in Scope 3, not in the Scope 1 or Scope 2 totals."
     },
     {
       "file": "corpus/04-emission-factors.md",
       "line": 56,
-      "column": 227,
+      "column": 224,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "These belong in Category 3, not in the Scope 1 or Scope 2 totals."
+      "sentence": "These belong in Scope 3, not in the Scope 1 or Scope 2 totals."
     },
     {
       "file": "corpus/04-emission-factors.md",
       "line": 56,
-      "column": 238,
+      "column": 235,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "These belong in Category 3, not in the Scope 1 or Scope 2 totals."
+      "sentence": "These belong in Scope 3, not in the Scope 1 or Scope 2 totals."
     },
     {
       "file": "corpus/04-emission-factors.md",
       "line": 56,
-      "column": 256,
+      "column": 253,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
@@ -5719,7 +5728,17 @@
     {
       "file": "corpus/04-emission-factors.md",
       "line": 100,
-      "column": 170,
+      "column": 280,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results."
+    },
+    {
+      "file": "corpus/04-emission-factors.md",
+      "line": 100,
+      "column": 303,
       "raw": "1.5",
       "normalised_value": "1.5",
       "unit": "",
@@ -5729,7 +5748,7 @@
     {
       "file": "corpus/04-emission-factors.md",
       "line": 100,
-      "column": 180,
+      "column": 313,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
@@ -7004,37 +7023,37 @@
       "normalised_value": "4",
       "unit": "",
       "type": "count",
-      "sentence": "4. Upstream emissions of electricity sold to tenants or customers, where the company resells electricity."
+      "sentence": "4. Generation of purchased electricity sold to end users by a utility company or energy retailer."
     },
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 26,
-      "column": 119,
+      "column": 111,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`"
     },
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 26,
-      "column": 133,
+      "column": 125,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`"
     },
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 26,
-      "column": 159,
-      "raw": "3",
-      "normalised_value": "3",
+      "column": 134,
+      "raw": "5.5",
+      "normalised_value": "5.5",
       "unit": "",
-      "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`"
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`"
     },
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
@@ -7389,12 +7408,22 @@
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 79,
-      "column": 439,
+      "column": 486,
       "raw": "7.5",
       "normalised_value": "7.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S2, §7.5]`"
+      "sentence": "`[GHGP-S2, §7.5, criterion 6]`"
+    },
+    {
+      "file": "corpus/07-cat3-fuel-energy-related.md",
+      "line": 79,
+      "column": 501,
+      "raw": "6",
+      "normalised_value": "6",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S2, §7.5, criterion 6]`"
     },
     {
       "file": "corpus/07-cat3-fuel-energy-related.md",
@@ -8139,7 +8168,7 @@
     {
       "file": "corpus/08-other-upstream.md",
       "line": 112,
-      "column": 176,
+      "column": 219,
       "raw": "2.2",
       "normalised_value": "2.2",
       "unit": "",
@@ -8149,7 +8178,7 @@
     {
       "file": "corpus/08-other-upstream.md",
       "line": 112,
-      "column": 184,
+      "column": 227,
       "raw": "15",
       "normalised_value": "15",
       "unit": "",
@@ -9244,7 +9273,7 @@
       "normalised_value": "6",
       "unit": "",
       "type": "count",
-      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the righ..."
+      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary."
     },
     {
       "file": "corpus/10-cat11-use-of-sold-products.md",
@@ -9254,7 +9283,7 @@
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the righ..."
+      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary."
     },
     {
       "file": "corpus/10-cat11-use-of-sold-products.md",
@@ -9264,7 +9293,7 @@
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the righ..."
+      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary."
     },
     {
       "file": "corpus/10-cat11-use-of-sold-products.md",
@@ -9274,12 +9303,12 @@
       "normalised_value": "11",
       "unit": "",
       "type": "count",
-      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the righ..."
+      "sentence": "`[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary."
     },
     {
       "file": "corpus/10-cat11-use-of-sold-products.md",
       "line": 37,
-      "column": 548,
+      "column": 479,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -9289,7 +9318,7 @@
     {
       "file": "corpus/10-cat11-use-of-sold-products.md",
       "line": 37,
-      "column": 552,
+      "column": 483,
       "raw": "2.3",
       "normalised_value": "2.3",
       "unit": "",
@@ -10489,47 +10518,47 @@
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 23,
-      "column": 97,
-      "raw": "2019",
-      "normalised_value": "2019",
-      "unit": "",
-      "type": "year",
-      "sentence": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%."
-    },
-    {
-      "file": "corpus/12-network-energy-efficiency.md",
-      "line": 23,
-      "column": 106,
-      "raw": "2024",
-      "normalised_value": "2024",
-      "unit": "",
-      "type": "year",
-      "sentence": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%."
-    },
-    {
-      "file": "corpus/12-network-energy-efficiency.md",
-      "line": 23,
-      "column": 136,
-      "raw": "10%",
-      "normalised_value": "10",
-      "unit": "%",
-      "type": "percentage",
-      "sentence": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%."
-    },
-    {
-      "file": "corpus/12-network-energy-efficiency.md",
-      "line": 23,
-      "column": 212,
+      "column": 83,
       "raw": "13%",
       "normalised_value": "13",
       "unit": "%",
       "type": "percentage",
-      "sentence": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%."
+      "sentence": "Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled."
     },
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 23,
-      "column": 228,
+      "column": 95,
+      "raw": "2019",
+      "normalised_value": "2019",
+      "unit": "",
+      "type": "year",
+      "sentence": "Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled."
+    },
+    {
+      "file": "corpus/12-network-energy-efficiency.md",
+      "line": 23,
+      "column": 104,
+      "raw": "2024",
+      "normalised_value": "2024",
+      "unit": "",
+      "type": "year",
+      "sentence": "Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled."
+    },
+    {
+      "file": "corpus/12-network-energy-efficiency.md",
+      "line": 23,
+      "column": 141,
+      "raw": "10%",
+      "normalised_value": "10",
+      "unit": "%",
+      "type": "percentage",
+      "sentence": "Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled."
+    },
+    {
+      "file": "corpus/12-network-energy-efficiency.md",
+      "line": 23,
+      "column": 195,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
@@ -10539,7 +10568,7 @@
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 23,
-      "column": 256,
+      "column": 223,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -10739,17 +10768,17 @@
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 83,
-      "column": 16,
+      "column": 174,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "- Report Scope 2 both location-based and market-based."
+      "sentence": "- If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results."
     },
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 83,
-      "column": 68,
+      "column": 197,
       "raw": "1.5",
       "normalised_value": "1.5",
       "unit": "",
@@ -10759,7 +10788,7 @@
     {
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 83,
-      "column": 78,
+      "column": 207,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
@@ -11139,7 +11168,7 @@
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 58,
-      "column": 435,
+      "column": 554,
       "raw": "7.5",
       "normalised_value": "7.5",
       "unit": "",
@@ -11149,7 +11178,7 @@
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 58,
-      "column": 450,
+      "column": 569,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
@@ -11189,52 +11218,52 @@
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 68,
-      "column": 293,
+      "column": 373,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed."
+      "sentence": "For capital goods, recognise the full cradle-to-gate emissions in Category 2 in the year of acquisition."
     },
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 68,
-      "column": 323,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed."
-    },
-    {
-      "file": "corpus/13-renewables-self-generation.md",
-      "line": 68,
-      "column": 350,
+      "column": 415,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Categories 1-2]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`"
     },
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 68,
-      "column": 366,
+      "column": 431,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Categories 1-2]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`"
     },
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 68,
-      "column": 368,
+      "column": 433,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Categories 1-2]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`"
+    },
+    {
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 68,
+      "column": 440,
+      "raw": "5.4",
+      "normalised_value": "5.4",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`"
     },
     {
       "file": "corpus/13-renewables-self-generation.md",
@@ -11414,12 +11443,52 @@
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality."
+      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions."
     },
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 82,
-      "column": 482,
+      "column": 424,
+      "raw": "10%",
+      "normalised_value": "10",
+      "unit": "%",
+      "type": "percentage",
+      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions."
+    },
+    {
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 82,
+      "column": 431,
+      "raw": "2019",
+      "normalised_value": "2019",
+      "unit": "",
+      "type": "year",
+      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions."
+    },
+    {
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 82,
+      "column": 439,
+      "raw": "24%",
+      "normalised_value": "24",
+      "unit": "%",
+      "type": "percentage",
+      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions."
+    },
+    {
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 82,
+      "column": 446,
+      "raw": "2024",
+      "normalised_value": "2024",
+      "unit": "",
+      "type": "year",
+      "sentence": "`[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions."
+    },
+    {
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 82,
+      "column": 536,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
@@ -11429,7 +11498,7 @@
     {
       "file": "corpus/13-renewables-self-generation.md",
       "line": 82,
-      "column": 510,
+      "column": 564,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -11899,12 +11968,22 @@
     {
       "file": "corpus/14-circular-economy.md",
       "line": 47,
-      "column": 5,
+      "column": 7,
+      "raw": "2030",
+      "normalised_value": "2030",
+      "unit": "",
+      "type": "year",
+      "sentence": "- The 2030 target is for **100%** of used mobile devices collected through operator take-back schemes to be repaired, reused or recycled."
+    },
+    {
+      "file": "corpus/14-circular-economy.md",
+      "line": 47,
+      "column": 28,
       "raw": "100%",
       "normalised_value": "100",
       "unit": "%",
       "type": "percentage",
-      "sentence": "- **100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations."
+      "sentence": "- The 2030 target is for **100%** of used mobile devices collected through operator take-back schemes to be repaired, reused or recycled."
     },
     {
       "file": "corpus/14-circular-economy.md",
@@ -12649,67 +12728,47 @@
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 86,
-      "raw": "3",
-      "normalised_value": "3",
+      "column": 220,
+      "raw": "40",
+      "normalised_value": "40",
       "unit": "",
       "type": "count",
-      "sentence": "Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe."
+      "sentence": "`[SBTI-CNZS, C23, p. 40]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
     },
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 194,
-      "raw": "36",
-      "normalised_value": "36",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
-    },
-    {
-      "file": "corpus/15-supplier-engagement.md",
-      "line": 101,
-      "column": 206,
-      "raw": "38",
-      "normalised_value": "38",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
-    },
-    {
-      "file": "corpus/15-supplier-engagement.md",
-      "line": 101,
-      "column": 324,
+      "column": 338,
       "raw": "5%",
       "normalised_value": "5",
       "unit": "%",
       "type": "percentage",
-      "sentence": "`[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
+      "sentence": "`[SBTI-CNZS, C23, p. 40]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
     },
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 341,
+      "column": 355,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "`[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
+      "sentence": "`[SBTI-CNZS, C23, p. 40]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
     },
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 343,
+      "column": 357,
       "raw": "14",
       "normalised_value": "14",
       "unit": "",
       "type": "count",
-      "sentence": "`[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
+      "sentence": "`[SBTI-CNZS, C23, p. 40]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered."
     },
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 553,
+      "column": 567,
       "raw": "3.4",
       "normalised_value": "3.4",
       "unit": "",
@@ -12719,7 +12778,7 @@
     {
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "column": 561,
+      "column": 575,
       "raw": "37",
       "normalised_value": "37",
       "unit": "",
@@ -13559,37 +13618,17 @@
     {
       "file": "corpus/16-target-setting-sbti.md",
       "line": 50,
-      "column": 42,
+      "column": 84,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory."
+      "sentence": "GSMA estimates that Scope 3 accounts for about three quarters of the industry's footprint."
     },
     {
       "file": "corpus/16-target-setting-sbti.md",
       "line": 50,
-      "column": 57,
-      "raw": "40%",
-      "normalised_value": "40",
-      "unit": "%",
-      "type": "percentage",
-      "sentence": "For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory."
-    },
-    {
-      "file": "corpus/16-target-setting-sbti.md",
-      "line": 50,
-      "column": 86,
-      "raw": "3",
-      "normalised_value": "3",
-      "unit": "",
-      "type": "count",
-      "sentence": "For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory."
-    },
-    {
-      "file": "corpus/16-target-setting-sbti.md",
-      "line": 50,
-      "column": 120,
+      "column": 160,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
@@ -13599,7 +13638,7 @@
     {
       "file": "corpus/16-target-setting-sbti.md",
       "line": 50,
-      "column": 148,
+      "column": 188,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -15109,7 +15148,7 @@
     {
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 54,
-      "column": 322,
+      "column": 342,
       "raw": "14",
       "normalised_value": "14",
       "unit": "",
@@ -15119,7 +15158,7 @@
     {
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 54,
-      "column": 336,
+      "column": 356,
       "raw": "9",
       "normalised_value": "9",
       "unit": "",
@@ -15139,7 +15178,7 @@
     {
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 56,
-      "column": 289,
+      "column": 250,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
@@ -15149,7 +15188,7 @@
     {
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 56,
-      "column": 307,
+      "column": 268,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -16819,12 +16858,22 @@
     {
       "file": "corpus/19-measurement-workflow.md",
       "line": 100,
-      "column": 196,
-      "raw": "7.2",
-      "normalised_value": "7.2",
+      "column": 72,
+      "raw": "3",
+      "normalised_value": "3",
+      "unit": "",
+      "type": "count",
+      "sentence": "ITU-T L.1420 warns that aggregating reported emissions including Scope 3 cannot give an accurate sector total."
+    },
+    {
+      "file": "corpus/19-measurement-workflow.md",
+      "line": 100,
+      "column": 126,
+      "raw": "8.8",
+      "normalised_value": "8.8",
       "unit": "",
       "type": "other",
-      "sentence": "`[ITU-L1420, §7.2]`"
+      "sentence": "`[ITU-L1420, §8.8.5]`"
     },
     {
       "file": "corpus/19-measurement-workflow.md",
@@ -17349,7 +17398,17 @@
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 44,
-      "column": 58,
+      "column": 172,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 44,
+      "column": 195,
       "raw": "1.5",
       "normalised_value": "1.5",
       "unit": "",
@@ -17359,7 +17418,7 @@
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 44,
-      "column": 68,
+      "column": 205,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
@@ -17974,127 +18033,177 @@
       "normalised_value": "3833903",
       "unit": "MWh",
       "type": "energy",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-20..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "column": 569,
-      "raw": "37,590",
-      "normalised_value": "37590",
+      "column": 587,
+      "raw": "2025",
+      "normalised_value": "2025",
       "unit": "",
-      "type": "count",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "type": "year",
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-20..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "column": 597,
-      "raw": "102.0 MWh per tower",
-      "normalised_value": "102",
-      "unit": "MWh per tower",
-      "type": "ratio",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
-    },
-    {
-      "file": "corpus/20-calculation-recipes.md",
-      "line": 134,
-      "column": 654,
+      "column": 605,
       "raw": "3,426,268 MWh",
       "normalised_value": "3426268",
       "unit": "MWh",
       "type": "energy",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-20..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "column": 707,
+      "column": 644,
+      "raw": "37,590",
+      "normalised_value": "37590",
+      "unit": "",
+      "type": "count",
+      "sentence": "...eports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p...."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 134,
+      "column": 682,
+      "raw": "102.0 MWh per tower",
+      "normalised_value": "102",
+      "unit": "MWh per tower",
+      "type": "ratio",
+      "sentence": "...**3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p. 31]`."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 134,
+      "column": 743,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-20..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "column": 716,
-      "raw": "3",
-      "normalised_value": "3",
+      "column": 752,
+      "raw": "4",
+      "normalised_value": "4",
       "unit": "",
       "type": "count",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-20..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "column": 722,
-      "raw": "30",
-      "normalised_value": "30",
+      "column": 758,
+      "raw": "31",
+      "normalised_value": "31",
       "unit": "",
       "type": "count",
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`."
+      "sentence": "...**3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p. 31]`."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 166,
-      "raw": "3",
-      "normalised_value": "3",
+      "column": 117,
+      "raw": "1",
+      "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower..."
+      "sentence": "American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site ener..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 177,
+      "column": 123,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site ener..."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 138,
+      "column": 162,
       "raw": "13",
       "normalised_value": "13",
       "unit": "",
       "type": "count",
-      "sentence": "American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower..."
+      "sentence": "...merican Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energ..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 424,
+      "column": 182,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "...equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`."
+      "sentence": "...s customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 433,
+      "column": 191,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site ener..."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 138,
+      "column": 199,
+      "raw": "4",
+      "normalised_value": "4",
+      "unit": "",
+      "type": "count",
+      "sentence": "...pment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energ..."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 138,
+      "column": 321,
+      "raw": "2025",
+      "normalised_value": "2025",
+      "unit": "",
+      "type": "year",
+      "sentence": "...s customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom..."
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 138,
+      "column": 330,
       "raw": "97",
       "normalised_value": "97",
       "unit": "",
       "type": "count",
-      "sentence": "...equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`."
+      "sentence": "...025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energy `[CELLNEX-2025, p. 97]`, and IHS lists diesel used at towers separately `[IHS-2025, p. 31]`."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 504,
+      "column": 389,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "...equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`."
+      "sentence": "...s customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom..."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "column": 513,
-      "raw": "29",
-      "normalised_value": "29",
+      "column": 398,
+      "raw": "31",
+      "normalised_value": "31",
       "unit": "",
       "type": "count",
-      "sentence": "...equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`."
+      "sentence": "...025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energy `[CELLNEX-2025, p. 97]`, and IHS lists diesel used at towers separately `[IHS-2025, p. 31]`."
     },
     {
       "file": "corpus/20-calculation-recipes.md",
@@ -18199,12 +18308,22 @@
     {
       "file": "corpus/20-calculation-recipes.md",
       "line": 166,
-      "column": 139,
+      "column": 132,
+      "raw": "5.3",
+      "normalised_value": "5.3",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[PCAF, Part A, §5.3, p. 67]`"
+    },
+    {
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 166,
+      "column": 140,
       "raw": "67",
       "normalised_value": "67",
       "unit": "",
       "type": "count",
-      "sentence": "`[PCAF, Part A, \"Attribution of emissions\", p. 67]`"
+      "sentence": "`[PCAF, Part A, §5.3, p. 67]`"
     },
     {
       "file": "corpus/20-calculation-recipes.md",
@@ -19569,62 +19688,102 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 156,
+      "column": 148,
+      "raw": "1–3",
+      "normalised_value": "1-3",
+      "unit": "",
+      "type": "count",
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 36,
+      "column": 155,
       "raw": "19",
       "normalised_value": "19",
       "unit": "",
       "type": "count",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 165,
+      "column": 164,
       "raw": "2027",
       "normalised_value": "2027",
       "unit": "",
       "type": "year",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 293,
+      "column": 181,
+      "raw": "4",
+      "normalised_value": "4",
+      "unit": "",
+      "type": "count",
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 36,
+      "column": 186,
+      "raw": "26",
+      "normalised_value": "26",
+      "unit": "",
+      "type": "count",
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 36,
+      "column": 194,
+      "raw": "2028",
+      "normalised_value": "2028",
+      "unit": "",
+      "type": "year",
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 36,
+      "column": 206,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 298,
+      "column": 211,
       "raw": "470",
       "normalised_value": "470",
       "unit": "",
       "type": "count",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 308,
+      "column": 221,
       "raw": "5",
       "normalised_value": "5",
       "unit": "",
       "type": "count",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "column": 310,
+      "column": 223,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`."
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
@@ -21209,92 +21368,112 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 81,
-      "column": 292,
-      "raw": "2026",
-      "normalised_value": "2026",
-      "unit": "",
-      "type": "year",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 81,
-      "column": 297,
-      "raw": "1563",
-      "normalised_value": "1563",
+      "column": 231,
+      "raw": "2",
+      "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 81,
-      "column": 311,
-      "raw": "8",
-      "normalised_value": "8",
-      "unit": "",
-      "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 81,
-      "column": 317,
-      "raw": "23",
-      "normalised_value": "23",
-      "unit": "",
-      "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 81,
-      "column": 334,
-      "raw": "1.5",
-      "normalised_value": "1.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 81,
-      "column": 344,
-      "raw": "8",
-      "normalised_value": "8",
-      "unit": "",
-      "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+      "sentence": "Report both gross Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5..."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 81,
       "column": 348,
+      "raw": "2026",
+      "normalised_value": "2026",
+      "unit": "",
+      "type": "year",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 353,
+      "raw": "1563",
+      "normalised_value": "1563",
+      "unit": "",
+      "type": "count",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 367,
+      "raw": "8",
+      "normalised_value": "8",
+      "unit": "",
+      "type": "count",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 376,
+      "raw": "30",
+      "normalised_value": "30",
+      "unit": "",
+      "type": "count",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 390,
+      "raw": "23",
+      "normalised_value": "23",
+      "unit": "",
+      "type": "count",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 410,
+      "raw": "1.5",
+      "normalised_value": "1.5",
+      "unit": "",
+      "type": "other",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 420,
+      "raw": "8",
+      "normalised_value": "8",
+      "unit": "",
+      "type": "count",
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "column": 424,
       "raw": "7.5",
       "normalised_value": "7.5",
       "unit": "",
       "type": "other",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 81,
-      "column": 357,
+      "column": 433,
       "raw": "63",
       "normalised_value": "63",
       "unit": "",
       "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 81,
-      "column": 360,
+      "column": 436,
       "raw": "65",
       "normalised_value": "65",
       "unit": "",
       "type": "count",
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
+      "sentence": "...oss Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
@@ -21339,122 +21518,122 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 289,
+      "column": 270,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 294,
+      "column": 275,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 308,
+      "column": 289,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 317,
+      "column": 298,
       "raw": "30",
       "normalised_value": "30",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 332,
+      "column": 313,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 348,
+      "column": 329,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 363,
+      "column": 344,
       "raw": "49",
       "normalised_value": "49",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 386,
+      "column": 367,
       "raw": "5",
       "normalised_value": "5",
       "unit": "",
       "type": "count",
-      "sentence": "...e significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
+      "sentence": "...aking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 614,
+      "column": 569,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
+      "sentence": "...h significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 619,
+      "column": 574,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
+      "sentence": "...h significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 633,
+      "column": 588,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "...annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
+      "sentence": "...h significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "column": 639,
+      "column": 594,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "...annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
+      "sentence": "...h significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
@@ -21649,67 +21828,57 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 228,
+      "column": 130,
+      "raw": "3",
+      "normalised_value": "3",
+      "unit": "",
+      "type": "count",
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 91,
+      "column": 244,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 233,
+      "column": 249,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 247,
+      "column": 263,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 253,
+      "column": 269,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 265,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 91,
-      "column": 280,
-      "raw": "49",
-      "normalised_value": "49",
-      "unit": "",
-      "type": "count",
-      "sentence": "...he undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 91,
-      "column": 344,
+      "column": 333,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
@@ -21719,7 +21888,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 347,
+      "column": 336,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -21729,7 +21898,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 350,
+      "column": 339,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -21739,7 +21908,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 353,
+      "column": 342,
       "raw": "11",
       "normalised_value": "11",
       "unit": "",
@@ -21749,7 +21918,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 360,
+      "column": 349,
       "raw": "15",
       "normalised_value": "15",
       "unit": "",
@@ -21759,7 +21928,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 374,
+      "column": 363,
       "raw": "15",
       "normalised_value": "15",
       "unit": "",
@@ -21769,7 +21938,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 416,
+      "column": 405,
       "raw": "4",
       "normalised_value": "4",
       "unit": "",
@@ -21779,7 +21948,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 421,
+      "column": 410,
       "raw": "10",
       "normalised_value": "10",
       "unit": "",
@@ -21789,7 +21958,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 428,
+      "column": 417,
       "raw": "12",
       "normalised_value": "12",
       "unit": "",
@@ -21799,7 +21968,7 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "column": 434,
+      "column": 423,
       "raw": "14",
       "normalised_value": "14",
       "unit": "",
@@ -21819,107 +21988,107 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 387,
+      "column": 450,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 392,
+      "column": 455,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 406,
+      "column": 469,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 412,
+      "column": 475,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 424,
+      "column": 487,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "column": 439,
+      "column": 502,
       "raw": "49",
       "normalised_value": "49",
       "unit": "",
       "type": "count",
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "column": 259,
+      "column": 302,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...n undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`."
+      "sentence": "...ree financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "column": 264,
+      "column": 307,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...n undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`."
+      "sentence": "...ree financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "column": 275,
+      "column": 318,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "...n undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`."
+      "sentence": "...ree financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "column": 284,
+      "column": 327,
       "raw": "123",
       "normalised_value": "123",
       "unit": "",
       "type": "count",
-      "sentence": "...n undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`."
+      "sentence": "...ree financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "column": 366,
+      "column": 409,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
@@ -22569,42 +22738,42 @@
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 122,
-      "column": 216,
+      "column": 265,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
+      "sentence": "The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 122,
-      "column": 221,
+      "column": 270,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
+      "sentence": "The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 122,
-      "column": 235,
+      "column": 284,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
+      "sentence": "The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 122,
-      "column": 241,
+      "column": 290,
       "raw": "19",
       "normalised_value": "19",
       "unit": "",
       "type": "count",
-      "sentence": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
+      "sentence": "The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
@@ -22614,47 +22783,57 @@
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`."
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 123,
+      "column": 151,
+      "raw": "2026",
+      "normalised_value": "2026",
+      "unit": "",
+      "type": "year",
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 123,
       "column": 156,
-      "raw": "2026",
-      "normalised_value": "2026",
-      "unit": "",
-      "type": "year",
-      "sentence": "- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`."
-    },
-    {
-      "file": "corpus/22-csrd-esrs-2026.md",
-      "line": 123,
-      "column": 161,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`."
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 123,
-      "column": 175,
+      "column": 170,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`."
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 123,
-      "column": 181,
+      "column": 179,
+      "raw": "30",
+      "normalised_value": "30",
+      "unit": "",
+      "type": "count",
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
+    },
+    {
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 123,
+      "column": 193,
       "raw": "23",
       "normalised_value": "23",
       "unit": "",
       "type": "count",
-      "sentence": "- **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`."
+      "sentence": "- **Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`."
     },
     {
       "file": "corpus/22-csrd-esrs-2026.md",
@@ -24384,72 +24563,62 @@
       "normalised_value": "6",
       "unit": "",
       "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 144,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
-    },
-    {
-      "file": "corpus/23-esrs-e1-1-transition-plan.md",
-      "line": 50,
-      "column": 181,
+      "column": 207,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 186,
+      "column": 212,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 200,
+      "column": 226,
       "raw": "6",
       "normalised_value": "6",
       "unit": "",
       "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 210,
+      "column": 236,
       "raw": "23",
       "normalised_value": "23",
       "unit": "",
       "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 213,
+      "column": 239,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 293,
+      "column": 319,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
@@ -24459,7 +24628,7 @@
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 319,
+      "column": 345,
       "raw": "13",
       "normalised_value": "13",
       "unit": "",
@@ -24469,7 +24638,7 @@
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "column": 426,
+      "column": 452,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
@@ -25474,77 +25643,67 @@
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT..."
+      "sentence": "E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p...."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 360,
+      "column": 294,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...ure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions,..."
+      "sentence": "E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p...."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 365,
+      "column": 299,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...nd milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, inves..."
+      "sentence": "E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p...."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 379,
+      "column": 313,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT..."
+      "sentence": "E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p...."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 388,
+      "column": 322,
       "raw": "12",
       "normalised_value": "12",
       "unit": "",
       "type": "count",
-      "sentence": "...claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `..."
+      "sentence": "...1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p. 22]..."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 509,
-      "raw": "15",
-      "normalised_value": "15",
+      "column": 415,
+      "raw": "1.1",
+      "normalised_value": "1.1",
       "unit": "",
-      "type": "count",
-      "sentence": "...and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, inve..."
+      "type": "other",
+      "sentence": "...identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p. 22]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "column": 512,
-      "raw": "16",
-      "normalised_value": "16",
+      "column": 430,
+      "raw": "22",
+      "normalised_value": "22",
       "unit": "",
       "type": "count",
-      "sentence": "...gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`."
-    },
-    {
-      "file": "corpus/23-esrs-e1-1-transition-plan.md",
-      "line": 96,
-      "column": 516,
-      "raw": "21",
-      "normalised_value": "21",
-      "unit": "",
-      "type": "count",
-      "sentence": "...gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`."
+      "sentence": "...identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p. 22]`."
     },
     {
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
@@ -26639,42 +26798,42 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 43,
-      "column": 129,
-      "raw": "12",
-      "normalised_value": "12",
-      "unit": "",
-      "type": "count",
-      "sentence": "Power usage effectiveness (PUE) is the ratio of total data-centre energy to information-technology (IT) equipment energy over a 12-month period."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 43,
-      "column": 156,
+      "column": 9,
       "raw": "30134",
       "normalised_value": "30134",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself."
+      "sentence": "ISO/IEC 30134-2 concerns power usage effectiveness (PUE)."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 43,
-      "column": 162,
+      "column": 15,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself."
+      "sentence": "ISO/IEC 30134-2 concerns power usage effectiveness (PUE)."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 43,
-      "column": 166,
-      "raw": "3.1",
-      "normalised_value": "3.1",
+      "column": 69,
+      "raw": "30134",
+      "normalised_value": "30134",
       "unit": "",
-      "type": "other",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself."
+      "type": "count",
+      "sentence": "`[ISO-IEC-30134-2, catalogue title]` The calculation here follows the public EU regulation below."
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 43,
+      "column": 75,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[ISO-IEC-30134-2, catalogue title]` The calculation here follows the public EU regulation below."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27059,7 +27218,7 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 49,
-      "column": 295,
+      "column": 362,
       "raw": "2024",
       "normalised_value": "2024",
       "unit": "",
@@ -27069,7 +27228,7 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 49,
-      "column": 320,
+      "column": 387,
       "raw": "2024",
       "normalised_value": "2024",
       "unit": "",
@@ -27099,72 +27258,82 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 51,
-      "column": 394,
-      "raw": "7.4",
-      "normalised_value": "7.4",
+      "column": 421,
+      "raw": "12",
+      "normalised_value": "12",
       "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 51,
-      "column": 412,
-      "raw": "7.5",
-      "normalised_value": "7.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`"
+      "type": "count",
+      "sentence": "`[GHGP-S2, p. 12]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "column": 84,
+      "column": 109,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "Fuel burned in on-site generators is Scope 1; the upstream fuel chain and transmission and distribution losses are Category 3."
+      "sentence": "Fuel burned in on-site generators and refrigerant leakage are Scope 1."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "column": 165,
+      "column": 121,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "Fuel burned in on-site generators is Scope 1; the upstream fuel chain and transmission and distribution losses are Category 3."
+      "sentence": "Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "column": 197,
+      "column": 212,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "Refrigerant leakage is Scope 1."
+      "sentence": "Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "column": 284,
+      "column": 218,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2."
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 53,
+      "column": 233,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "column": 298,
+      "column": 247,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 53,
+      "column": 256,
+      "raw": "5.5",
+      "normalised_value": "5.5",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Category 3, Table 5.5]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27219,62 +27388,52 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "column": 283,
+      "column": 180,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2."
+      "sentence": "Category 1 covers upstream emissions of purchased goods and services outside Categories 2–8."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "column": 368,
-      "raw": "2",
-      "normalised_value": "2",
+      "column": 259,
+      "raw": "2–8",
+      "normalised_value": "2-8",
       "unit": "",
       "type": "count",
-      "sentence": "For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2."
+      "sentence": "Category 1 covers upstream emissions of purchased goods and services outside Categories 2–8."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "column": 474,
+      "column": 276,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 1, p. 38]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "column": 488,
+      "column": 290,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 1, p. 38]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "column": 508,
-      "raw": "2",
-      "normalised_value": "2",
+      "column": 296,
+      "raw": "38",
+      "normalised_value": "38",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 59,
-      "column": 512,
-      "raw": "2.3",
-      "normalised_value": "2.3",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 1, p. 38]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27379,37 +27538,47 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 67,
-      "column": 405,
-      "raw": "5.5",
-      "normalised_value": "5.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 67,
-      "column": 419,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 67,
-      "column": 435,
+      "column": 453,
       "raw": "7.3",
       "normalised_value": "7.3",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`"
+      "sentence": "`[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 67,
+      "column": 461,
+      "raw": "75",
+      "normalised_value": "75",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 67,
+      "column": 466,
+      "raw": "11.1",
+      "normalised_value": "11.1",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 67,
+      "column": 475,
+      "raw": "119",
+      "normalised_value": "119",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 69,
-      "column": 397,
+      "column": 393,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -27419,7 +27588,7 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 69,
-      "column": 401,
+      "column": 397,
       "raw": "2.3",
       "normalised_value": "2.3",
       "unit": "",
@@ -27459,22 +27628,12 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 75,
-      "column": 384,
+      "column": 267,
       "raw": "2024",
       "normalised_value": "2024",
       "unit": "",
       "type": "year",
-      "sentence": "`[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 75,
-      "column": 413,
-      "raw": "7.3",
-      "normalised_value": "7.3",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`"
+      "sentence": "`[EU-DC-2024, Annex II]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27489,12 +27648,32 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 79,
-      "column": 377,
+      "column": 156,
+      "raw": "3",
+      "normalised_value": "3",
+      "unit": "",
+      "type": "count",
+      "sentence": "The Scope 3 data quality indicators address technology, time, geography, completeness and reliability."
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 79,
+      "column": 261,
       "raw": "7.3",
       "normalised_value": "7.3",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §7.3]`"
+      "sentence": "`[GHGP-S3, §7.3, p. 75]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 79,
+      "column": 269,
+      "raw": "75",
+      "normalised_value": "75",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §7.3, p. 75]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27689,127 +27868,67 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 481,
+      "column": 526,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2,..."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 492,
+      "column": 537,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2,..."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 545,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "...a-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3..."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 579,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "...a-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3..."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 588,
+      "column": 546,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 593,
+      "column": 551,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 607,
+      "column": 565,
       "raw": "8",
       "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 613,
+      "column": 571,
       "raw": "24",
       "normalised_value": "24",
       "unit": "",
       "type": "count",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 636,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2,..."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 642,
-      "raw": "5",
-      "normalised_value": "5",
-      "unit": "",
-      "type": "count",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 658,
-      "raw": "5.5",
-      "normalised_value": "5.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "...a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 672,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "...a-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3..."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 85,
-      "column": 712,
+      "column": 615,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -27819,7 +27938,7 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "column": 855,
+      "column": 758,
       "raw": "11",
       "normalised_value": "11",
       "unit": "",
@@ -27829,22 +27948,32 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 87,
-      "column": 365,
-      "raw": "11",
-      "normalised_value": "11",
+      "column": 130,
+      "raw": "3",
+      "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`"
+      "sentence": "For each Scope 3 category, the GHG Protocol requires a description of the methodologies, allocation methods and assumptions used to calculate emissions."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 87,
-      "column": 378,
-      "raw": "2024",
-      "normalised_value": "2024",
+      "column": 280,
+      "raw": "11.1",
+      "normalised_value": "11.1",
       "unit": "",
-      "type": "year",
-      "sentence": "`[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`"
+      "type": "other",
+      "sentence": "`[GHGP-S3, §11.1, p. 119]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 87,
+      "column": 289,
+      "raw": "119",
+      "normalised_value": "119",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §11.1, p. 119]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27859,132 +27988,112 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 91,
-      "column": 254,
-      "raw": "30134",
-      "normalised_value": "30134",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 91,
-      "column": 260,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 91,
-      "column": 264,
-      "raw": "3.1",
-      "normalised_value": "3.1",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 91,
-      "column": 280,
+      "column": 293,
       "raw": "2024",
       "normalised_value": "2024",
       "unit": "",
       "type": "year",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`"
+      "sentence": "`[EU-DC-2024, Annex III(a)]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 93,
-      "column": 364,
-      "raw": "5.5",
-      "normalised_value": "5.5",
+      "column": 228,
+      "raw": "2",
+      "normalised_value": "2",
       "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S3, §5.5, Category 2]`"
+      "type": "count",
+      "sentence": "Extending hardware life does not spread its Category 2 footprint over additional years because capital goods are accounted for in the year of acquisition."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 93,
-      "column": 378,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[GHGP-S3, §5.5, Category 2]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 95,
-      "column": 118,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary."
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 95,
-      "column": 225,
-      "raw": "7.5",
-      "normalised_value": "7.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 95,
-      "column": 243,
+      "column": 342,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 2, Box 5.4]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 93,
+      "column": 356,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.5, Category 2, Box 5.4]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 93,
+      "column": 363,
+      "raw": "5.4",
+      "normalised_value": "5.4",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Category 2, Box 5.4]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 95,
-      "column": 257,
-      "raw": "1",
-      "normalised_value": "1",
-      "unit": "",
-      "type": "count",
-      "sentence": "`[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 97,
-      "column": 265,
+      "column": 93,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "...emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces tot..."
+      "sentence": "For electricity procurement, check that contractual instruments used for market-based Scope 2 accounting meet the Scope 2 quality criteria."
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 95,
+      "column": 121,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "For electricity procurement, check that contractual instruments used for market-based Scope 2 accounting meet the Scope 2 quality criteria."
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 95,
+      "column": 153,
+      "raw": "7.1",
+      "normalised_value": "7.1",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S2, §7.1, Table 7.1]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 95,
+      "column": 164,
+      "raw": "7.1",
+      "normalised_value": "7.1",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S2, §7.1, Table 7.1]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 97,
-      "column": 443,
+      "column": 178,
       "raw": "7.5",
       "normalised_value": "7.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, \"Energy for AI\"]`"
+      "sentence": "`[GHGP-S2, §7.5, criterion 8]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 97,
-      "column": 470,
-      "raw": "2",
-      "normalised_value": "2",
+      "column": 193,
+      "raw": "8",
+      "normalised_value": "8",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, \"Energy for AI\"]`"
+      "sentence": "`[GHGP-S2, §7.5, criterion 8]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -27999,92 +28108,82 @@
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 98,
+      "column": 199,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "Location-based Scope 2 emissions are total energy multiplied by the grid factor."
+      "sentence": "Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 310,
+      "column": 291,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "Category 3 energy-related emissions are the upstream and losses share of total energy multiplied by the grid factor."
+      "sentence": "Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 610,
-      "raw": "30134",
-      "normalised_value": "30134",
+      "column": 350,
+      "raw": "1",
+      "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 616,
+      "column": 356,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2."
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 620,
-      "raw": "3.1",
-      "normalised_value": "3.1",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 101,
-      "column": 640,
+      "column": 371,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 654,
+      "column": 387,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "column": 670,
-      "raw": "5.5",
-      "normalised_value": "5.5",
-      "unit": "",
-      "type": "other",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
-    },
-    {
-      "file": "corpus/24-data-centres-ai-demand.md",
-      "line": 101,
-      "column": 684,
+      "column": 389,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "`[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`"
+      "sentence": "`[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`"
+    },
+    {
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 101,
+      "column": 398,
+      "raw": "5.5",
+      "normalised_value": "5.5",
+      "unit": "",
+      "type": "other",
+      "sentence": "`[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`"
     },
     {
       "file": "corpus/24-data-centres-ai-demand.md",
@@ -45204,47 +45303,57 @@
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "Scope 3 reporting covers 100% of consolidated revenue."
+      "sentence": "Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 160,
-      "column": 277,
+      "column": 272,
       "raw": "100%",
       "normalised_value": "100",
       "unit": "%",
       "type": "percentage",
-      "sentence": "Scope 3 reporting covers 100% of consolidated revenue."
+      "sentence": "Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 160,
-      "column": 319,
+      "column": 293,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
+      "sentence": "Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 160,
-      "column": 329,
+      "column": 345,
+      "raw": "2025",
+      "normalised_value": "2025",
+      "unit": "",
+      "type": "year",
+      "sentence": "Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 160,
+      "column": 363,
+      "raw": "2025",
+      "normalised_value": "2025",
+      "unit": "",
+      "type": "year",
+      "sentence": "[ORANGE-URD-2025, p. 381]"
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 160,
+      "column": 372,
       "raw": "381",
       "normalised_value": "381",
       "unit": "",
       "type": "count",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 160,
-      "column": 333,
-      "raw": "392",
-      "normalised_value": "392",
-      "unit": "",
-      "type": "count",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
+      "sentence": "[ORANGE-URD-2025, p. 381]"
     },
     {
       "file": "corpus/reference/company-data-cards.md",
@@ -45474,27 +45583,17 @@
       "normalised_value": "2025",
       "unit": "",
       "type": "year",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
+      "sentence": "[ORANGE-URD-2025, p. 381]"
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 162,
-      "column": 424,
+      "column": 423,
       "raw": "381",
       "normalised_value": "381",
       "unit": "",
       "type": "count",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 162,
-      "column": 428,
-      "raw": "392",
-      "normalised_value": "392",
-      "unit": "",
-      "type": "count",
-      "sentence": "[ORANGE-URD-2025, pp. 381-392]"
+      "sentence": "[ORANGE-URD-2025, p. 381]"
     },
     {
       "file": "corpus/reference/company-data-cards.md",
@@ -47839,97 +47938,57 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 236,
-      "raw": "2024",
-      "normalised_value": "2024",
-      "unit": "",
-      "type": "year",
-      "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 202..."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 200,
-      "column": 245,
-      "raw": "2025",
-      "normalised_value": "2025",
-      "unit": "",
-      "type": "year",
-      "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 202..."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 200,
-      "column": 349,
-      "raw": "125",
-      "normalised_value": "125",
+      "column": 296,
+      "raw": "1",
+      "normalised_value": "1",
       "unit": "",
       "type": "count",
-      "sentence": "...and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; t..."
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 353,
-      "raw": "24",
-      "normalised_value": "24",
-      "unit": "",
-      "type": "count",
-      "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 202..."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 200,
-      "column": 449,
-      "raw": "2023",
-      "normalised_value": "2023",
+      "column": 306,
+      "raw": "2027",
+      "normalised_value": "2027",
       "unit": "",
       "type": "year",
-      "sentence": "...Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-15..."
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 477,
+      "column": 318,
       "raw": "2026",
       "normalised_value": "2026",
       "unit": "",
       "type": "year",
-      "sentence": "...4 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`."
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 554,
-      "raw": "2026",
-      "normalised_value": "2026",
-      "unit": "",
-      "type": "year",
-      "sentence": "...4 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 200,
-      "column": 559,
+      "column": 323,
       "raw": "1563",
       "normalised_value": "1563",
       "unit": "",
       "type": "count",
-      "sentence": "...4 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`."
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 570,
+      "column": 334,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "...Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-156..."
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`."
     },
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 630,
+      "column": 394,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -47939,7 +47998,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 653,
+      "column": 417,
       "raw": "1",
       "normalised_value": "1",
       "unit": "",
@@ -47949,7 +48008,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 659,
+      "column": 423,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -47959,7 +48018,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 732,
+      "column": 496,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -47969,7 +48028,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 762,
+      "column": 526,
       "raw": "11",
       "normalised_value": "11",
       "unit": "",
@@ -47979,7 +48038,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 800,
+      "column": 564,
       "raw": "2",
       "normalised_value": "2",
       "unit": "",
@@ -47989,7 +48048,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 840,
+      "column": 604,
       "raw": "2023",
       "normalised_value": "2023",
       "unit": "",
@@ -47999,7 +48058,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 849,
+      "column": 613,
       "raw": "141",
       "normalised_value": "141",
       "unit": "",
@@ -48009,7 +48068,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 862,
+      "column": 626,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
@@ -48019,7 +48078,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 872,
+      "column": 636,
       "raw": "188",
       "normalised_value": "188",
       "unit": "",
@@ -48029,7 +48088,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 877,
+      "column": 641,
       "raw": "191",
       "normalised_value": "191",
       "unit": "",
@@ -48039,7 +48098,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "column": 881,
+      "column": 645,
       "raw": "193",
       "normalised_value": "193",
       "unit": "",
@@ -48369,7 +48428,97 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 202,
+      "column": 571,
+      "raw": "2024",
+      "normalised_value": "2024",
+      "unit": "",
+      "type": "year",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 635,
+      "raw": "4",
+      "normalised_value": "4",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 638,
+      "raw": "5",
+      "normalised_value": "5",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 641,
+      "raw": "6",
+      "normalised_value": "6",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 644,
+      "raw": "7",
+      "normalised_value": "7",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 647,
+      "raw": "9",
+      "normalised_value": "9",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 650,
+      "raw": "13",
+      "normalised_value": "13",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
       "column": 654,
+      "raw": "14",
+      "normalised_value": "14",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 661,
+      "raw": "15",
+      "normalised_value": "15",
+      "unit": "",
+      "type": "count",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15)."
+    },
+    {
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 202,
+      "column": 674,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
@@ -48379,7 +48528,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 202,
-      "column": 663,
+      "column": 683,
       "raw": "193",
       "normalised_value": "193",
       "unit": "",
@@ -54079,17 +54228,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 290,
-      "column": 370,
-      "raw": "2025",
-      "normalised_value": "2025",
-      "unit": "",
-      "type": "year",
-      "sentence": "The page states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 290,
-      "column": 454,
+      "column": 486,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
@@ -54099,7 +54238,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 290,
-      "column": 463,
+      "column": 495,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -57399,17 +57538,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 347,
-      "column": 123,
-      "raw": "2025",
-      "normalised_value": "2025",
-      "unit": "",
-      "type": "year",
-      "sentence": "- Equinix states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025."
-    },
-    {
-      "file": "corpus/reference/company-data-cards.md",
-      "line": 347,
-      "column": 138,
+      "column": 130,
       "raw": "2025",
       "normalised_value": "2025",
       "unit": "",
@@ -57419,7 +57548,7 @@
     {
       "file": "corpus/reference/company-data-cards.md",
       "line": 347,
-      "column": 147,
+      "column": 139,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
@@ -57559,12 +57688,32 @@
     {
       "file": "corpus/reference/glossary.md",
       "line": 31,
-      "column": 242,
+      "column": 260,
       "raw": "5.5",
       "normalised_value": "5.5",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.5]`"
+      "sentence": "`[GHGP-S3, §5.5, Category 2, p. 39]`"
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 31,
+      "column": 274,
+      "raw": "2",
+      "normalised_value": "2",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.5, Category 2, p. 39]`"
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 31,
+      "column": 280,
+      "raw": "39",
+      "normalised_value": "39",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.5, Category 2, p. 39]`"
     },
     {
       "file": "corpus/reference/glossary.md",
@@ -57719,12 +57868,42 @@
     {
       "file": "corpus/reference/glossary.md",
       "line": 59,
-      "column": 331,
+      "column": 269,
       "raw": "3",
       "normalised_value": "3",
       "unit": "",
       "type": "count",
-      "sentence": "`[GHGP-CORP, Introduction, p. 3]`"
+      "sentence": "...e carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6), and the amended Scope 3 requirements also include nitrogen trifluoride (NF3)."
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 59,
+      "column": 355,
+      "raw": "3",
+      "normalised_value": "3",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`"
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 59,
+      "column": 394,
+      "raw": "14",
+      "normalised_value": "14",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`"
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 59,
+      "column": 397,
+      "raw": "15",
+      "normalised_value": "15",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`"
     },
     {
       "file": "corpus/reference/glossary.md",
@@ -57819,12 +57998,22 @@
     {
       "file": "corpus/reference/glossary.md",
       "line": 67,
-      "column": 210,
+      "column": 251,
       "raw": "5.4",
       "normalised_value": "5.4",
       "unit": "",
       "type": "other",
-      "sentence": "`[GHGP-S3, §5.4]`"
+      "sentence": "`[GHGP-S3, §5.4, p. 31]`"
+    },
+    {
+      "file": "corpus/reference/glossary.md",
+      "line": 67,
+      "column": 259,
+      "raw": "31",
+      "normalised_value": "31",
+      "unit": "",
+      "type": "count",
+      "sentence": "`[GHGP-S3, §5.4, p. 31]`"
     },
     {
       "file": "corpus/reference/glossary.md",
@@ -64589,42 +64778,12 @@
     {
       "file": "corpus/reference/verification.md",
       "line": 224,
-      "column": 81,
-      "raw": "12 months",
-      "normalised_value": "12",
-      "unit": "months",
-      "type": "count",
-      "sentence": "| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |"
-    },
-    {
-      "file": "corpus/reference/verification.md",
-      "line": 224,
-      "column": 101,
-      "raw": "30134",
-      "normalised_value": "30134",
+      "column": 94,
+      "raw": "2024",
+      "normalised_value": "2024",
       "unit": "",
-      "type": "count",
-      "sentence": "| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |"
-    },
-    {
-      "file": "corpus/reference/verification.md",
-      "line": 224,
-      "column": 107,
-      "raw": "2",
-      "normalised_value": "2",
-      "unit": "",
-      "type": "count",
-      "sentence": "| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |"
-    },
-    {
-      "file": "corpus/reference/verification.md",
-      "line": 224,
-      "column": 111,
-      "raw": "3.1",
-      "normalised_value": "3.1",
-      "unit": "",
-      "type": "other",
-      "sentence": "| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |"
+      "type": "year",
+      "sentence": "| PUE definition | total data-centre energy divided by IT equipment energy (EDC/EIT) | EU-DC-2024, Annex III(a) | R |"
     },
     {
       "file": "corpus/reference/verification.md",

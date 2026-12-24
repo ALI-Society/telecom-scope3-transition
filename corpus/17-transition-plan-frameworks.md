@@ -51,9 +51,9 @@ It is organised into five elements and 19 sub-elements:
 
 ## IFRS S2
 
-IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 9]`
+IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard requires disclosure of any climate-related transition plan the entity has, including key assumptions and dependencies. `[IFRS-S2, para. 14(a)(iv), p. 9]`
 
-In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 2]`
+In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials. `[IFRS-S2, June 2025 guidance, p. 2]`
 
 The practical implication: if a telecom operator publishes a transition plan, IFRS S2 adopters will expect the TPT-style structure — ambition, actions, capex, engagement, metrics and governance — with assumptions and dependencies made explicit.
 

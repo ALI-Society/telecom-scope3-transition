@@ -53,8 +53,8 @@ class SourceFreshnessTest(unittest.TestCase):
         downstream = summary["downstream"]
         self.assertEqual(downstream["ledger_rows"], 161)
         self.assertEqual(downstream["company_cells"], 266)
-        self.assertEqual(downstream["prose_passages"], 316)
-        self.assertEqual(downstream["total"], 743)
+        self.assertEqual(downstream["prose_passages"], 317)
+        self.assertEqual(downstream["total"], 744)
         self.assertEqual(
             self.data["zero_dependency_omitted"],
             [
@@ -104,7 +104,7 @@ class SourceFreshnessTest(unittest.TestCase):
         top_old = [by_id[entry_id] for entry_id in self.data["lists"]["older_than_18_months"][:3]]
         self.assertEqual(
             [(item["id"], item["downstream"]["total"]) for item in top_old],
-            [("GHGP-S3", 34), ("BT-AR-2025", 26), ("VODAFONE-AR-2025", 24)],
+            [("GHGP-S3", 38), ("BT-AR-2025", 26), ("VODAFONE-AR-2025", 24)],
         )
 
     def test_pure_helpers(self):

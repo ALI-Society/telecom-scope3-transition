@@ -1,6 +1,6 @@
 # Source-freshness register
 
-Reference date: **2026-12-22**. Base `main`: `c0404159d2a3e38953c1990e2fd1a8f7f5442245`. 18-month cutoff: **2025-06-22** (an anchor before this date is flagged as older than 18 months). Read-only register of source cards and bibliography entries that a published number depends on. No source was refreshed, deleted or marked unusable, and no figure, key or citation was changed.
+Reference date: **2026-12-22**. Base `main`: `730ccf8a30c18e0f086946d0fa962af7bee4775c`. 18-month cutoff: **2025-06-22** (an anchor before this date is flagged as older than 18 months). Read-only register of source cards and bibliography entries that a published number depends on. Counts use the current corpus. This tool does not update sources or change reported figures.
 
 ## Summary
 
@@ -15,7 +15,7 @@ Reference date: **2026-12-22**. Base `main`: `c0404159d2a3e38953c1990e2fd1a8f7f5
 | Excluded because no numeric dependency was found | 7 |
 | Source cards represented by the listed entries | 107 |
 
-Downstream values: **743** = 161 numeric ledger rows + 266 company-card cell attachments (256 distinct sourced cells; a cell citing two keys counts once for each key) + 316 prose passages. A prose passage is a unique `(file, line, key)` citation on an active non-table corpus line that has at least one non-year numeric token outside citations and URLs.
+Downstream values: **744** = 161 numeric ledger rows + 266 company-card cell attachments (256 distinct sourced cells; a cell citing two keys counts once for each key) + 317 prose passages. A prose passage is a unique `(file, line, key)` citation on an active non-table corpus line that has at least one non-year numeric token outside citations and URLs.
 
 Excluded zero-dependency identities (bibliography keys with no numeric ledger row, sourced company cell or prose passage): `IEA`, `IFRS-TRANSITION-GUIDANCE`, `ITU-L1037`, `ITU-L1390`, `ITU-L1450`, `SBTI-CNZS-V2-TOR-2026`, `WORLD-BANK-GREENTEL`.
 
@@ -33,28 +33,28 @@ Anchors before 2025-06-22, ordered by downstream values (largest first).
 
 | Key | Document type | Stated period | Age (months) | Downstream values: total (ledger + cells + passages) | Also ambiguous |
 |---|---|---|---:|---:|---|
-| `GHGP-S3` | Standard | September 2011 (first edition) | 183.2 | 34 (0 + 0 + 34) | no |
+| `GHGP-S3` | Standard | September 2011 (first edition) | 183.2 | 38 (0 + 0 + 38) | no |
 | `BT-AR-2025` | Annual report | Fiscal year ended 31 March 2025; published 9 June 2025 | 18.4 | 26 (1 + 21 + 4) | no |
 | `VODAFONE-AR-2025` | Annual report | Fiscal year ended 31 March 2025; published 2025 (year only) | 20.7 | 24 (0 + 21 + 3) | no |
-| `GHGP-S2` | Guidance | January 2015 (2015 edition) | 143.2 | 18 (0 + 0 + 18) | no |
-| `ITU-SUP57` | Technical supplement | Approved June 2023 (L Suppl. 57, 06/2023) | 42.3 | 11 (0 + 0 + 11) | no |
+| `GHGP-S2` | Guidance | January 2015 (2015 edition) | 143.2 | 17 (0 + 0 + 17) | no |
 | `TIM-SR-2023` | Sustainability report | 2023 report (no fiscal end date or calendar basis stated); published 26 March 2024 | 32.9 | 11 (3 + 5 + 3) | yes |
 | `TELEFONICA-AR-2023` | Annual report | 2023 report (no fiscal end date or calendar basis stated); published 2024 (year only) | 29.7 | 10 (3 + 5 + 2) | yes |
-| `IEA-ENERGY-AI` | Sector report | Published 10 April 2025 | 20.4 | 8 (4 + 0 + 4) | no |
+| `ITU-SUP57` | Technical supplement | Approved June 2023 (L Suppl. 57, 06/2023) | 42.3 | 9 (0 + 0 + 9) | no |
 | `DT-AR-2024` | Annual report | Financial year ended 31 December 2024; published 2025 (year only) | 23.7 | 7 (1 + 5 + 1) | yes |
-| `GHGP-CORP` | Standard | March 2004 (revised edition) | 273.2 | 6 (0 + 0 + 6) | no |
+| `GHGP-CORP` | Standard | March 2004 (revised edition) | 273.2 | 7 (0 + 0 + 7) | no |
+| `IEA-ENERGY-AI` | Sector report | Published 10 April 2025 | 20.4 | 7 (4 + 0 + 3) | no |
 | `GSMA-MNZ-2025` | Sector report | Published June 2025 | 18.2 | 4 (3 + 0 + 1) | no |
 | `IFRS-S2` | Standard | Standard June 2023; transition guidance June 2025; card year 2026 | 42.3 | 4 (0 + 0 + 4) | no |
 | `BT-ESG-2025` | ESG addendum | Period 1 April 2024 to 31 March 2025; published 5 June 2025 | 18.6 | 3 (0 + 0 + 3) | no |
 | `CORDELLA-2021` | Journal article | Published 2021 (year only) | 65.7 | 3 (2 + 0 + 1) | no |
-| `GHGP-ICT` | Sector guidance | Published July 2017 | 113.2 | 3 (0 + 0 + 3) | no |
+| `GHGP-S3-GUIDE` | Technical guidance | 2013 edition | 161.7 | 3 (0 + 0 + 3) | no |
 | `TPT` | Disclosure framework | October 2023 disclosure framework; sector guidance April 2024 | 38.2 | 3 (0 + 0 + 3) | no |
 | `card:gsmai-going-green-4e-2025` | Benchmark report | Published March 2025 | 21.3 | 3 (3 + 0 + 0) | no |
 | `EU-DC-2024` | Regulation | OJ publication 14 March 2024 | 33.3 | 2 (0 + 0 + 2) | no |
 | `GHGP-FAQ` | FAQ guidance | Published June 2022 | 54.2 | 2 (0 + 0 + 2) | no |
+| `GHGP-ICT` | Sector guidance | Published July 2017 | 113.2 | 2 (0 + 0 + 2) | no |
 | `GHGP-PRODUCT` | Standard | Published September 2011 | 183.2 | 2 (0 + 0 + 2) | no |
-| `GHGP-S3-GUIDE` | Technical guidance | 2013 edition | 161.7 | 2 (0 + 0 + 2) | no |
-| `NGMN-ESR` | Industry guidance | Published 20 May 2025 | 19.1 | 2 (0 + 0 + 2) | no |
+| `ITU-L1420` | Recommendation | Approved February 2012 (ITU-T L.1420 02/2012) | 178.2 | 2 (0 + 0 + 2) | no |
 | `TIM-AR-2024` | Annual report | 2024 report (no fiscal end date or calendar basis stated); approved 5 March 2025; published 2025 | 21.6 | 2 (1 + 0 + 1) | yes |
 | `VODAFONE-ESG-2025` | ESG addendum | Vodafone fiscal year 2025 (no end date stated; file name carries fy26); published 3 June 2025 | 18.6 | 2 (0 + 0 + 2) | yes |
 | `ADEME-ARCEP` | Government study | January 2025 update; companion earlier 2023 card | 23.2 | 1 (0 + 0 + 1) | no |
@@ -69,10 +69,10 @@ Anchors before 2025-06-22, ordered by downstream values (largest first).
 | `GSMAI-EE` | Benchmark report | Published February 2023 | 46.2 | 1 (0 + 0 + 1) | no |
 | `ITU-L1024` | Recommendation | January 2021 (ITU-T L.1024 01/2021) | 71.2 | 1 (0 + 0 + 1) | no |
 | `ITU-L1410` | Recommendation | Approved November 2024 (ITU-T L.1410 11/2024) | 25.2 | 1 (0 + 0 + 1) | no |
-| `ITU-L1420` | Recommendation | Approved February 2012 (ITU-T L.1420 02/2012) | 178.2 | 1 (0 + 0 + 1) | no |
 | `ITU-L1470` | Recommendation | January 2020 (ITU-T L.1470 01/2020) | 83.2 | 1 (0 + 0 + 1) | no |
 | `ITU-L1480` | Recommendation | December 2022; revised July 2025 (card year 2025) | 48.2 | 1 (0 + 0 + 1) | no |
 | `JRC-2020` | Guidance report | Published 2020 (year only) | 77.7 | 1 (0 + 0 + 1) | no |
+| `NGMN-ESR` | Industry guidance | Published 20 May 2025 | 19.1 | 1 (0 + 0 + 1) | no |
 | `OECD-NETWORKS` | Sector report | Published 28 February 2025 | 21.7 | 1 (0 + 0 + 1) | no |
 | `SBTI-ICT` | Guidance | Published 2020 (year only) | 77.7 | 1 (0 + 0 + 1) | no |
 | `UNCTAD-DER-2024` | Sector report | Published 2024 (year only) | 29.7 | 1 (0 + 0 + 1) | no |
@@ -97,8 +97,8 @@ Fiscal-period ambiguity flags, ordered by downstream values (largest first). The
 | `CELLNEX-2024` | Integrated annual report | Financial year 2024 (no end date stated); published 2025 (year only) | 17.7 | 11 (4 + 5 + 2) | figure reference year 2024 differs from document year 2025; fiscal year label 'financial year 2024' gives no end date or calendar-year basis | no |
 | `TIM-SR-2023` | Sustainability report | 2023 report (no fiscal end date or calendar basis stated); published 26 March 2024 | 32.9 | 11 (3 + 5 + 3) | figure reference year 2023 differs from document year 2024; no fiscal end date or calendar-year basis stated | yes |
 | `TELEFONICA-AR-2023` | Annual report | 2023 report (no fiscal end date or calendar basis stated); published 2024 (year only) | 29.7 | 10 (3 + 5 + 2) | figure reference year 2023 differs from document year 2024; no fiscal end date or calendar-year basis stated | yes |
+| `AMERICAN-TOWER-2025` | Sustainability report and data supplement | Fiscal year ended 31 December 2025; published 2025 (year only) | 11.7 | 7 (5 + 0 + 2) | publication year 2025 conflicts with fiscal year ended 31 December 2025 | no |
 | `DT-AR-2024` | Annual report | Financial year ended 31 December 2024; published 2025 (year only) | 23.7 | 7 (1 + 5 + 1) | figure reference year 2024 differs from document year 2025 | yes |
-| `AMERICAN-TOWER-2025` | Sustainability report and data supplement | Fiscal year ended 31 December 2025; published 2025 (year only) | 11.7 | 6 (5 + 0 + 1) | publication year 2025 conflicts with fiscal year ended 31 December 2025 | no |
 | `IHS-2025` | Sustainability report | Reporting period 1 January to 31 December 2025; published May 2026 (bibliography says 2025) | 7.3 | 6 (4 + 0 + 2) | figure reference year 2025 differs from document year 2026; publication year conflict: bibliography says 2025, card says published May 2026 | no |
 | `TIM-CTP-2026` | Climate transition plan | 2026 climate transition plan; 2024 base year and 2025 plan-perimeter inventory; no reporting period end stated | 5.3 | 5 (0 + 5 + 0) | figure reference years 2024, 2025 differ from document year 2026; no reporting period end stated; plan cites a 2024 base and 2025 inventory | no |
 | `TMOBILE-CRR-2025` | Sustainability report | 2025 report (no fiscal end date or calendar basis stated); published 2026 (year only); accessed 5 December 2026 | 5.7 | 5 (0 + 5 + 0) | figure reference year 2025 differs from document year 2026; no fiscal end date or calendar-year basis stated | no |

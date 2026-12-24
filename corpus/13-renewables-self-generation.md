@@ -55,7 +55,7 @@ An instrument that fails these criteria cannot be used in the market-based resul
 
 ## Residual mix
 
-Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
+Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If a residual mix is not available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated, and this may result in double counting between electricity consumers. `[GHGP-S2, §7.5, criterion 8]`
 
 ## Additionality
 
@@ -65,7 +65,7 @@ Additionality — the idea that a purchase causes new renewable generation that 
 
 ### Solar and wind
 
-On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1-2]`
+On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. Classify panels, inverters, structures and batteries according to their accounting treatment. For capital goods, recognise the full cradle-to-gate emissions in Category 2 in the year of acquisition. `[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`
 
 If the site also draws from the grid, only the purchased kWh enter Scope 2. If it exports to the grid, the export is not a negative Scope 2 entry; treat it under the applicable market rules and disclose.
 
@@ -79,7 +79,7 @@ Fuel cells using natural gas or hydrogen have Scope 1 combustion emissions (zero
 
 ## Telecom sector data
 
-In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025, Executive summary]` The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025, Executive summary]` The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## What changes under SBTi V2.0
 

@@ -23,7 +23,7 @@ Category 3 covers emissions related to the production of fuels and energy purcha
 1. Extraction, production and transportation of fuels consumed (well-to-tank, WTT).
 2. Extraction, production and transportation of fuels used to generate purchased electricity, heat, steam or cooling (electricity WTT).
 3. Transmission and distribution (T&D) losses of purchased electricity.
-4. Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`
+4. Generation of purchased electricity sold to end users by a utility company or energy retailer. `[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`
 
 Category 3 is closely linked to Scope 1 and 2: every unit of energy has an upstream chain.
 
@@ -76,7 +76,7 @@ Two rules prevent double counting:
 
 ## Renewable electricity and Category 3
 
-Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`
+Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. The supplier or utility should disclose whether and how certificates are used in the emission factor calculation. `[GHGP-S2, §7.5, criterion 6]`
 
 For on-site renewable generation, there is no purchased electricity and no combustion. The embodied emissions of the panels, inverters and batteries belong in Category 2 (capital goods) if capitalised, or Category 1 if expensed. Do not report them in Category 3.
 

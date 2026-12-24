@@ -29,7 +29,7 @@ import build_numbers_inventory as bni  # noqa: E402
 import check_source_coverage as csc  # noqa: E402
 import lint_citations as lc  # noqa: E402
 
-BASE_SHA = "c0404159d2a3e38953c1990e2fd1a8f7f5442245"
+BASE_SHA = "730ccf8a30c18e0f086946d0fa962af7bee4775c"
 REFERENCE_DATE = "2026-12-22"
 CUTOFF_DATE = "2025-06-22"
 REPORT_MD = ROOT / "docs/reports/source-freshness.md"
@@ -833,8 +833,8 @@ def render_markdown(data):
         "Reference date: **%s**. Base `main`: `%s`. 18-month cutoff: **%s** "
         "(an anchor before this date is flagged as older than 18 months). "
         "Read-only register of source cards and bibliography entries that a "
-        "published number depends on. No source was refreshed, deleted or marked "
-        "unusable, and no figure, key or citation was changed."
+        "published number depends on. Counts use the current corpus. This tool "
+        "does not update sources or change reported figures."
         % (data["reference_date"], data["base_main_sha"], data["cutoff_date"])
     )
     lines.append("")

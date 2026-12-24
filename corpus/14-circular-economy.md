@@ -44,7 +44,7 @@ The first two are demand-side reductions inside the company's inventory. The thi
 GSMA's circularity commitment, signed by 17 leading operators as of December 2025, sets two targets for 2030:
 
 - Collected used mobile devices must amount to at least **20%** of new mobile devices distributed directly to customers.
-- **100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, "Targets"]`
+- The 2030 target is for **100%** of used mobile devices collected through operator take-back schemes to be repaired, reused or recycled. `[GSMA-CIRC, "Targets"]`
 
 These targets define the metrics. The emissions benefit comes from the devices that are refurbished and resold rather than newly manufactured.
 

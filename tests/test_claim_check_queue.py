@@ -47,21 +47,21 @@ class ClaimCheckQueueTest(unittest.TestCase):
                 if check["verdict"] != "not checkable":
                     self.assertTrue(check.get("quote"), "a checked verdict needs the document's words")
 
-    def test_the_duplicates_are_covered_by_section_31(self):
-        data = json.loads(RECORD.read_text(encoding="utf-8"))
-        for order in (69, 94, 123):
-            with self.subTest(order=order):
-                check = next(item for item in data["checks"] if item["order"] == order)
-                self.assertEqual(check.get("covered_by"), 31)
-        page = PAGE.read_text(encoding="utf-8")
-        self.assertEqual(page.count("covered by 31"), 3)
-        self.assertIn("covered 3", page)
+    def test_coverage_is_for_the_same_claim(self):
+        checks = {row["order"]: row for row in json.loads(RECORD.read_text())["checks"]}
+        covered = {n: row["covered_by"] for n, row in checks.items() if row.get("covered_by")}
+        self.assertEqual(covered, {69: 33, 94: 33})
+        for order, original in covered.items():
+            for key in ("sentence", "key", "sha256"):
+                self.assertEqual(checks[order][key], checks[original][key], order)
+        self.assertEqual(checks[123]["key"], "ESRS-2026-1563")
+        self.assertEqual(PAGE.read_text().count("covered by 33"), 2)
 
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
             "**Queue:** 337 sentences; **checked:** 335; **verdicts:** "
-            "supported 262, overstated 52, unsupported 18, not checkable 0, locator wrong 0, covered 3; "
+            "supported 328, overstated 4, unsupported 1, not checkable 0, locator wrong 0, covered 2; "
             "**next row:** 341.",
             page,
         )

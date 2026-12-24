@@ -217,15 +217,15 @@
       "order": 15,
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 41,
-      "sentence": "The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`",
+      "sentence": "The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9, p. 63]`",
       "key": "GHGP-CORP",
-      "page": "",
-      "verdict": "overstated",
+      "page": "p. 63",
+      "verdict": "supported",
       "quote": "An outline of the organizational boundaries chosen, including the chosen consolidation approach. (ch. 9, printed p. 63)",
       "source_page": "GHGP-CORP ch. 9, printed p. 63 (PDF p. 65)",
       "read_from": ".verify/sources/ghgp-corp.pdf",
       "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
-      "reason": "The Scope 3 Standard ch. 11 requires a scope 1 and scope 2 report in conformance with the Corporate Standard; it does not name the consolidation approach. The outline of the organizational boundaries, including the chosen consolidation approach, is in the Corporate Standard ch. 9. Correction applied in the corpus on 2026-12-14: the sentence now names the Corporate Standard and cites ch. 9; it previously cited another document (GHGP-S3 ch. 11).",
+      "reason": "Il cap. 9 p. 63 richiede di indicare il criterio di consolidamento insieme al perimetro. Aggiunto il punto preciso.",
       "also_read": [
         {
           "path": ".verify/sources/ghgp-corp.pdf",
@@ -252,15 +252,15 @@
       "order": 17,
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 65,
-      "sentence": "Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`",
+      "sentence": "NGMN suggests including the split in the contract and providing for metering to support accurate reporting. `[NGMN-ESR, §2.2, p. 15]`",
       "key": "NGMN-ESR",
       "page": "p. 15",
-      "verdict": "unsupported",
+      "verdict": "supported",
       "quote": "`For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.` `For more accurate reporting, it is desirable for lessors to make metering provisions so that all operators using a shared site can get an accurate view of their own equipment energy consumption.`",
       "source_page": "p. 15",
       "read_from": ".verify/sources/ngmn.pdf",
       "sha256": "acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487",
-      "reason": "The page says the emissions split can be mentioned in the contract and that metering provisions are desirable. It does not say contracts should state who measures and reports the energy. The ITU-SUP57 citation is not held."
+      "reason": "NGMN §2.2 p. 15 ammette di indicare la ripartizione e raccomanda la misurazione. Specificare i responsabili è un consiglio pratico."
     },
     {
       "order": 18,
@@ -350,15 +350,15 @@
       "order": 24,
       "file": "corpus/02-scope3-categories.md",
       "line": 76,
-      "sentence": "The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`",
+      "sentence": "**No double counting inside the inventory.** The Scope 3 categories are mutually exclusive for a given reporting company. `[GHGP-S3, §5.4, p. 31]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "unsupported",
+      "page": "p. 31",
+      "verdict": "supported",
       "quote": "§5.4, p. 31: `The categories are designed to be mutually exclusive, such that, for any one reporting company, there is no double counting of emissions between categories.` The section describes the 15 categories and their minimum boundaries.",
       "source_page": "GHGP-S3 §5.4, printed p. 31 (PDF p. 33)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The cited section establishes that the reporting company's categories are mutually exclusive. It does not say that a supplier reports its own operational emissions in its Scope 1-2; the supplier's own inventory is not discussed."
+      "reason": "Il §5.4 p. 31 riguarda le categorie di una stessa impresa. Cambiare il rinvio senza limitare il soggetto non risolveva il problema."
     },
     {
       "order": 25,
@@ -378,29 +378,41 @@
       "order": 26,
       "file": "corpus/02-scope3-categories.md",
       "line": 78,
-      "sentence": "**Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, Appendix B, p. 96]`",
+      "sentence": "For an energy consumer, Category 3 includes upstream fuel extraction and processing and transmission and distribution losses, excluding emissions already counted in Scope 1 or 2. `[GHGP-S2, Appendix B, p. 96]` `[GHGP-S3, §5.5, Category 3]`",
       "key": "GHGP-S2",
       "page": "p. 96",
-      "verdict": "unsupported",
-      "quote": "For an energy consumer, category 3 includes upstream emissions from fuel extraction and processing prior to its combustion (known as the cradle-to-gate emissions) as well as the energy consumed (e.g. \"lost\") during transmission and distribution.",
-      "source_page": "GHGP-S2 Appendix B, printed p. 96 (PDF p. 98)",
+      "verdict": "supported",
+      "quote": "For an energy consumer, category 3 includes upstream emissions from fuel extraction and processing prior to its combustion (known as the cradle-to-gate emissions) as well as the energy consumed (e.g. \"lost\") during transmission and distribution. `d. Generation of purchased electricity that is sold to end users`: `Generation of electricity, steam, heating, and cooling that is purchased by the reporting company and sold to end users – reported by utility company or energy retailer`; `Applicable to utility companies and energy retailers`. `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.`",
+      "source_page": "GHGP-S2 Appendix B p. 96 and GHGP-S3 Table 5.5 p. 41",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "Chapter 6 is the scope 2 calculation chapter and does not discuss Category 3. Appendix B p. 96 places the upstream fuel chain and the T&D losses in category 3. Correction applied in the corpus on 2026-12-14: the citation now reads Appendix B, p. 96."
+      "reason": "L’appendice B p. 96 descrive il consumatore. La tabella 5.5(d) contempla anche la rivendita, perciò cade l’esclusiva.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91"
+        }
+      ]
     },
     {
       "order": 27,
       "file": "corpus/02-scope3-categories.md",
       "line": 80,
-      "sentence": "**Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, \"Attribution of emissions\", p. 41]`",
+      "sentence": "**Category 15 covers investment emissions outside the investor's Scope 1 and 2.** For listed equity and corporate bonds, PCAF attributes emissions in proportion to the outstanding amount divided by the financed company's value. `[GHGP-S3, §5.5, Category 15]` `[PCAF, Part A, p. 41]`",
       "key": "PCAF",
       "page": "p. 41",
-      "verdict": "unsupported",
-      "quote": "`As a basic attribution principle, the financial institution accounts for a portion of the annual emissions of the financed company determined by the ratio between the institution’s outstanding amount (numerator) and the value of the financed company (denominator). This ratio is called the attribution factor.`",
-      "source_page": "Part A, `Attribution of emissions`, p. 41",
+      "verdict": "supported",
+      "quote": "This category includes scope 3 emissions associated with the reporting company’s investments in the reporting year, not already included in scope 1 or scope 2. `As a basic attribution principle, the financial institution accounts for a portion of the annual emissions of the financed company determined by the ratio between the institution’s outstanding amount (numerator) and the value of the financed company (denominator). This ratio is called the attribution factor.`",
+      "source_page": "GHGP-S3 Category 15 p. 51 and PCAF Part A p. 41",
       "read_from": ".verify/sources/pcaf.pdf",
       "sha256": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
-      "reason": "The page gives the attribution factor for financed emissions, with listed equity and corporate bonds as the examples. It does not say that equity and debt in joint ventures and funds belong in Category 15 and not in Category 1."
+      "reason": "GHGP-S3 p. 51 esclude gli investimenti già negli Scope 1 e 2. PCAF p. 41 illustra separatamente il rapporto per azioni quotate e obbligazioni.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91"
+        }
+      ]
     },
     {
       "order": 28,
@@ -434,15 +446,15 @@
       "order": 30,
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 31,
-      "sentence": "The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]`",
+      "sentence": "A different technology or geographical area scores Fair for that indicator, while data more than ten years old score Poor for temporal representativeness. `[GHGP-S3, §7.3, Box 7.2, p. 77]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "overstated",
+      "page": "p. 77",
+      "verdict": "supported",
       "quote": "Box 7.2, p. 77: `Very good` — `Data generated using the same technology`; `Data with less than 3 years of difference`; `Data from the same area`; `Data from all relevant sites over an adequate time period to even out normal fluctuations`; `Verified data based on measurements`. `Fair` — `Data generated using a different technology`; `Data with less than 10 years of difference`; `Data from a different area`. `Poor` — `Data where technology is unknown`; `Data with more than 10 years of difference or the age of the data are unknown`; `Data from an area that is unknown`.",
       "source_page": "GHGP-S3 §7.3, Box 7.2, printed p. 77 (PDF p. 79)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The best half is right: same technology, under three years, same area, all relevant sites and verified measurement are `Very good`. But a different technology and a different area are `Fair`, not the worst score; only data older than ten years (or of unknown age) is `Poor`. The sentence puts all three in the worst class."
+      "reason": "Box 7.2 distingue gli indicatori. Tecnologia o area differenti valgono Fair, oltre dieci anni vale Poor per il tempo."
     },
     {
       "order": 31,
@@ -462,29 +474,29 @@
       "order": 32,
       "file": "corpus/04-emission-factors.md",
       "line": 56,
-      "sentence": "These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, \"WTT- UK electricity\" and \"WTT- fuels\" worksheets]`",
+      "sentence": "These belong in Scope 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, \"WTT- UK electricity\" and \"WTT- fuels\" worksheets]`",
       "key": "DESNZ-2026",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`WTT- UK electricity`: `Scope: Scope 3`; `Well-to-tank (WTT) conversion factors for UK electricity should be used to report the Scope 3 emissions of extraction, refining and transportation of primary fuels before their use in the generation of electricity.` `WTT- fuels`: `Scope: Scope 3`; `Well-to-tank (WTT) fuels conversion factors should be used to account for the upstream Scope 3 emissions associated with extraction, refining and transportation of the raw fuel sources to an organisation’s site (or asset), prior to combustion.`",
       "source_page": "worksheets `WTT- UK electricity` rows 4-7 and `WTT- fuels` rows 4-7",
       "read_from": ".verify/desnz-2026.xlsx",
       "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
-      "reason": "Both sheets mark the factors `Scope: Scope 3` and describe them as upstream emissions before combustion. They do not print the category number. `Category 3` is the chapter's classification; the sheets support the Scope 3 placement but not the specific category label."
+      "reason": "I due fogli WTT indicano Scope 3. La precisazione di categoria richiederebbe un altro riferimento."
     },
     {
       "order": 33,
       "file": "corpus/04-emission-factors.md",
       "line": 100,
-      "sentence": "Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`",
+      "sentence": "If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`",
       "key": "GHGP-S2",
       "page": "p. 8",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.",
       "source_page": "GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "Section 7.4 explains dual reporting and lists its benefits; it states no market condition and no requirement. Section 1.5.1, printed p. 8, carries the requirement and the market condition. Correction applied in the corpus on 2026-12-14: the citation now reads §1.5.1, p. 8."
+      "reason": "La condizione del §1.5.1 riguarda i mercati che forniscono dati specifici mediante strumenti contrattuali. Sono richiesti due risultati identificati."
     },
     {
       "order": 34,
@@ -616,15 +628,15 @@
       "order": 43,
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 26,
-      "sentence": "Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`",
+      "sentence": "Generation of purchased electricity sold to end users by a utility company or energy retailer. `[GHGP-S3, §5.5, Category 3, Table 5.5 row d]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`d. Generation of purchased electricity that is sold to end users`: `Generation of electricity, steam, heating, and cooling that is purchased by the reporting company and sold to end users – reported by utility company or energy retailer`; `Applicable to utility companies and energy retailers`. `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.`",
       "source_page": "GHGP-S3 §5.5 Category 3, Table 5.5, printed p. 41 (PDF p. 43)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Table 5.5 row d puts the generation of purchased electricity sold to end users in Category 3 for utility companies and energy retailers only. The sentence says any company that resells electricity to tenants or customers, so it claims a broader applicability than the page."
+      "reason": "Tabella 5.5(d) riguarda la generazione acquistata e rivenduta a utenti finali da utility o rivenditori. La sola presenza di inquilini non basta."
     },
     {
       "order": 44,
@@ -658,15 +670,15 @@
       "order": 46,
       "file": "corpus/07-cat3-fuel-energy-related.md",
       "line": 79,
-      "sentence": "Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`",
+      "sentence": "The supplier or utility should disclose whether and how certificates are used in the emission factor calculation. `[GHGP-S2, §7.5, criterion 6]`",
       "key": "GHGP-S2",
       "page": "",
-      "verdict": "unsupported",
+      "verdict": "supported",
       "quote": "`Criteria 5. Market boundaries. The market boundary criteria address the geographic boundary from which certificates can be purchased and claimed for a given operation’s scope 2 accounting and reporting.` `Criteria 6. Supplier or utility-specific emission factors. As part of the calculation, the utility or supplier should disclose whether and how certificates are used in the emission factor calculation`.",
       "source_page": "GHGP-S2 §7.5, printed pp. 63-65 (PDF pp. 65-67)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "Section 7.5 discusses market boundaries and certificate disclosure, not the interaction between the instrument boundary and transmission and distribution losses. The section does not mention losses; the disclosure is the chapter's recommendation."
+      "reason": "Il criterio 6 tratta l’uso di certificati nel fattore del fornitore. Ometto la prescrizione non dimostrata sulle perdite."
     },
     {
       "order": 47,
@@ -728,15 +740,15 @@
       "order": 51,
       "file": "corpus/08-other-upstream.md",
       "line": 112,
-      "sentence": "Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`",
+      "sentence": "The split can be mentioned in the contract, and metering provisions are desirable for accurate reporting. `[NGMN-ESR, §2.2, p. 15]`",
       "key": "NGMN-ESR",
       "page": "p. 15",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`For emissions not related to operator’s own supplied equipment on leased sites and shared among lessees, the split should be made in accordance with the relative use by the different lessees or tenants.` `For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.` `In this case, such split emissions should not be counted in scopes 1 and 2 for the tower company, but in scope 3.8 “upstream leased assets” for the operator.`",
       "source_page": "printed p. 15 (PDF p. 15)",
       "read_from": ".verify/sources/ngmn.pdf",
       "sha256": "acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487",
-      "reason": "The page says the split can be in the contract and the emissions are allocated to the operator's Category 8. It does not say they can disappear; that is the chapter's inference."
+      "reason": "NGMN p. 15 sostiene la clausola di ripartizione e la misurazione. Non ne deduco la scomparsa automatica delle emissioni."
     },
     {
       "order": 52,
@@ -854,15 +866,15 @@
       "order": 60,
       "file": "corpus/10-cat11-use-of-sold-products.md",
       "line": 37,
-      "sentence": "The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`",
+      "sentence": "The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary. `[GHGP-ICT, ch. 2, §2.3]`",
       "key": "GHGP-ICT",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`This chapter forms part of the ICT Sector Guidance, built on the Greenhouse Gas Protocol Product Life Cycle Accounting and Reporting Standard (Product Standard) and covers telecommunications network services (TNS).` `The chapter provides guidance on the following key items: Establishing the scope of TNS; Defining the functional unit; Boundary setting (including defining TNS life cycle stages and elements)`. `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit`.",
       "source_page": "GHGP-ICT ch. 2, §2.3, printed pp. 2-5 and 2-7 (PDF pp. 43 and 45)",
       "read_from": ".verify/sources/ghgp-ict.pdf",
       "sha256": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
-      "reason": "The page supports the TNS method: it is built on the Product Standard and covers scope, functional unit and boundary setting. It does not say the method is the right frame when equipment is sold to another operator; that evaluation is the chapter's."
+      "reason": "Il §2.3 riguarda unità funzionale e confine del servizio di rete. Tolta l’estensione alla rivendita di apparati."
     },
     {
       "order": 61,
@@ -952,15 +964,15 @@
       "order": 67,
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 23,
-      "sentence": "Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+      "sentence": "Renewable energy was the main driver of the reduction; operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
       "key": "GSMA-MNZ-2026",
       "page": "p. 3",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`Between 2019 and 2024, operators cut emissions by 13% even as mobile connections rose 10% and data traffic more than quadrupled.` `Energy efficiency and renewables are cutting energy costs and carbon emissions.` `Renewable energy continues to be the main driver of emission reductions.`",
       "source_page": "printed p. 3 (PDF p. 5)",
       "read_from": ".verify/sources/gsma-2026.pdf",
       "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
-      "reason": "The page gives the 13% cut with 10% more connections and more than four times the traffic, but it says renewable energy is the main driver of emission reductions. It does not say efficiency is the main reason for the decoupling."
+      "reason": "GSMA p. 3 attribuisce alle rinnovabili il ruolo principale nel calo del 13%. Confermati connessioni +10% e traffico oltre quattro volte."
     },
     {
       "order": 68,
@@ -980,16 +992,16 @@
       "order": 69,
       "file": "corpus/12-network-energy-efficiency.md",
       "line": 83,
-      "sentence": "Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`",
+      "sentence": "If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`",
       "key": "GHGP-S2",
       "page": "p. 8",
-      "verdict": "overstated",
-      "quote": "GHGP-S2 §7.4, printed p. 62 (PDF p. 64): `7.4 Dual reporting` `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate. In addition, reporting two separate scope 2 figures using two different methods provides several benefits:` §1.5.1, p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.`",
-      "source_page": "GHGP-S2 §7.4, printed p. 62 (PDF p. 64); the requirement is §1.5.1, printed p. 8 (PDF p. 10)",
+      "verdict": "supported",
+      "quote": "Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.",
+      "source_page": "GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "Covered by section 31: this row repeats the dual-reporting requirement; the requirement is §1.5.1, p. 8.",
-      "covered_by": 31
+      "reason": "Stessa condizione di 33. La formula assoluta del capitolo 12 è sostituita dalla regola condizionata del §1.5.1.",
+      "covered_by": 33
     },
     {
       "order": 70,
@@ -1023,43 +1035,43 @@
       "order": 72,
       "file": "corpus/13-renewables-self-generation.md",
       "line": 58,
-      "sentence": "If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`",
+      "sentence": "If a residual mix is not available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated, and this may result in double counting between electricity consumers. `[GHGP-S2, §7.5, criterion 8]`",
       "key": "GHGP-S2",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`If a residual mix is not currently available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated to account for voluntary purchases and this may result in double counting between electricity consumers.` `Reporters may provide other information about the magnitude of this error, where it is available`.",
       "source_page": "GHGP-S2 §7.5, criterion 8, printed p. 65 (PDF p. 67)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "The page requires disclosure that an adjusted factor is not available or has not been estimated, and that this may double count. It does not require the company to disclose the proxy used."
+      "reason": "Il criterio 8 richiede di segnalare l’assenza del fattore rettificato e il possibile doppio conteggio."
     },
     {
       "order": 73,
       "file": "corpus/13-renewables-self-generation.md",
       "line": 68,
-      "sentence": "The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1-2]`",
+      "sentence": "For capital goods, recognise the full cradle-to-gate emissions in Category 2 in the year of acquisition. `[GHGP-S3, §5.5, Categories 1-2, Box 5.4]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "unsupported",
-      "quote": "Category 2: Capital goods. This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year. Category 1: Purchased goods and services. This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company.",
-      "source_page": "GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40), and Category 2, printed p. 39 (PDF p. 41)",
+      "verdict": "supported",
+      "quote": "For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition",
+      "source_page": "GHGP-S3 pp. 38–39, Box 5.4",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Section 7.4 of the Scope 2 Guidance is “Dual reporting” and contains no category rule. The placement rule is in the Scope 3 Standard, §5.5 Categories 1 and 2. Correction applied in the corpus on 2026-12-14: the citation now points at the Scope 3 Standard; it previously cited another document (GHGP-S2 §7.4)."
+      "reason": "Le pp. 38–39 distinguono acquisti e beni capitali secondo la contabilità. Il Box 5.4 colloca le emissioni nell’anno di acquisizione."
     },
     {
       "order": 74,
       "file": "corpus/13-renewables-self-generation.md",
       "line": 82,
-      "sentence": "The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+      "sentence": "The share of operators' electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024; renewable energy continues to be the main driver of emission reductions. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
       "key": "GSMA-MNZ-2026",
       "page": "p. 3",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`The share of operators’ electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024.` `Renewable energy continues to be the main driver of emission reductions.`",
       "source_page": "printed p. 3 (PDF p. 5)",
       "read_from": ".verify/sources/gsma-2026.pdf",
       "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
-      "reason": "The page gives the 24% share and names renewables as the main driver; it does not say location-based emissions are the physical reality. That conclusion is the chapter's."
+      "reason": "GSMA confronta il 10% con il 24%. Aggiungere una seconda fonte non rende la misura location-based una descrizione fisica esaustiva."
     },
     {
       "order": 75,
@@ -1096,12 +1108,12 @@
       "sentence": "ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30, p. 20]`",
       "key": "ITU-L1024",
       "page": "p. 20",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "In summary, emissions of 80 to 160 Mt CO2e can be avoided by extending the lifetime of desktops, laptops and modems (Wi-Fi) by 5 years. As shown in Table 29, annually emissions of around 10-20 Mt CO2e can be avoided globally by reusing all modems (Wi-Fi) produced.",
       "source_page": "ITU-T L.1024 printed p. 20 (PDF p. 26)",
       "read_from": ".verify/sources/itu-l1024.pdf",
       "sha256": "de3599df7749c845f63ef25421f3835725457f236e9ef7b56ecfae2fbee8ec54",
-      "reason": "The passage is on printed p. 20; p. 26 is the PDF page. Correction applied in the corpus on 2026-12-14: the citation now reads p. 20."
+      "reason": "Le tabelle 29–30 sono sulla pagina stampata 20. I due intervalli e la diversa base temporale coincidono già."
     },
     {
       "order": 78,
@@ -1149,15 +1161,15 @@
       "order": 81,
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
-      "sentence": "Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C6, p. 36; C17, p. 38]`",
+      "sentence": "Under SBTi V1.3.2, a near-term supplier or customer engagement target must state the percentage of relevant emissions covered or, if unavailable, the percentage of annual procurement spend covered. `[SBTI-CNZS, C23, p. 40]`",
       "key": "SBTI-CNZS",
-      "page": "p. 36",
-      "verdict": "overstated",
+      "page": "p. 40",
+      "verdict": "supported",
       "quote": "`*C23 – Supplier or customer engagement targets: Near-term targets to drive the adoption of science-based emission reduction targets by their corporate suppliers and/or customers shall meet the following requirements:` `Formulation: Companies shall provide information in the target language on what percentage of emissions from relevant upstream and/or downstream categories is covered by the engagement target or, if that information is not available, what percentage of annual procurement spend is covered by the target.` `Timeframe: Engagement targets shall be fulfilled within a maximum of 5 years from the date the company’s target is submitted to the SBTi for validation.`",
-      "source_page": "SBTi Corporate Net-Zero Standard V1.3.2, C23, printed p. 40 (PDF p. 40); the sentence cites C17-C20 and V1.3.1",
+      "source_page": "SBTi Corporate Net-Zero Standard V1.3.2, C23, printed p. 40 (PDF p. 40)",
       "read_from": ".verify/sources/sbti-v1.pdf",
       "sha256": "883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd",
-      "reason": "C23 is the supplier engagement criterion; C17-C20 cover the target year and ambition. The held file is V1.3.2, not V1.3.1. The route is supported, but the citation and version are not."
+      "reason": "C23 della V1.3.2 p. 40 consente la quota di spesa solo se la percentuale di emissioni non è disponibile."
     },
     {
       "order": 82,
@@ -1177,15 +1189,15 @@
       "order": 83,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 50,
-      "sentence": "For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+      "sentence": "GSMA estimates that Scope 3 accounts for about three quarters of the industry's footprint. `[GSMA-MNZ-2026, Executive summary, p. 3]`",
       "key": "GSMA-MNZ-2026",
       "page": "p. 3",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`Operational emissions (Scope 1 and 2) account for around a quarter of the industry’s overall carbon footprint, with the remaining three-quarters coming from its value chain (Scope 3).`",
       "source_page": "printed p. 3 (PDF p. 5)",
       "read_from": ".verify/sources/gsma-2026.pdf",
       "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
-      "reason": "The page gives the industry average of about three-quarters Scope 3. It does not say almost every operator, and the 40% target rule is in the SBTi criteria, not on this page."
+      "reason": "Tre quarti è una media settoriale GSMA. Il superamento della soglia va accertato sul singolo inventario."
     },
     {
       "order": 84,
@@ -1233,35 +1245,35 @@
           "sha256": "c90027041817e2e9bbaa7510843c29649e5e454cfce891718512e03bc2a39e8c"
         }
       ],
-      "reason": "The current citation is the correction applied in the corpus on 2026-12-14: it now points at IFRS S2 June 2025 guidance p. 2, replacing TPT p. 21. I read IFRS S2 June 2025 guidance p. 2 on 2026-12-24; it states that the IFRS Foundation assumed responsibility for the TPT material in 2024, which supports the sentence."
+      "reason": "La guida di giugno 2025 p. 2 conferma il passaggio nel 2024. La variante possessiva è equivalente."
     },
     {
       "order": 87,
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 54,
-      "sentence": "The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 9]`",
+      "sentence": "The standard requires disclosure of any climate-related transition plan the entity has, including key assumptions and dependencies. `[IFRS-S2, para. 14(a)(iv), p. 9]`",
       "key": "IFRS-S2",
       "page": "p. 9",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "(iv) any climate-related transition plan the entity has, including information about key assumptions used in developing its transition plan, and dependencies on which the entity’s transition plan relies",
-      "source_page": "IFRS S2 para. 14(a)(iv), printed p. 9 (PDF p. 10); the sentence cited p. 11",
+      "source_page": "IFRS S2 para. 14(a)(iv), printed p. 9 (PDF p. 10)",
       "read_from": ".verify/lotto10/ifrs-test.bin",
       "sha256": "a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4",
-      "reason": "Paragraph 14(a)(iv) is printed on p. 9; p. 11 is off. Correction applied in the corpus on 2026-12-14: the citation now reads p. 9."
+      "reason": "Il paragrafo 14(a)(iv) p. 9 copre il piano esistente, ipotesi e dipendenze. Il riferimento TPT non è necessario per questa regola."
     },
     {
       "order": 88,
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 56,
-      "sentence": "The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 2]`",
+      "sentence": "The guidance builds on the TPT disclosure materials. `[IFRS-S2, June 2025 guidance, p. 2]`",
       "key": "IFRS-S2",
       "page": "p. 2",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "This document builds on the disclosure-specific material authored by the Transition Plan Taskforce (TPT).",
-      "source_page": "IFRS S2 June 2025 guidance, p. 2; the sentence cited p. 11",
+      "source_page": "IFRS S2 June 2025 guidance, p. 2",
       "read_from": ".verify/lotto10/ifrs-transition-guidance-2025.pdf",
       "sha256": "c90027041817e2e9bbaa7510843c29649e5e454cfce891718512e03bc2a39e8c",
-      "reason": "The statement is printed on p. 2; p. 11 is section 2.5.1. Correction applied in the corpus on 2026-12-14: the citation now reads p. 2."
+      "reason": "La guida p. 2 dichiara il debito verso i materiali TPT. Evitata l’ulteriore generalizzazione sull’adattamento globale."
     },
     {
       "order": 89,
@@ -1295,15 +1307,15 @@
       "order": 91,
       "file": "corpus/19-measurement-workflow.md",
       "line": 100,
-      "sentence": "L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §7.2]`",
+      "sentence": "ITU-T L.1420 warns that aggregating reported emissions including Scope 3 cannot give an accurate sector total. `[ITU-L1420, §8.8.5]`",
       "key": "ITU-L1420",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`If reported emissions including scope 3 are intended to be used for aggregation purposes to indicate the total input at a sector level, it must be understood that such an aggregation cannot give an accurate estimate.`",
-      "source_page": "§8.1, printed p. 7 (PDF p. 13); the aggregation clause is §7.2, printed p. 5 (PDF p. 11); §8.8.5, printed p. 16 (PDF p. 22)",
+      "source_page": "ITU-L1420 §8.8.5, p. 16",
       "read_from": ".verify/sources/itu-l1420.pdf",
       "sha256": "93f46f8372b79dd9d7ab6d9d8fb8980b02bfa730ce9bd5943741f639e83ae9a1",
-      "reason": "The aggregation of LCA results is §7.2, not §8; §8.8.5 warns that aggregation at sector level cannot be accurate. The 'summed instead of re-estimated' claim is not in §8."
+      "reason": "Il §8.8.5 avverte sul totale settoriale comprensivo di Scope 3. Non autorizza una somma automatica delle reti."
     },
     {
       "order": 92,
@@ -1337,16 +1349,16 @@
       "order": 94,
       "file": "corpus/20-calculation-recipes.md",
       "line": 44,
-      "sentence": "Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`",
+      "sentence": "If any operations are in markets providing product- or supplier-specific data through contractual instruments, report and label both location-based and market-based Scope 2 results. `[GHGP-S2, §1.5.1, p. 8]`",
       "key": "GHGP-S2",
       "page": "p. 8",
-      "verdict": "overstated",
-      "covered_by": 31,
-      "quote": "GHGP-S2 §7.4, printed p. 62 (PDF p. 64): `7.4 Dual reporting` `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate. In addition, reporting two separate scope 2 figures using two different methods provides several benefits:` §1.5.1, p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.`",
-      "source_page": "GHGP-S2 §7.4, printed p. 62 (PDF p. 64); the requirement is §1.5.1, printed p. 8 (PDF p. 10)",
+      "verdict": "supported",
+      "covered_by": 33,
+      "quote": "Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.",
+      "source_page": "GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "Covered by section 31: this row repeats the dual-reporting requirement; the requirement is §1.5.1, p. 8."
+      "reason": "Come 33, il §1.5.1 contiene la condizione di mercato. Uniformata anche la ricetta di calcolo."
     },
     {
       "order": 95,
@@ -1422,26 +1434,26 @@
       "order": 100,
       "file": "corpus/20-calculation-recipes.md",
       "line": 134,
-      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 3; p. 30]`.",
+      "sentence": "IHS Towers reports **3,833,903 MWh** of energy consumption in 2025, including **3,426,268 MWh** of tower diesel, and **37,590 towers** at year end, giving **102.0 MWh per tower** by our division of those figures `[IHS-2025, p. 4; p. 31]`.",
       "key": "IHS-2025",
-      "page": "p. 3",
-      "verdict": "overstated",
-      "quote": "p. 31: In 2025, the Group’s total energy consumption was 3,833,903 MWh, compared with 3,819,455 MWh in 2024. p. 4: As of December 31, 2025, our tower count of 37,590 positions us as one of the largest independent tower operators in the world by tower count.",
-      "source_page": "IHS-2025 printed p. 31 (energy total) and printed p. 4 (tower count)",
+      "page": "p. 4",
+      "verdict": "supported",
+      "quote": "p. 31: In 2025, the Group’s total energy consumption was 3,833,903 MWh, compared with 3,819,455 MWh in 2024. p. 4: As of December 31, 2025, our tower count of 37,590 positions us as one of the largest independent tower operators in the world by tower count. Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268",
+      "source_page": "IHS pp. 4 and 31",
       "read_from": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
       "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
-      "reason": "The energy total and the diesel are on p. 31; the 37,590 tower count is on p. 4, not p. 31. Correction applied in the corpus on 2026-12-14: the citation now names both pages."
+      "reason": "IHS pp. 4 e 31 distinguono torri a fine anno, energia del gruppo e diesel. 3.833.903 / 37.590 arrotonda a 102,0, calcolo redazionale."
     },
     {
       "order": 101,
       "file": "corpus/20-calculation-recipes.md",
       "line": 138,
-      "sentence": "American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 29]`.",
+      "sentence": "American Tower excludes customer equipment energy from its Scope 1 and 2 inventory and reports it in Category 13 `[AMERICAN-TOWER-2025, p. 2, note 4]`, Cellnex defines its Tower Energy Efficiency Index as total site energy divided by telecom equipment energy `[CELLNEX-2025, p. 97]`, and IHS lists diesel used at towers separately `[IHS-2025, p. 31]`.",
       "key": "CELLNEX-2025",
       "page": "p. 97",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "Cellnex p. 97: `TEEI = total energy used at the site / energy consumed telecom equipment` `TEEI shows how much extra energy is needed to run the site compared to the energy actually used for connectivity.` IHS p. 31: `Diesel (tower) ... 3,426,268`. American Tower supplement p. 2, note 4: `Our scope 1 and 2 GHG emissions inventory includes American Tower’s global asset portfolio ... and excludes energy consumed by customer equipment at American Tower sites. This customer-related energy consumption is reported in our scope 3, category 13 downstream leased assets GHG emissions.`",
-      "source_page": "Cellnex p. 97; IHS p. 31; the American Tower statement is on the American Tower supplement p. 2 (note 4), not in the two cited pages",
+      "source_page": "Cellnex p. 97, IHS p. 31, American Tower supplement p. 2 (note 4)",
       "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
       "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
       "also_read": [
@@ -1454,21 +1466,21 @@
           "sha256": "16e08ea4d0e041a4f336fd16b1c4dd7986d99fce071aaeaf5947bf96dd9b500c"
         }
       ],
-      "reason": "The Cellnex page gives the TEEI formula but calls the denominator `energy consumed telecom equipment`, not customers' equipment; the IHS page gives `Diesel (tower)`, not diesel for tenants. The American Tower clause is supported on the American Tower supplement p. 2, but the sentence does not cite it. The sentence goes beyond the pages it names."
+      "reason": "American Tower nota 4 distingue la Categoria 13. Cellnex p. 97 misura energia degli apparati e IHS p. 31 il diesel. Non attribuisco proprietà o utenze."
     },
     {
       "order": 102,
       "file": "corpus/20-calculation-recipes.md",
       "line": 166,
-      "sentence": "For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, \"Attribution of emissions\", p. 67]`",
+      "sentence": "For project finance, divide the institution's outstanding amount by the financed project's total equity and debt. `[PCAF, Part A, §5.3, p. 67]`",
       "key": "PCAF",
       "page": "p. 67",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "p. 43: `This principle defines that the attribution factor for all asset classes is calculated by determining the attribution factor of the outstanding amount of a financial institution over the total equity and debt of the company, project, property, etc.` p. 67: `the attribution factor, which is the ratio between the institution’s outstanding amount (numerator) and the total equity and debt of the financed project (denominator).`",
       "source_page": "p. 43 for the general attribution factor; §5.3, p. 67 for project finance",
       "read_from": ".verify/sources/pcaf.pdf",
       "sha256": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
-      "reason": "The page gives the attribution factor as outstanding amount divided by total equity and debt. It does not use total project cost. The project finance section §5.3, p. 67 repeats total equity and debt. The sentence's denominator is not the standard's."
+      "reason": "PCAF §5.3 p. 67 definisce il denominatore come capitale proprio più debito del progetto. Il costo totale non è la definizione."
     },
     {
       "order": 103,
@@ -1530,15 +1542,15 @@
       "order": 107,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 36,
-      "sentence": "Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.",
+      "sentence": "Member States must transpose Articles 1–3 by 19 March 2027 and Article 4 by 26 July 2028 `[CSRD-2026-470, Art. 5(1)]`.",
       "key": "CSRD-2026-470",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`1. Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Articles 1, 2 and 3 by 19 March 2027.` `Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Article 4 by 26 July 2028.`",
       "source_page": "Art. 5(1), p. 35 (PDF p. 35); Article 4 has a later deadline of 26 July 2028",
       "read_from": ".verify/lotto10/csrd-2026-470.pdf",
       "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
-      "reason": "The page sets 19 March 2027 for Articles 1-3, but 26 July 2028 for Article 4; the sentence says the whole Directive by 19 March 2027."
+      "reason": "Art. 5(1) distingue il 19 marzo 2027 per gli artt. 1–3 e il 26 luglio 2028 per l’art. 4."
     },
     {
       "order": 108,
@@ -1547,12 +1559,12 @@
       "sentence": "The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`.",
       "key": "CSRD-2026-470",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "(31) ... For financial years starting on or after 1 January 2027, Article 5(2), first subparagraph, point (b), of Directive (EU) 2022/2464, which concerns the second set of undertakings subject to that Directive, should apply.",
       "source_page": "CSRD-2026-470 recital 31, p. 8; Art. 5(2) of this Directive is the transposition clause",
       "read_from": ".verify/lotto10/csrd-2026-470.pdf",
       "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
-      "reason": "Recital 31 supports the date. Art. 5(2) of this Directive is the transposition clause and says nothing about the application date. Correction applied in the corpus on 2026-12-14: the second citation was removed."
+      "reason": "Il considerando 31 è già indicato per l’esercizio che inizia dal 1 gennaio 2027."
     },
     {
       "order": 109,
@@ -1761,51 +1773,50 @@
       "order": 123,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 81,
-      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`.",
+      "sentence": "Report both gross Scope 2 figures and provide the information on contractual instruments needed to understand the market-based result `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`.",
       "key": "ESRS-2026-1563",
       "page": "p. 8",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "ESRS E1-8 30(a)(ii), p. 72: `scope 2 GHG emissions (location-based and market-based); and` AR 23(b), p. 74: `in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users’ understanding of the undertaking’s scope 2 market based GHG emissions.` GHGP-S2 §1.5.1, p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.` §7.4, p. 62: `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate.`",
       "source_page": "ESRS E1-8, para. 30(a)(ii), p. 72 (PDF p. 72); AR 23, p. 74 (PDF p. 74); GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10); §7.4-7.5, printed pp. 62-63 (PDF pp. 64-65)",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "Covered by section 31: the dual-reporting requirement is GHGP-S2 §1.5.1, p. 8, not §7.4; ESRS E1-8 30(a)(ii) also requires both, and AR 23 supports the instruments disclosure.",
+      "reason": "ESRS E1-8 30(a)(ii) e AR 23(b) richiedono entrambi i valori e le informazioni necessarie sugli strumenti. Non è un duplicato del solo §1.5.1.",
       "also_read": [
         {
           "path": ".verify/sources/ghgp-s2.pdf",
           "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
           "page": "§1.5.1, printed p. 8 (PDF p. 10); §7.4-7.5, printed pp. 62-63 (PDF pp. 64-65)"
         }
-      ],
-      "covered_by": 31
+      ]
     },
     {
       "order": 124,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "sentence": "Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.",
+      "sentence": "Update each significant category annually using current activity data and refresh the full inventory at least every three years or when a significant event or change in circumstances occurs `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "(e) update scope 3 GHG emissions in each significant category every year on the basis of current activity data and update the full scope 3 GHG inventory at least every three years or on the occurrence of a significant event or a significant change in circumstances",
       "source_page": "ESRS E1-8, AR 24(e), printed p. 74 (PDF p. 74); AR 24(f) is the PCAF option",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "AR 24(e) sets the annual and three-year rules; AR 24(f) is the PCAF option and sets no update rule. Correction applied in the corpus on 2026-12-14: the citation now reads AR 24(e)."
+      "reason": "AR 24(e) distingue aggiornamento annuale con dati correnti e inventario completo triennale o per eventi significativi. AR 24(f) riguarda PCAF."
     },
     {
       "order": 125,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 83,
-      "sentence": "The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`.",
+      "sentence": "The undertaking discloses gross emissions for each significant category and the calculation methods and data sources used `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
-      "quote": "49. For each metric, the undertaking shall disclose: (a) the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations",
-      "source_page": "ESRS 2 GDR-M, para. 49(a), printed p. 51 (PDF p. 51); ESRS E1-8, AR 24(c)-(d), printed p. 74 (PDF p. 74)",
+      "verdict": "supported",
+      "quote": "scope 3 GHG emissions from each significant scope 3 category as a total and per category. 49. For each metric, the undertaking shall disclose: (a) the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations",
+      "source_page": "ESRS E1-8 p. 72, ESRS 2 GDR-M p. 51",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "AR 24(b)-(d) set the screen and its criteria; the disclosure of the methods and the data sources is GDR-M para. 49(a), not AR 24(b)-(d). Correction applied in the corpus on 2026-12-14: the citation now adds ESRS 2 GDR-M, para. 49(a).",
+      "reason": "Paragrafo 30 e GDR-M 49(a) distinguono emissioni per categoria, metodi e fonti. Evitata una prescrizione autonoma sulla descrizione dello screening.",
       "also_read": [
         {
           "path": ".verify/sources/ghgp-s3.pdf",
@@ -1846,43 +1857,43 @@
       "order": 128,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 91,
-      "sentence": "The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c); ESRS 2 GDR-M, para. 49(a)]`.",
+      "sentence": "The undertaking identifies and discloses its significant Scope 3 categories based on estimated emissions and other criteria such as spend, influence or stakeholder views `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "(c) identify and disclose its significant scope 3 categories based on the magnitude of their estimated GHG emissions and other criteria provided by the GHG Protocol Corporate Value Chain (Scope 3) Accounting and Reporting Standard",
       "source_page": "ESRS E1-8, AR 24(c), printed p. 74 (PDF p. 74); ESRS 2 GDR-M, para. 49(a), printed p. 51 (PDF p. 51)",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "AR 24(c) requires the categories and their criteria; the screening method and the data sources are GDR-M para. 49(a), not AR 24(c). Correction applied in the corpus on 2026-12-14: the citation now adds ESRS 2 GDR-M, para. 49(a)."
+      "reason": "AR 24(c) richiede di identificare e comunicare categorie significative in base a grandezza e altri criteri, fra cui spesa e influenza."
     },
     {
       "order": 129,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 93,
-      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`.",
+      "sentence": "Use current activity data for annual updates and, where relevant, disclose the estimation method, significant assumptions and limitations `[ESRS-2026-1563, ESRS E1-8, AR 24(e); ESRS 2 GDR-M, para. 49(a)]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "(e) update scope 3 GHG emissions in each significant category every year on the basis of current activity data; 49. For each metric, the undertaking shall disclose: (a) ... the calculation methodology and the sources (e.g. input parameters) used for the calculation",
       "source_page": "ESRS E1-8, AR 24(e), printed p. 74 (PDF p. 74); ESRS 2 GDR-M, para. 49(a), printed p. 51 (PDF p. 51)",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "AR 24(e) requires current activity data; the documentation duty is GDR-M para. 49(a), not AR 24(e)-(f). Correction applied in the corpus on 2026-12-14: the citation now reads AR 24(e) and GDR-M para. 49(a)."
+      "reason": "AR 24(e) prescrive dati di attività correnti. GDR-M 49(a) precisa quando esporre metodologia di stima, ipotesi e limiti."
     },
     {
       "order": 130,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 95,
-      "sentence": "The ESRS transition allows an undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`.",
+      "sentence": "If necessary value-chain information is unavailable during the first three financial years subject to reporting requirements, the undertaking must explain its efforts to obtain it, why those efforts fell short and how it plans to obtain the information `[ESRS-2026-1563, ESRS 1, para. 123]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`For the first three financial years that the undertaking is subject to sustainability reporting requirements ... and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future.`",
       "source_page": "ESRS 1, para. 123, p. 29 (PDF p. 29)",
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
-      "reason": "Para. 123 says `shall explain` in the first three financial years when value-chain information is missing; `allows` makes the duty optional."
+      "reason": "ESRS 1 §123 impone la spiegazione se mancano informazioni necessarie nei primi tre esercizi soggetti alla rendicontazione."
     },
     {
       "order": 131,
@@ -1986,29 +1997,29 @@
       "order": 138,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 122,
-      "sentence": "The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`.",
+      "sentence": "The reporting boundary corresponds to financial control, with equity share and operational control permitted as alternatives `[ESRS-2026-1563, ESRS E1-8, AR 19]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`Chapter 5 of ESRS 1 General Requirements defines the reporting boundary to be applied, corresponding to financial control as per the GHG Protocol Corporate Accounting and Reporting Standard (2004). Alternatively, the undertaking may use the equity share or operational control approach as defined in the GHG Protocol Corporate Accounting and Reporting Standard (2004).`",
-      "source_page": "ESRS E1-8, AR 19, p. 72 (PDF p. 72)",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "AR 19 describes the financial-control consolidation choice and its equity-share and operational-control alternatives but does not state that the choice or any departure from it should be documented; \"documented\" does not appear in AR 19."
+      "source_page": "ESRS E1-8 AR 19, p. 73 (PDF p. 73)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 19 ammette controllo finanziario, quota di partecipazione e controllo operativo. Non vi attribuisco un obbligo generale di documentare deroghe."
     },
     {
       "order": 139,
       "file": "corpus/22-csrd-esrs-2026.md",
       "line": 123,
-      "sentence": "**Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`.",
+      "sentence": "**Scope 2 dual reporting.** Check both gross results and the contractual instrument information needed to understand the market-based figure `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(ii); AR 23(b)]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
-      "quote": "`When preparing the information on gross scope 2 GHG emissions required under paragraph 30, the undertaking shall: (a) consider the GHG Protocol scope 2 Guidance (Version 2015), particularly the scope 2 quality criteria in Chapter 7.1 relating to contractual instruments... (b) in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users' understanding of the undertaking's scope 2 market based GHG emissions.`",
-      "source_page": "ESRS E1-8, AR 23, p. 73 (PDF p. 73)",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "AR 23 supports \"contractual instruments\" only; \"location-based factor\", \"residual mix\" and \"reconciliation between the two bases\" do not appear in AR 23 or elsewhere in the held text."
+      "verdict": "supported",
+      "quote": "ESRS E1-8 30(a)(ii), p. 72: `scope 2 GHG emissions (location-based and market-based); and` AR 23(b), p. 74: `in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users’ understanding of the undertaking’s scope 2 market based GHG emissions.` ",
+      "source_page": "ESRS E1-8 pp. 72 and 74",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "Paragrafo 30 e AR 23(b) coprono i due valori lordi e le informazioni sugli strumenti necessarie alla comprensione del valore market-based."
     },
     {
       "order": 140,
@@ -2161,15 +2172,15 @@
       "order": 149,
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 50,
-      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.",
+      "sentence": "E1-6 requires disclosure of the emissions reduction targets set and, for combined targets, the scopes included and each scope's share `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "`23. The undertaking shall disclose its climate change targets in accordance with the provisions of ESRS 2 GDR-T.` `24. The undertaking shall disclose the GHG emission reduction targets (24) it has set, including: (a) absolute GHG emission reduction targets for scopes 1, 2 and 3, either separately or combined, and where relevant, in intensity value. The undertaking shall specify, in case of combined GHG emission reduction targets, which GHG emission scopes (1, 2 and/or 3) are covered by the target and the share related to each respective GHG emission scope; (b) if the scope (geography, GHGs covered, entities included) of the GHG emission reduction target diverges from the scope of the GHG inventory (reported under ESRS E1-8), the percentages for scopes 1, 2 and 3 covered by the target, as well as which GHGs are covered; and (c) a statement on whether the GHG emission reduction targets are science-based and compatible with limiting global warming to 1,5 °C. The undertaking shall state which framework and methodology has been used to determine these targets...`",
       "source_page": "ESRS E1-6 paras. 23-24, p. 68 (PDF p. 68)",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "Paras. 23-24 require climate change targets and absolute GHG emission reduction targets with boundary (24b) and method (24c), but do not mention base year, which appears in AR 14."
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "E1-6 §24(a) precisa quali quote e ambiti indicare per obiettivi combinati. Evitato di attribuire a quel solo paragrafo il contenuto di AR 14."
     },
     {
       "order": 150,
@@ -2273,20 +2284,20 @@
       "order": 157,
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 96,
-      "sentence": "E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.",
+      "sentence": "E1-1 identifies decarbonisation levers, key actions, investments and funding `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`, while the treatment of implementation milestones draws on the TPT framework `[TPT, §1.1(e), PDF p. 22]`.",
       "key": "ESRS-2026-1563",
-      "page": "pp. 15-16",
-      "verdict": "overstated",
-      "quote": "`a description of its key features. This includes GHG emission reduction targets, the decarbonisation levers, key actions, investments and funding needed to support the implementation of the plan, the approval of the plan by the administrative, management and supervisory bodies, and how the plan is embedded in and aligned with the undertaking's overall business strategy.`",
-      "source_page": "ESRS E1-1, para. 12(a), p. 64 (PDF p. 64); TPT, pp. 15-16, 21",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "Para 12(a) lists decarbonisation levers, key actions, investments and funding, but does not mention 'milestones'; milestones appear in ESRS 2 GDR-T (target milestones) and in the TPT (targets and milestones, sub-element 1.1e). The TPT clause is supported. The first clause overstates what para 12(a) supplies by including 'milestones'.",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`a description of its key features. This includes GHG emission reduction targets, the decarbonisation levers, key actions, investments and funding needed to support the implementation of the plan, the approval of the plan by the administrative, management and supervisory bodies, and how the plan is embedded in and aligned with the undertaking's overall business strategy.` TPT: any short-, medium- and long-term targets and milestones it has set to measure progress",
+      "source_page": "ESRS E1-1 §12(a) p. 64 and TPT §1.1(e) PDF p. 22",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "E1-1 §12(a) elenca leve, azioni, investimenti e finanziamenti. Le tappe sono un elemento del modello TPT.",
       "also_read": [
         {
           "path": ".verify/sources/tpt-framework.pdf",
           "sha256": "8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da",
-          "page": "pp. 15-16, 21 (PDF pp. 15-16, 21)"
+          "page": "§1.1(e), PDF p. 22"
         }
       ]
     },
@@ -2360,12 +2371,12 @@
       "sentence": "The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Category 1]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "unsupported",
+      "verdict": "supported",
       "quote": "Category 1: Purchased goods and services. This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year.",
       "source_page": "GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40); Category 11, printed p. 48 (PDF p. 50), is the provider-side view",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Category 11 covers the use of goods and services sold by the reporting company and does not place the customer’s purchase there. The customer-side rule is Category 1. Correction applied in the corpus on 2026-12-14: the citation now reads Category 1."
+      "reason": "Le due frasi coincidono. Il §5.5 p. 38 copre il servizio acquistato dal cliente, distinto dall’uso dei prodotti venduti."
     },
     {
       "order": 163,
@@ -2399,43 +2410,49 @@
       "order": 165,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 49,
-      "sentence": "Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`",
+      "sentence": "Annex II specifies IT energy and Annex III defines PUE, water usage effectiveness (WUE), the energy reuse factor (ERF) and the renewable energy factor (REF). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`",
       "key": "EU-DC-2024",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "Annex III (a)-(d): `Power Usage Effectiveness (PUE) ... PUE = EDC/EIT`; `Water Usage Effectiveness (WUE) ... WUE = WIN/EIT`; `Energy Reuse Factor (ERF) ... ERF = EREUSE/EDC`; `Renewable Energy Factor (REF) ... REF = ERES-TOT/EDC`. Annex II (d)-(e): `Total energy consumption ('EDC', in kWh)` and `Total energy consumption of information technology equipment ('EIT', in kWh)`.",
-      "source_page": "Commission Delegated Regulation (EU) 2024/1364, Annex II, printed pp. 8-14 (PDF pp. 8-14); Annex III, printed pp. 15-16 (PDF pp. 15-16)",
+      "source_page": "EU-DC-2024 Annex II pp. 8–9, Annex III p. 15",
       "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
       "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
-      "reason": "The held regulation defines PUE, WUE, ERF and REF and the IT-energy (EIT) input, but neither Annex II nor Annex III defines a 'utilisation' indicator. The sentence overstates the list by including 'utilisation'."
+      "reason": "Le due versioni della scheda coincidono. Gli allegati II e III definiscono energia IT e indicatori. L’utilizzo rimane un consiglio operativo."
     },
     {
       "order": 166,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 51,
-      "sentence": "Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`",
+      "sentence": "Companies should disclose key features of contractual instruments, including certification labels where relevant. `[GHGP-S2, p. 12]`",
       "key": "GHGP-S2",
-      "page": "",
-      "verdict": "overstated",
-      "quote": "§7.4, printed p. 12: `Companies should disclose key features of contractual instruments, including any certification labels, characteristics of the energy generation facilities themselves, and policy context.` `Companies shall specify which method is used for goal-setting, tracking, and goal-achievement claims, and for scope 3 or product-level communication.`",
-      "source_page": "GHGP-S2 §7.4 Dual reporting, printed p. 12 (PDF p. 14); §7.5 Additional guidance on Scope 2, printed p. 12 (PDF p. 14)",
+      "page": "p. 12",
+      "verdict": "supported",
+      "quote": "`Companies should disclose key features of contractual instruments, including any certification labels, characteristics of the energy generation facilities themselves, and policy context.`",
+      "source_page": "GHGP-S2 p. 12 (PDF p. 14)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "The held source supports disclosure of the contractual instrument's key features and of which method is used, but does not require disclosure of an instrument 'boundary'. The sentence overstates the requirement by including 'boundary'."
+      "reason": "La guida p. 12 raccomanda di descrivere caratteristiche e certificazioni. Non le attribuisco una regola generale sul perimetro dello strumento."
     },
     {
       "order": 167,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 53,
-      "sentence": "These streams are easy to omit when the reporting focus is electricity. `[GHGP-S3, §5.5, Category 3]`",
+      "sentence": "Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2. `[GHGP-S3, §5.5, Category 3, Table 5.5]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "unsupported",
-      "quote": "Category 3, printed p. 41: `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.` `Category 3 excludes emissions from the combustion of fuels or electricity consumed by the reporting company, since they are already included in scope 1 or scope 2.`",
-      "source_page": "GHGP-S3 §5.5 Category 3, printed p. 41 (PDF p. 43)",
+      "verdict": "supported",
+      "quote": "`d. Generation of purchased electricity that is sold to end users`: `Generation of electricity, steam, heating, and cooling that is purchased by the reporting company and sold to end users – reported by utility company or energy retailer`; `Applicable to utility companies and energy retailers`. `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.` For an energy consumer, category 3 includes upstream emissions from fuel extraction and processing prior to its combustion (known as the cradle-to-gate emissions) as well as the energy consumed (e.g. \"lost\") during transmission and distribution.",
+      "source_page": "GHGP-S3 Table 5.5 p. 41",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Category 3 describes the upstream fuel and energy chain but does not state that these streams are 'easy to omit'. The cited locator does not support the editorial claim."
+      "reason": "La tabella 5.5 classifica gli acquisti energetici. Eliminato il giudizio sulla frequenza delle omissioni.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s2.pdf",
+          "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a"
+        }
+      ]
     },
     {
       "order": 168,
@@ -2449,28 +2466,21 @@
       "source_page": "GHGP-S3 Box 5.4, printed p. 39 (PDF p. 41)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The current citation Box 5.4 is the correction applied in the corpus on 2026-12-14: it now reads Box 5.4, replacing Box 5.3. I read Box 5.4 on printed p. 39 (PDF p. 41) on 2026-12-24; it states the no-depreciation rule and accounting in the year of acquisition, which supports the sentence. Box 5.3 above contains definitions."
+      "reason": "Entrata e uscita coincidevano. Il corpus rinvia già al Box 5.4 pertinente, non al 5.3 della proposta."
     },
     {
       "order": 169,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 59,
-      "sentence": "The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`",
+      "sentence": "Category 1 covers upstream emissions of purchased goods and services outside Categories 2–8. `[GHGP-S3, §5.5, Category 1, p. 38]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "overstated",
-      "quote": "Category 1, printed p. 38: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).` `Cradle-to-gate emissions include all emissions that occur in the life cycle of purchased products, up to the point of receipt by the reporting company (excluding emissions from sources that are owned or controlled by the reporting company).` §2.3, printed p. 2-7: `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit`.",
-      "source_page": "GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40); GHGP-ICT ch. 2, §2.3, printed p. 2-7 (PDF p. 45)",
+      "page": "p. 38",
+      "verdict": "supported",
+      "quote": "This category includes emissions from all purchased goods and services not otherwise included in the other categories of upstream scope 3 emissions (i.e., category 2 through category 8).",
+      "source_page": "GHGP-S3 §5.5 p. 38",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The held sources support that the provider's hardware and building, as part of the purchased service, fall in Category 1 and must not be double-counted in Category 2. Neither Category 1 nor §2.3 states that 'the contract and the provider's PCF determine what is included'; that clause is an unsourced elaboration, so the sentence overstates what the cited sources support.",
-      "also_read": [
-        {
-          "path": ".verify/sources/ghgp-ict.pdf",
-          "sha256": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
-          "page": "ch. 2, §2.3, printed p. 2-7 (PDF p. 45)"
-        }
-      ]
+      "reason": "Il §5.5 p. 38 esclude dalla Categoria 1 quanto ricade nelle altre categorie a monte. Confrontare la PCF con il servizio è un consiglio."
     },
     {
       "order": 170,
@@ -2504,29 +2514,29 @@
       "order": 172,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 67,
-      "sentence": "Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`",
+      "sentence": "For each category, describe data types, sources and quality and report the share of emissions calculated using supplier or other value-chain partner data. `[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "unsupported",
+      "page": "p. 75",
+      "verdict": "supported",
       "quote": "§7.3, printed p. 75: `Companies are required to report a description of the types and sources of data (including activity data, emission factors, and GWP values) used to calculate emissions, and the percentage of emissions calculated using data obtained from suppliers or other value chain partners (see chapter 11).` `Companies are required to report a description of the data quality of reported emissions data (see chapter 11).`",
-      "source_page": "GHGP-S3 §7.3 Guidance for selecting data, printed p. 75 (PDF p. 77); §5.5 Category 1, printed p. 38 (PDF p. 40)",
+      "source_page": "GHGP-S3 pp. 75 and 119",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "§7.3 requires reporting the types and sources of data, the share calculated from supplier or value-chain-partner data, and the data quality. It does not require disclosure of an 'allocation key', a 'reporting period' or whether the provider's PCF 'covers the same boundary'. The cited locators do not support the sentence."
+      "reason": "§7.3 e §11.1 richiedono tipi, fonti, qualità e quota calcolata da dati dei partner per categoria."
     },
     {
       "order": 173,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 69,
-      "sentence": "Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`",
+      "sentence": "For a telecommunications network service, define the functional unit and inventory boundary. `[GHGP-ICT, ch. 2, §2.3]`",
       "key": "GHGP-ICT",
       "page": "",
-      "verdict": "unsupported",
+      "verdict": "supported",
       "quote": "§2.3, printed pp. 2-7 to 2-8 (PDF pp. 45-46): `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit` `In defining the TNS functional unit, it is important to first establish the scope of the particular service being assessed.`",
       "source_page": "GHGP-ICT ch. 2, §2.3, printed pp. 2-7 to 2-9 (PDF pp. 45-47)",
       "read_from": ".verify/sources/ghgp-ict.pdf",
       "sha256": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
-      "reason": "Section 2.3 defines the functional unit and the scope of a TNS inventory; it does not state that without an explicit allocation rule the same megawatt-hour can appear in both parties' inventories or in neither. Allocation of shared equipment is §2.7 and double counting is discussed in §2.4 (customer domain), not §2.3. Re-checked on 2026-12-14 for the locator repair: the sentence’s words are not printed in §2.7 (printed p. 2-15), which describes how emissions are allocated from each piece of ICT equipment to the TNS being studied; the double-counting note in §2.4.1 (printed p. 2-9) says only that the boundary must be documented “to avoid the possibility of double counting”. The claim that the same megawatt-hour can appear in both parties’ inventories or in neither is not printed, so no locator carries it. Left uncorrected and listed apart."
+      "reason": "Il §2.3 tratta unità funzionale e confine. Sostituita la previsione di un doppio conteggio automatico con questa indicazione."
     },
     {
       "order": 174,
@@ -2546,22 +2556,15 @@
       "order": 175,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 75,
-      "sentence": "For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`",
+      "sentence": "The EU data-centre indicators include total energy consumption and IT equipment energy. `[EU-DC-2024, Annex II]`",
       "key": "EU-DC-2024",
       "page": "",
-      "verdict": "unsupported",
-      "quote": "EU-DC-2024 Annex II, printed pp. 8-14 (PDF pp. 10-16): lists data-centre KPIs (energy, water, ICT capacity, traffic) but does not address cloud-service allocation methods. GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79): defines primary and secondary data and the data quality indicators; does not require a provider's allocation method or a share of service used.",
-      "source_page": "EU-DC-2024 Annex II, printed pp. 8-14 (PDF pp. 10-16); GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79)",
+      "verdict": "supported",
+      "quote": "Total energy consumption (‘EDC’, in kWh) ... Total energy consumption of information technology equipment (‘EIT’, in kWh)",
+      "source_page": "EU-DC-2024 Annex II pp. 8–9",
       "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
       "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
-      "reason": "Annex II lists data-centre KPIs (energy, water, ICT capacity, traffic); it does not address cloud-service allocation methods. §7.3 defines primary and secondary data and the data quality indicators; it does not require a provider's allocation method or a share of service used. The sentence is a chapter recommendation, not a requirement of either cited source.",
-      "also_read": [
-        {
-          "path": ".verify/sources/ghgp-s3.pdf",
-          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-          "page": "§7.3, printed pp. 75-77 (PDF pp. 77-79)"
-        }
-      ]
+      "reason": "L’allegato II elenca grandezze energetiche. La richiesta al fornitore è operativa. GHGP-S3 §11.1 richiede comunque di descrivere i metodi di allocazione per categoria."
     },
     {
       "order": 176,
@@ -2581,15 +2584,15 @@
       "order": 177,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 79,
-      "sentence": "A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`",
+      "sentence": "The Scope 3 data quality indicators address technology, time, geography, completeness and reliability. `[GHGP-S3, §7.3, p. 75]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "unsupported",
-      "quote": "§7.3, printed pp. 75-77 (PDF pp. 77-79): defines data quality indicators and primary/secondary data; does not address AI workload metrics, training versus inference, or cross-operator comparison of such metrics.",
-      "source_page": "GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79)",
+      "page": "p. 75",
+      "verdict": "supported",
+      "quote": "The data quality indicators describe the representativeness of data (in terms of technology, time, and geography) and the quality of data measurements (i.e., completeness and reliability of data).",
+      "source_page": "GHGP-S3 §7.3 p. 75",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Section 7.3 defines data quality indicators and primary/secondary data; it does not address AI workload metrics, training versus inference, or cross-operator comparison of such metrics. The sentence is a chapter recommendation."
+      "reason": "§7.3 p. 75 elenca cinque dimensioni di qualità. Le ipotesi per confronti AI sono consigli interni, senza conclusioni universali sulle metriche."
     },
     {
       "order": 178,
@@ -2609,15 +2612,15 @@
       "order": 179,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 85,
-      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`.",
+      "sentence": "Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`.",
       "key": "ESRS-2026-1563",
-      "page": "p. 5",
-      "verdict": "overstated",
-      "quote": "GHGP-S2 ch. 1, printed p. 5: These emissions are termed “scope 2” and are considered an indirect emissions source. GHGP-S3 §5.5 Category 2, printed p. 39: This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.",
-      "source_page": "GHGP-S2 ch. 1, printed p. 5 (PDF p. 7); GHGP-S3 §5.5 Category 2, printed p. 39 (PDF p. 41); ESRS AR 24(g), printed p. 74 (PDF p. 76)",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "AR 24(g) states only that purchased cloud computing and data centre services are a subset of scope 3 category 1. The two other clauses are true under the GHG Protocol, which states them: scope 2 for owned data centres (GHGP-S2 ch. 1) and Category 2 for owned equipment (GHGP-S3 §5.5). Correction applied in the corpus on 2026-12-14: each clause now carries its own citation; the sentence previously cited another document for those clauses (ESRS AR 24(g) alone)."
+      "page": "",
+      "verdict": "supported",
+      "quote": "if applicable, disclose GHG emissions from purchased cloud computing and data centre services as a subset of the overarching scope 3, category 1 ‘upstream purchased goods and services’.",
+      "source_page": "ESRS E1-8 AR 24(g) p. 74",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(g) p. 74 riguarda servizi acquistati, ove applicabile. La sola proprietà non classifica tutti i consumi o gli apparati."
     },
     {
       "order": 180,
@@ -2651,99 +2654,91 @@
       "order": 182,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 87,
-      "sentence": "For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`",
+      "sentence": "For each Scope 3 category, the GHG Protocol requires a description of the methodologies, allocation methods and assumptions used to calculate emissions. `[GHGP-S3, §11.1, p. 119]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "unsupported",
-      "quote": "GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125): lists reporting requirements for scope 3 emissions; does not mention AI hardware mix, assumed lifetime or training versus inference. EU-DC-2024 Annex IV, printed pp. 16-17 (PDF pp. 18-19): lists publicly available data-centre indicators; does not mention AI.",
-      "source_page": "GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125); EU-DC-2024 Annex IV, printed pp. 16-17 (PDF pp. 18-19)",
+      "page": "p. 119",
+      "verdict": "supported",
+      "quote": "For each scope 3 category, a description of the methodologies, allocation methods, and assumptions used to calculate scope 3 emissions",
+      "source_page": "GHGP-S3 §11.1 p. 119",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "Chapter 11 lists the reporting requirements for scope 3 emissions; it does not mention AI hardware mix, assumed lifetime or training versus inference. Annex IV lists the publicly available data-centre indicators; it does not mention AI. The sentence is a chapter recommendation.",
-      "also_read": [
-        {
-          "path": ".verify/lotto10/cellar-32024R1364.pdf",
-          "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
-          "page": "Annex IV, printed pp. 16-17 (PDF pp. 18-19)"
-        }
-      ]
+      "reason": "§11.1 p. 119 richiede metodi e ipotesi per categoria. Hardware, vita utile e distinzione addestramento/inferenza sono consigli. L’allegato IV riguarda dati aggregati."
     },
     {
       "order": 183,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 91,
-      "sentence": "PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`",
+      "sentence": "The EU formula divides total data-centre energy by IT equipment energy, so the ratio alone cannot determine grid carbon intensity or embodied emissions. `[EU-DC-2024, Annex III(a)]`",
       "key": "EU-DC-2024",
       "page": "",
-      "verdict": "unsupported",
-      "quote": "Annex III, printed p. 15 (PDF p. 15): `Power Usage Effectiveness (PUE) EDC and EIT, as both defined in Annex II, shall be used to calculate the PUE of a data centre: PUE = EDC/EIT;` plus the WUE, ERF and REF formulas. No statement about what PUE fails to capture.",
-      "source_page": "EU-DC-2024 Annex III, printed p. 15 (PDF p. 15)",
+      "verdict": "supported",
+      "quote": "EDC and EIT, as both defined in Annex II, shall be used to calculate the PUE of a data centre: PUE = EDC/EIT;",
+      "source_page": "EU-DC-2024 Annex III(a) p. 15",
       "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
       "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
-      "reason": "EU-DC-2024 Annex III lists the calculation methods for PUE, WUE, ERF and REF; it does not state that PUE omits the carbon intensity of the grid or the embodied emissions of the equipment. The other cited source, ISO-IEC-30134-2, is metadata-only (no file held), so its support for that clause could not be verified."
+      "reason": "L’allegato III(a) definisce EDC/EIT. Il solo rapporto non determina intensità carbonica o emissioni incorporate. Resta da verificare il rinvio ISO."
     },
     {
       "order": 184,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 93,
-      "sentence": "Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`",
+      "sentence": "Extending hardware life does not spread its Category 2 footprint over additional years because capital goods are accounted for in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "unsupported",
-      "quote": "§5.5 Category 2, printed p. 39 (PDF p. 41): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.` `In financial accounting, capital goods ... are typically depreciated or amortized over the life of the asset. For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition.`",
-      "source_page": "GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41)",
+      "verdict": "supported",
+      "quote": "For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition",
+      "source_page": "GHGP-S3 Box 5.4 p. 39",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "GHGP-S3 Category 2 defines capital goods as cradle-to-gate emissions of purchased or acquired capital goods and requires them to be accounted in full in the year of acquisition rather than depreciated. It does not mention hardware lifetime extension, refurbishment or reuse reducing annual embodied emissions, nor does it condition the accounting treatment on whether the asset is owned or purchased as a service."
+      "reason": "Il Box 5.4 registra una volta l’acquisto. Una vita utile più lunga non ripartisce le emissioni nell’inventario."
     },
     {
       "order": 185,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 95,
-      "sentence": "Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`",
+      "sentence": "For electricity procurement, check that contractual instruments used for market-based Scope 2 accounting meet the Scope 2 quality criteria. `[GHGP-S2, §7.1, Table 7.1]`",
       "key": "GHGP-S2",
       "page": "",
-      "verdict": "overstated",
-      "quote": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64): `All contractual instruments used in the market-based method for scope 2 accounting shall: 1. Convey the direct GHG emission rate attribute ... 2. Be the only instruments that carry the GHG emission rate attribute claim ... 3. Be tracked and redeemed, retired, or canceled ... 4. Be issued and redeemed as close as possible ... 5. Be sourced from the same market ...` `Further explanation on select Scope 2 Quality Criteria can be found in Section 7.5.` GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).`",
-      "source_page": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64); GHGP-S3 §5.5, Category 1, printed p. 38 (PDF p. 40)",
+      "verdict": "supported",
+      "quote": "Companies shall ensure that any contractual instruments used in the market-based method total meet the Scope 2 Quality Criteria specified in Table 7.1.",
+      "source_page": "GHGP-S2 §7.1 p. 60, Table 7.1",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "GHGP-S2 §7.5 sets the quality criteria for contractual instruments used in the market-based method (renewable electricity contracts), and GHGP-S3 Category 1 defines purchased goods and services as cradle-to-gate emissions. Neither cited paragraph mentions low-carbon concrete and steel or supplier product carbon footprints with a declared boundary.",
-      "also_read": [
-        {
-          "path": ".verify/sources/ghgp-s3.pdf",
-          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-          "page": "§5.5, Category 1, printed p. 38 (PDF p. 40)"
-        }
-      ]
+      "reason": "Il §7.5 sostiene i criteri per gli strumenti contrattuali. Non deduco prescrizioni su materiali da costruzione o PCF."
     },
     {
       "order": 186,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 97,
-      "sentence": "The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, \"Energy for AI\"]`",
+      "sentence": "If a residual mix is unavailable, disclose the lack of an adjusted factor and the resulting risk of double counting. `[GHGP-S2, §7.5, criterion 8]`",
       "key": "GHGP-S2",
       "page": "",
-      "verdict": "overstated",
-      "quote": "GHGP-S2 §7.5, printed p. 63 (PDF p. 65): `The environmental integrity of the market-based method depends on ensuring that contractual instruments reliably and uniquely convey GHG emission rate claims to consumers.` `Criteria 1. Conveying GHG emission rate claims.` plus the quality criteria 1-5 and the warning that without a reliable tracking system `weakens the ability for consumer decisions to influence market supply` and that missing residual mix `may result in double counting between electricity consumers.`",
-      "source_page": "GHGP-S2 §7.5, printed p. 63 (PDF p. 65); the residual-mix warning is printed p. 65 (PDF p. 67)",
+      "verdict": "supported",
+      "quote": "`If a residual mix is not currently available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated to account for voluntary purchases and this may result in double counting between electricity consumers.` `Reporters may provide other information about the magnitude of this error, where it is available`.",
+      "source_page": "GHGP-S2 §7.5 p. 65",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "GHGP-S2 §7.5 supports the pitfalls about claiming renewable electricity without the contractual chain and double counting a provider's electricity in the customer's Scope 2. The IEA Energy and AI text supports the rebound-effect pitfall (efficiency lowering cost and inducing more consumption). The pitfalls about treating PUE as a target rather than a diagnostic, ignoring embodied emissions because they are hard to measure, and using spend-based factors for AI hardware whose price is volatile are not stated in either cited source."
+      "reason": "Il criterio 8 documenta il rischio di doppio conteggio. La formula PUE non dimostra diffusione o frequenza di errori."
     },
     {
       "order": 187,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 101,
-      "sentence": "Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`",
+      "sentence": "Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2. `[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "unsupported",
+      "verdict": "supported",
       "quote": "§5.5 Category 2, printed p. 39 (PDF p. 41): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.` §5.5 Category 3, printed p. 41 (PDF p. 43): `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.`",
       "source_page": "GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41); Category 3, printed p. 41 (PDF p. 43)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "GHGP-S3 Categories 2 and 3 define the scope of capital-goods and fuel- and energy-related emissions; they do not require or describe reporting the operational, embodied and upstream parts separately. ISO-IEC-30134-2 is metadata-only (no file held), so its support for that clause could not be verified."
+      "reason": "GHGP-S3 pp. 39–41 distingue beni acquisiti e filiera energetica. EDC include combustibili, quindi non vale come elettricità acquistata. Nessun ammortamento. Rinvio ISO in sospeso.",
+      "also_read": [
+        {
+          "path": ".verify/lotto10/cellar-32024R1364.pdf",
+          "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34"
+        }
+      ]
     },
     {
       "order": 188,
@@ -2933,41 +2928,41 @@
       "line": 150,
       "sentence": "The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, pp. 113-114].",
       "key": "TELEFONICA-AR-2023",
-      "page": "pp. 113-114",
-      "verdict": "overstated",
-      "quote": "p. 114: “Category 15. Investments”, which in 2023 amounted to 35,060 tCO2e.",
-      "source_page": "TELEFONICA-AR-2023 p. 113 (headline Scope 3) and p. 114 (Category 15, 35,060 tCO2e)",
+      "page": "",
+      "verdict": "supported",
+      "quote": "p. 113: 2,855,544 2,072,159 1,930,051 1,970,583 -31 % ... Scope 3 emissions include the emissions from material categories: Cat.1 (1,026,696 tCO2e), Cat.2 (225,403 tCO2e) , Cat.3 (105,225 tCO2e) , Cat.6 (34,284 tCO2e) and Cat.11 (578,975 tCO2e). p. 114: “Category 15. Investments”, which in 2023 amounted to 35,060 tCO2e.",
+      "source_page": "TELEFONICA-AR-2023 pp. 113–114",
       "read_from": ".verify/ten/telefonica-ar-2023.pdf",
       "sha256": "b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837",
-      "reason": "The headline Scope 3 and its footnote are on p. 113; the Category 15 figure of 35,060 tCO2e is on p. 114. Correction applied in the corpus on 2026-12-14: the citation now reads pp. 113-114."
+      "reason": "Il documento è Telefónica. Le cinque categorie a p. 113 sommano 1.970.583 e la Categoria 15 a p. 114 aggiunge 35.060. Totale derivato 2.005.643. Rifiutato il rinvio a Orange."
     },
     {
       "order": 201,
       "file": "corpus/reference/company-data-cards.md",
       "line": 160,
-      "sentence": "Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]",
+      "sentence": "Scope 3 coverage is 100% of consolidated 2025 revenue except for Orange Energia, divested in 2025. [ORANGE-URD-2025, p. 381]",
       "key": "ORANGE-URD-2025",
-      "page": "pp. 381-392",
-      "verdict": "overstated",
+      "page": "p. 381",
+      "verdict": "supported",
       "quote": "p. 381 (PDF p. 383): `The coverage rate for the reporting on Scope 3 is 100% of Orange's 2025 consolidated revenues, with the exception of Orange Energia, which was disposed of in 2025.`",
       "source_page": "ORANGE-URD-2025 p. 381 (PDF p. 383)",
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
-      "reason": "Orange's 2025 URD states on p. 381 (printed) that the coverage rate for Scope 3 reporting is 100% of Orange's 2025 consolidated revenues, except Orange Energia, which was disposed of in 2025. The cited range pp. 381-392 includes that page. Sample re-check 2026-12-15 (60-row sample): the cited source states 100% of consolidated revenue with an exception (Orange Energia, disposed in 2025), which the sentence omits; verdict changed from supported to overstated. Sentence left unchanged."
+      "reason": "Orange URD p. 381 esclude Orange Energia dal 100% del fatturato consolidato. Conservata la chiave bibliografica registrata."
     },
     {
       "order": 202,
       "file": "corpus/reference/company-data-cards.md",
       "line": 162,
-      "sentence": "The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 381-392]",
+      "sentence": "The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, p. 381]",
       "key": "ORANGE-URD-2025",
-      "page": "pp. 381-392",
-      "verdict": "overstated",
+      "page": "p. 381",
+      "verdict": "supported",
       "quote": "Percentage of Scope 3 calculated using primary data % 79% (printed p. 381)",
       "source_page": "ORANGE-URD-2025 E1-6 table, printed p. 381 (PDF p. 383)",
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
-      "reason": "The 79% figure is printed on p. 381; the cited range pp. 382-392 begins after it. Correction applied in the corpus on 2026-12-14: the citation now reads pp. 381-392."
+      "reason": "La tabella Orange p. 381 conferma il 79% di dati primari. Circoscritto il rinvio con la chiave URD registrata."
     },
     {
       "order": 203,
@@ -3155,15 +3150,15 @@
       "order": 215,
       "file": "corpus/reference/company-data-cards.md",
       "line": 200,
-      "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`.",
+      "sentence": "The revised ESRS apply to financial years beginning on or after 1 January 2027 `[ESRS-2026-1563, Art. 3]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027. (Art. 3)",
-      "source_page": "ESRS-2026-1563, Art. 3",
-      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
-      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "The FY2027 application date is stated in Article 3 (Entry into force and application), not Article 2 (Transitional provisions for financial years starting between 1 January and 31 December 2026). Locator corrected in the corpus from Art. 2 to Art. 3. The 'do not retroactively change these figures' reading follows from the application date. Repair: old locator: Art. 2 (Transitional provisions); new locator: Art. 3 (Entry into force and application); found by reading the held text: Article 3 states 'This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027.' Sample re-check 2026-12-15: the cited source states less than the sentence (see docs/reports/claim-check-sample-20.md); verdict changed from supported to overstated. Sentence left unchanged."
+      "source_page": "ESRS-2026-1563 Art. 3 p. 3",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "L’art. 3 del regolamento ESRS, non quello della direttiva CSRD, stabilisce la decorrenza. Tolte le dichiarazioni di conformità non provate da questo articolo."
     },
     {
       "order": 216,
@@ -3211,15 +3206,15 @@
       "order": 219,
       "file": "corpus/reference/company-data-cards.md",
       "line": 202,
-      "sentence": "The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, p. 193]",
+      "sentence": "TIM adjusted the 2024 data and included eight previously unpublished categories (4, 5, 6, 7, 9, 13, 14 and 15). [TIM-AR-2025, p. 193]",
       "key": "TIM-AR-2025",
       "page": "p. 193",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "the calculation of the additional previously unpublished Scope 3 categories (Categories 4, 5, 6, 7, 9, 13, 14, and 15), in order to ensure full comparability with the 2025 financial year. Data for 2024 have been adjusted, as indicated in section BP-2 [14a]. (printed p. 193)",
       "source_page": "TIM-AR-2025 printed p. 193 (PDF p. 193)",
       "read_from": ".verify/ten2/tim-ar-2025.pdf",
       "sha256": "45e328ae6253ce5ee00b4399ca557272443f5685f7bfa046430686479aa335ee",
-      "reason": "TIM-AR-2025 printed p. 193 (PDF p. 193) confirms that eight additional Scope 3 categories (4, 5, 6, 7, 9, 13, 14 and 15) were integrated into the 2024 data and that the 2024 data were adjusted, so the first clause is supported. The second clause is not supported: the source does not state that the five original categories were left unrevised; it states the 2024 data were adjusted."
+      "reason": "TIM p. 193 indica otto categorie aggiunte e rettifiche ai dati 2024. Non prova che le altre cinque siano rimaste invariate."
     },
     {
       "order": 220,
@@ -3677,21 +3672,15 @@
       "order": 245,
       "file": "corpus/reference/company-data-cards.md",
       "line": 290,
-      "sentence": "The page states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]",
+      "sentence": "The page states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values. [EQUINIX-2025, p. 3]",
       "key": "EQUINIX-2025",
       "page": "p. 3",
-      "verdict": "overstated",
-      "quote": "p. 3: 'To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values.'",
-      "source_page": "EQUINIX-2025 printed p. 3 (PDF p. 3)",
+      "verdict": "supported",
+      "quote": "p. 3: `To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values. Due to rounding, some of the totals and breakouts may differ.`",
+      "source_page": "Equinix p. 3",
       "read_from": ".verify/ten/equinix-2025.pdf",
       "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
-      "reason": "The page states the update and that the adjustments explain the discrepancies; it gives no year for the update. 'In 2025' is our inference from the edition, and the page does not print it, so the sentence is overstated by one date. The second clause is a fair reading of 'minor discrepancies between current figures and historical values'. Proposal 243 in claim-replacements.md drops the year; no published number changes.",
-      "also_read": [
-        {
-          "path": ".verify/l25/equinix-report.pdf",
-          "sha256": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca"
-        }
-      ]
+      "reason": "Equinix p. 3 spiega gli scostamenti con l’aggiornamento del perimetro senza datarlo. Corretta anche la ripetizione a riga 347."
     },
     {
       "order": 246,
@@ -3827,15 +3816,15 @@
       "order": 254,
       "file": "corpus/reference/glossary.md",
       "line": 31,
-      "sentence": "In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`",
+      "sentence": "Examples for telecom operators include capitalised network equipment, buildings and vehicles. `[GHGP-S3, §5.5, Category 2, p. 39]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "overstated",
+      "page": "p. 39",
+      "verdict": "supported",
       "quote": "§5.5 Category 2, printed p. 39: 'Capital goods are final products that have an extended life and are used by the company to manufacture a product, provide a service, or sell, store, and deliver merchandise... Examples of capital goods include equipment, machinery, buildings, facilities, and vehicles.'",
       "source_page": "GHGP-S3 printed p. 39 (PDF p. 41), §5.5 Category 2",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The page defines capital goods and gives equipment, machinery, buildings, facilities and vehicles as its examples. It names no telecom asset, so radio sites, fibre and data-centre equipment are our mapping of telecom assets onto equipment and buildings. Declared reading: the category is the standard's, the telecom list is ours, and no page supports the list word for word. Sample re-check 2026-12-15: the cited source states less than the sentence (see docs/reports/claim-check-sample-20.md); verdict changed from supported to overstated. Sentence left unchanged."
+      "reason": "Il §5.5 p. 39 fornisce esempi generali. Gli apparati capitalizzati sono un’applicazione al settore."
     },
     {
       "order": 255,
@@ -3953,15 +3942,15 @@
       "order": 263,
       "file": "corpus/reference/glossary.md",
       "line": 67,
-      "sentence": "Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`",
+      "sentence": "Companies may include optional activities and must disclose and justify any exclusion from the minimum boundary. `[GHGP-S3, §5.4, p. 31]`",
       "key": "GHGP-S3",
-      "page": "",
-      "verdict": "overstated",
+      "page": "p. 31",
+      "verdict": "supported",
       "quote": "§5.4, printed p. 31: 'Companies may include emissions from optional activities within each category. Companies may exclude scope 3 activities included in the minimum boundary of each category, provided that any exclusion is disclosed and justified.'; printed p. 32: 'Companies may account for additional emissions beyond the minimum boundary where relevant.'",
       "source_page": "GHGP-S3 §5.4, printed pp. 31-32 (PDF pp. 33-34)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The page allows an exclusion from the minimum boundary when it is disclosed and justified, so 'but not less' is stricter than the standard and contradicts the same page. The rule sits in §5.4, not in §5.5, which describes the categories. Proposal 262 states the exclusion rule and moves the citation; no number changes."
+      "reason": "Il §5.4 p. 31 consente esclusioni di attività dal minimo se dichiarate e giustificate. Non estendo l’eccezione a esclusioni arbitrarie."
     },
     {
       "order": 264,
@@ -4107,15 +4096,15 @@
       "order": 274,
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 51,
-      "sentence": "A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, \"Box [1.1]\"]` Judge specificity and accuracy separately.",
+      "sentence": "Supplier-specific data can be less accurate than industry averages for a particular product. `[GHGP-S3-GUIDE, Box 1.1, p. 22]`",
       "key": "GHGP-S3-GUIDE",
-      "page": "",
-      "verdict": "unsupported",
-      "reason": "GHGP-S3-GUIDE (Data quality, pp.11-12) discusses data quality indicators, prioritization and the screening use of less specific methods, but it does not state that a supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average; that comparison is the corpus author's inference, not a statement in the guide.",
-      "quote": "Collecting higher quality data for priority activities allows companies to focus resources on the most significant GHG emissions in the value chain, more effectively set reduction targets, and track and demonstrate GHG reductions over time.",
-      "read_from": ".verify/text/ghgp-s3-guide.txt",
-      "sha256": "0801db0aad49b29067df2d122a2cc255bc312e7e25d2763d98d2cc5cbc314869",
-      "source_page": "pp. 11-12"
+      "page": "p. 22",
+      "verdict": "supported",
+      "reason": "Box 1.1 p. 22 distingue specificità e accuratezza. Non deduco una particolare causa. La coda 313 ripete 274, mentre 275 tratta un’altra frase.",
+      "quote": "Box [1.1] `The difference between data specificity and data accuracy`: `Even though the supplier-specific and hybrid methods are more specific to the individual supplier than the average-data and spend-based methods, they may not produce results that are a more accurate reflection ... In fact, data collected from a supplier may actually be less accurate than industry-average data for a particular product. Accuracy derives from the granularity of the emissions data, the reliability of the supplier's data sources, and which, if any, allocation techniques were used.`",
+      "read_from": ".verify/sources/ghgp-s3-guide.pdf",
+      "sha256": "d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432",
+      "source_page": "Box [1.1], printed p. 22 (PDF p. 22)"
     },
     {
       "order": 275,
@@ -4149,15 +4138,15 @@
       "order": 277,
       "file": "corpus/14-circular-economy.md",
       "line": 47,
-      "sentence": "**100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, \"Targets\"]`",
+      "sentence": "The 2030 target is for **100%** of used mobile devices collected through operator take-back schemes to be repaired, reused or recycled. `[GSMA-CIRC, \"Targets\"]`",
       "key": "GSMA-CIRC",
       "page": "",
-      "verdict": "overstated",
-      "reason": "GSMA-CIRC, 'Targets' (p.3): the target is voluntary - 'By 2030, 100% of used mobile devices collected through operator take-back schemes are repaired, reused or recycled' - not an obligation; the corpus's 'must' overstates it, and the source's term is 'repaired, reused or recycled', not 'transferred to controlled recycling organisations' (which is the definition of the recycled route).",
+      "verdict": "supported",
+      "reason": "GSMA indica un obiettivo 2030 per dispositivi usati raccolti tramite operatori. Tolto l’obbligo generalizzato sul riciclo controllato.",
       "quote": "By 2030, 100% of used mobile devices collected through operator take-back schemes are repaired, reused or recycled.",
       "read_from": ".verify/text/gsma-circ.txt",
       "sha256": "db869d82dd95e0014e3197654e90c4f050f5d480ad04a02be6e3f167dca252fd",
-      "source_page": "p. 3"
+      "source_page": "GSMA-CIRC, Targets, PDF p. 2"
     },
     {
       "order": 278,
@@ -4500,19 +4489,19 @@
       "order": 301,
       "file": "corpus/reference/glossary.md",
       "line": 59,
-      "sentence": "The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`",
+      "sentence": "The original six gases or groups were carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6), and the amended Scope 3 requirements also include nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]` `[GHGP-S3-GUIDE, Introduction, pp. 14-15]`",
       "key": "GHGP-CORP",
       "page": "p. 3",
-      "verdict": "overstated",
-      "quote": "ch. 1 (Introduction), printed p. 3: 'It covers the accounting and reporting of the six greenhouse gases covered by the Kyoto Protocol — carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).'; GHGP-S3 §1.5, printed p. 6: 'covers the six main greenhouse gases'; GHGP-S3 ch. 11, printed p. 120: 'Emissions of any GHGs other than CO2, CH4, N2O, HFCs, PFCs, and SF6 ... (e.g., CFCs, HCFCs, NF3, NOX, etc.)'",
-      "source_page": "GHGP-CORP, Introduction, printed p. 3 (PDF p. 5); GHGP-S3 §1.5 printed p. 6 and ch. 11 printed p. 120",
+      "verdict": "supported",
+      "quote": "ch. 1 (Introduction), printed p. 3: 'It covers the accounting and reporting of the six greenhouse gases covered by the Kyoto Protocol — carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).' GHGP-S3-GUIDE: it is now a requirement that NF3 be included.",
+      "source_page": "GHGP-CORP Introduction p. 3 and GHGP-S3-GUIDE pp. 14–15",
       "read_from": ".verify/sources/ghgp-corp.pdf",
       "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
-      "reason": "The cited page lists six gases and no NF3, and the Scope 3 Standard also names six main gases, placing NF3 among the other GHGs a company may report. No held page says the Protocol basket covered by the GHG Protocol has seven gases, so the seventh is overstated. Proposal 259 keeps the six and states NF3 as an additional gas; no number changes.",
+      "reason": "La guida di calcolo pp. 14–15 conferma che l’emendamento richiede NF3. Il testo originario sui sei gas non dimostra facoltatività attuale.",
       "also_read": [
         {
-          "path": ".verify/sources/ghgp-s3.pdf",
-          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91"
+          "path": ".verify/sources/ghgp-s3-guide.pdf",
+          "sha256": "d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432"
         }
       ]
     },
@@ -4676,15 +4665,15 @@
       "order": 313,
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 51,
-      "sentence": "A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, \"Box [1.1]\"]` Judge specificity and accuracy separately.",
+      "sentence": "Supplier-specific data can be less accurate than industry averages for a particular product. `[GHGP-S3-GUIDE, Box 1.1, p. 22]`",
       "key": "GHGP-S3-GUIDE",
-      "page": "",
-      "verdict": "overstated",
+      "page": "p. 22",
+      "verdict": "supported",
       "quote": "Box [1.1] `The difference between data specificity and data accuracy`: `Even though the supplier-specific and hybrid methods are more specific to the individual supplier than the average-data and spend-based methods, they may not produce results that are a more accurate reflection ... In fact, data collected from a supplier may actually be less accurate than industry-average data for a particular product. Accuracy derives from the granularity of the emissions data, the reliability of the supplier's data sources, and which, if any, allocation techniques were used.`",
       "source_page": "Box [1.1], printed p. 22 (PDF p. 22)",
       "read_from": ".verify/sources/ghgp-s3-guide.pdf",
       "sha256": "d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432",
-      "reason": "Box [1.1] supports the general comparison (supplier-specific data may be less accurate than industry-average data for a particular product) and the specificity/accuracy distinction. It does not mention a truncated boundary or a \"well-matched\" average; that condition is added by the sentence.",
+      "reason": "Box 1.1 p. 22 distingue specificità e accuratezza. Non deduco una particolare causa. La coda 313 ripete 274, mentre 275 tratta un’altra frase.",
       "duplicate_of": 274
     },
     {
@@ -4914,15 +4903,15 @@
       "order": 330,
       "file": "corpus/reference/company-data-cards.md",
       "line": 347,
-      "sentence": "Equinix states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary in 2025. [EQUINIX-2025, p. 3]",
+      "sentence": "Equinix states: \"Due to rounding, some of the totals and breakouts may differ.\" The company updated its GHG boundary. [EQUINIX-2025, p. 3]",
       "key": "EQUINIX-2025",
       "page": "p. 3",
-      "verdict": "overstated",
+      "verdict": "supported",
       "quote": "p. 3: `To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values. Due to rounding, some of the totals and breakouts may differ.`",
-      "source_page": "EQUINIX-2025 printed p. 3 (PDF p. 3)",
+      "source_page": "Equinix p. 3",
       "read_from": ".verify/ten/equinix-2025.pdf",
       "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
-      "reason": "p. 3 prints the rounding note verbatim and states that the GHG boundary was updated, but it gives no year for the update. 'In 2025' is inferred from the 2025 data summary rather than printed, so the sentence is overstated by one date."
+      "reason": "Equinix p. 3 spiega gli scostamenti con l’aggiornamento del perimetro senza datarlo. Corretta anche la ripetizione a riga 347."
     },
     {
       "order": 331,

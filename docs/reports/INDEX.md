@@ -6,6 +6,12 @@ topic first, audits and generators together. Every date below is
 file that produces the count in the outcome column; a report that
 changes no value says so.
 
+## Current editorial review
+
+[Decision register](editorial-decisions.md) and [machine-readable bindings](editorial-decisions.json)
+cover the 68 proposals and the 43 earlier requests. These supersede the
+historical approval states. The two ISO clause checks remain pending.
+
 ## Decisions for the owner
 
 1. **CI concurrency fix — decided 2026-12-11.** The owner chose queued runs:

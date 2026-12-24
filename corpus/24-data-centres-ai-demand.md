@@ -40,23 +40,23 @@ AI also changes the hardware mix. Accelerated servers have higher embodied emiss
 
 ## 3. Operational emissions and PUE
 
-Power usage effectiveness (PUE) is the ratio of total data-centre energy to information-technology (IT) equipment energy over a 12-month period. `[ISO-IEC-30134-2, §3.1.2]` It measures the overhead of cooling, power distribution and other infrastructure, not the efficiency of the IT work itself.
+ISO/IEC 30134-2 concerns power usage effectiveness (PUE). `[ISO-IEC-30134-2, catalogue title]` The calculation here follows the public EU regulation below.
 
 The European Union's Delegated Regulation (EU) 2024/1364 requires operators of data centres with an installed IT power demand of at least 500 kW to report energy and sustainability indicators to the European database. The regulation defines the PUE calculation as total data-centre energy divided by IT energy, and sets out the reporting indicators in its annexes. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III(a)]` The public database information is specified in Annex IV. `[EU-DC-2024, Annex IV]`
 
 The Commission adopted this amending act, Commission Delegated Regulation C(2026) 3472 final, on 21 September 2026; it supplements Directive (EU) 2023/1791 and amends Commission Delegated Regulation (EU) 2024/1364 as regards the establishment of a common Union rating scheme for data centres. `[EU-DC-RATING-2026, title page, PDF p. 1; Art. 1, p. 10; signature, p. 14]` Annex I sets energy-efficiency classes A to G on Power Usage Effectiveness (PUE), from A at PUE ≤ 1.15 to G at PUE > 1.9, and water-efficiency classes A to G, both on the Annex III methodology of Delegated Regulation (EU) 2024/1364. `[EU-DC-RATING-2026, Art. 1(2), p. 10; Annex I, pp. 1-2]` The act is not yet in force because it awaits publication in the Official Journal of the European Union; Article 7 sets entry into force on the twentieth day following that publication. `[EU-DC-RATING-2026, Art. 7, p. 14; status checked 2026-12-24]`
 
-PUE is necessary but not sufficient. A low PUE at low utilisation can waste more energy than a higher PUE at high utilisation. Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+PUE is necessary but not sufficient. A low PUE at low utilisation can waste more energy than a higher PUE at high utilisation. Track utilisation alongside these metrics for operational analysis. Annex II specifies IT energy and Annex III defines PUE, water usage effectiveness (WUE), the energy reuse factor (ERF) and the renewable energy factor (REF). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
 
-Scope 2 has two results. The location-based result uses the average grid factor; the market-based result uses contractual instruments that meet the GHG Protocol quality criteria. A renewable energy factor in a data-centre report is not automatically the same as a market-based Scope 2 claim. Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`
+Scope 2 has two results. The location-based result uses the average grid factor; the market-based result uses contractual instruments that meet the GHG Protocol quality criteria. A renewable energy factor in a data-centre report is not automatically the same as a market-based Scope 2 claim. Companies should disclose key features of contractual instruments, including certification labels where relevant. `[GHGP-S2, p. 12]`
 
-Backup generation is a separate stream. Fuel burned in on-site generators is Scope 1; the upstream fuel chain and transmission and distribution losses are Category 3. Refrigerant leakage is Scope 1. These streams are easy to omit when the reporting focus is electricity. `[GHGP-S3, §5.5, Category 3]`
+Backup generation is a separate stream. Fuel burned in on-site generators and refrigerant leakage are Scope 1. Category 3 includes upstream fuel emissions and transmission and distribution losses outside Scopes 1 and 2. `[GHGP-S3, §5.5, Category 3, Table 5.5]`
 
 ## 4. Embodied emissions: hardware, buildings and accelerators
 
 Category 2 covers the extraction, production and transportation of capital goods acquired in the reporting year. The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
-For a data centre operator, the capital goods include servers, storage, network equipment, power distribution, cooling plant, generators and the building itself. For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2. The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`
+For a colocation customer, first distinguish a purchased service from a lease. Compare the provider's product carbon footprint (PCF) boundary with the service purchased. Category 1 covers upstream emissions of purchased goods and services outside Categories 2–8. `[GHGP-S3, §5.5, Category 1, p. 38]`
 
 AI accelerators are the hard case. Their embodied emissions can be material per unit, their refresh cycles can be short, and supplier PCFs vary in boundary and format across vendors. Ask for a cradle-to-gate PCF per unit with the declared lifetime, utilisation assumption and boundary. Where a PCF is unavailable, use an average-data factor or a spend-based estimate and label it as such. `[GHGP-S3, §7.3]` `[GHGP-S3-GUIDE, "Data quality"]`
 
@@ -64,41 +64,41 @@ Construction emissions are often missed because they sit in a capital project ra
 
 ## 5. Cloud, colocation and allocation
 
-A purchased cloud or colocation service is Category 1. The customer can use the provider's PCF, a metered allocation or a spend-based estimate. Metered allocation by IT load or by contracted capacity is more defensible than a revenue-based split when the provider can supply the data. Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`
+A purchased cloud or colocation service is Category 1. The customer can use the provider's PCF, a metered allocation or a spend-based estimate. Metered allocation by IT load or by contracted capacity is more defensible than a revenue-based split when the provider can supply the data. For each category, describe data types, sources and quality and report the share of emissions calculated using supplier or other value-chain partner data. `[GHGP-S3, §7.3, p. 75; §11.1, p. 119]`
 
-Shared infrastructure needs an explicit allocation rule. A customer with racks in a colocation facility may control its own IT equipment but not the building's cooling plant. The contract should say who reports the electricity, the PUE and the embodied emissions, and on what share. Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`
+Shared infrastructure needs an explicit allocation rule. A customer with racks in a colocation facility may control its own IT equipment but not the building's cooling plant. The contract should say who reports the electricity, the PUE and the embodied emissions, and on what share. For a telecommunications network service, define the functional unit and inventory boundary. `[GHGP-ICT, ch. 2, §2.3]`
 
 Renewable electricity claims need the same discipline as any other Scope 2 claim. The customer cannot count the provider's renewable certificates as its own market-based reduction unless the contractual chain and the quality criteria support it. `[GHGP-S2, §7.5]`
 
 ## 6. Measurement and data quality
 
-The minimum data set for a data centre is total energy, IT energy, PUE, utilisation, the renewable energy factor and, where relevant, water consumption. For embodied emissions, add the asset inventory, the PCF or average factor, the declared lifetime and the utilisation assumption. For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`
+For internal analysis, record total and IT energy, utilisation, water use, asset footprints and, for cloud services, ask how the provider allocates the customer's share. The EU data-centre indicators include total energy consumption and IT equipment energy. `[EU-DC-2024, Annex II]`
 
 Data quality is multi-dimensional. The GHG Protocol's indicators cover technological representativeness, temporal representativeness, geographical representativeness, completeness and reliability. A recent PCF from a different technology or geography may be less representative than an older, better-matched average. Document the choice rather than treating "supplier-specific" as automatically better. `[GHGP-S3, §7.3]`
 
-AI workloads add a measurement problem. No common metric yet covers training and inference across hardware generations; energy per training run, per inference or per token depends on the model, the hardware, the batch size and the utilisation. A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`
+For internal comparisons of AI energy per training run, inference or token, specify the model, hardware, batch size and utilisation assumptions. The Scope 3 data quality indicators address technology, time, geography, completeness and reliability. `[GHGP-S3, §7.3, p. 75]`
 
 ## 7. Reporting and disclosure
 
 The EU data-centre reporting obligation is annual and applies to operators at or above 500 kW of installed IT power. The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1; Art. 3(1); Annex II; Annex III]` `[EU-DC-2024, Annex IV]`
 
-For a telecom operator subject to the Corporate Sustainability Reporting Directive (CSRD), the data-centre figures feed the climate statement rather than replacing it. Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`. Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`. The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.
+For a telecom operator subject to the Corporate Sustainability Reporting Directive (CSRD), the data-centre figures feed the climate statement rather than replacing it. Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`. Where applicable, disclose emissions from purchased cloud computing and data-centre services as a subset of Scope 3 Category 1 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`. The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.
 
-A useful disclosure states the boundary, the categories included, total and IT energy, PUE, utilisation, the renewable energy factor, the embodied data source, the allocation method for cloud and colocation, and the categories excluded. For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`
+For internal AI analysis, document the hardware mix and assumed lifetime and distinguish training from inference. For each Scope 3 category, the GHG Protocol requires a description of the methodologies, allocation methods and assumptions used to calculate emissions. `[GHGP-S3, §11.1, p. 119]`
 
 ## 8. Reduction levers and pitfalls
 
-The operational levers are cooling efficiency, power-distribution efficiency, free cooling, heat reuse and the choice of location. PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`
+The operational levers are cooling efficiency, power-distribution efficiency, free cooling, heat reuse and the choice of location. The EU formula divides total data-centre energy by IT equipment energy, so the ratio alone cannot determine grid carbon intensity or embodied emissions. `[EU-DC-2024, Annex III(a)]`
 
-Utilisation is the lever that PUE misses. Consolidating workloads, scheduling flexible training jobs and avoiding idle capacity can reduce total energy without changing PUE. Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`
+Utilisation is the lever that PUE misses. Consolidating workloads, scheduling flexible training jobs and avoiding idle capacity can reduce total energy without changing PUE. Extending hardware life does not spread its Category 2 footprint over additional years because capital goods are accounted for in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
-Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`
+For electricity procurement, check that contractual instruments used for market-based Scope 2 accounting meet the Scope 2 quality criteria. `[GHGP-S2, §7.1, Table 7.1]`
 
-The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
+Check for double counting of energy attributes. If a residual mix is unavailable, disclose the lack of an adjusted factor and the resulting risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
 
 ## 9. Applying the method
 
-Total facility energy is IT energy multiplied by power usage effectiveness. Location-based Scope 2 emissions are total energy multiplied by the grid factor. Capital-goods emissions are the sum over acquired assets of quantity multiplied by cradle-to-gate footprint per asset, including construction. Category 3 energy-related emissions are the upstream and losses share of total energy multiplied by the grid factor. A lower PUE reduces total energy in proportion; a longer asset life reduces the annual embodied charge in proportion. Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
+At fixed IT energy, total facility energy scales with PUE. For electricity, distinguish purchased power from on-site generation and use separate upstream and loss factors where applicable. Category 2 covers cradle-to-gate emissions of capital goods acquired during the year, while Category 3 covers fuel- and energy-related emissions outside Scopes 1 and 2. `[GHGP-S3, §5.5, Categories 2-3, Table 5.5]`
 
 ## 10. Checklist
 

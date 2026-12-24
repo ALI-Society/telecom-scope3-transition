@@ -2,6 +2,10 @@
 
 Date: 2026-12-14.
 
+**Historical input.** The states and positions below describe the earlier
+review only. See [the current decision register](editorial-decisions.md)
+for the disposition of all 43 requests and the exact text retained.
+
 `claim-replacements.md` holds 43 proposals that await approval. This page
 groups them by the kind of defect, so a reader can sign off a group without
 reading 43 sections. It adds no proposal, no sentence and no number. Every

@@ -32,6 +32,16 @@
       "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
       "text": "Energy consumption (MWh) 2021 2022 2023 2024 2025\nElectricity (office) 3,074 4,472 4,828 4,571 4,058\nLPG 16,038 15,987 26,918 38,682 47,664\nNatural gas 135 178 215 225 84\nTotal 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903\nOur carbon footprint18 2021 2022 2023 2024 202519\nScope 1 (tCO2e)20 904,964 921,296 863,846 851,586 873,270\nScope 2 (location-based) (tCO2e)21 52,236 58,451 84,103 99,981 101,554"
     },
+    "ihs-31-diesel": {
+      "extracted_on": "2026-12-24",
+      "extracted_with": "PyMuPDF, PDF text layer with whitespace normalised, table header and tower diesel row",
+      "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+      "header": "Energy consumption (MWh) 2021 2022 2023 2024 2025",
+      "page": 31,
+      "quoted_line": "Diesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268",
+      "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "text": "Energy consumption (MWh) 2021 2022 2023 2024 2025\nDiesel (tower) 3,680,063 3,705,906 3,505,107 3,427,040 3,426,268"
+    },
     "ihs-4": {
       "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
       "header": "",

@@ -8,26 +8,26 @@ Which chapter citations rest on a source we read, and which do not? Every citati
 
 | Class | Citations |
 |---|---:|
-| Checked | 332 |
+| Checked | 323 |
 | Never opened | 17 |
-| No document | 7 |
+| No document | 5 |
 | Not resolvable | 0 |
-| **Total** | **356** |
+| **Total** | **345** |
 
-Of the 332 checked citations, 292 rest on a page-level check that records a page and a verdict, and 40 on a value or OCR read recorded in the register.
+Of the 323 checked citations, 284 rest on a page-level check that records a page and a verdict, and 39 on a value or OCR read recorded in the register.
 
 ## Chapters (25)
 
 | Chapter | Citations | Checked | Never opened | No document | Not resolvable |
 |---|---:|---:|---:|---:|---:|
 | `corpus/00-telecom-value-chain.md` | 13 | 13 | 0 | 0 | 0 |
-| `corpus/01-scopes-boundaries-consolidation.md` | 29 | 21 | 8 | 0 | 0 |
-| `corpus/02-scope3-categories.md` | 12 | 12 | 0 | 0 | 0 |
+| `corpus/01-scopes-boundaries-consolidation.md` | 28 | 20 | 8 | 0 | 0 |
+| `corpus/02-scope3-categories.md` | 14 | 14 | 0 | 0 | 0 |
 | `corpus/03-data-quality-uncertainty.md` | 10 | 10 | 0 | 0 | 0 |
 | `corpus/04-emission-factors.md` | 9 | 8 | 0 | 1 | 0 |
 | `corpus/05-cat1-purchased-goods-services.md` | 4 | 4 | 0 | 0 | 0 |
 | `corpus/06-cat2-capital-goods.md` | 6 | 6 | 0 | 0 | 0 |
-| `corpus/07-cat3-fuel-energy-related.md` | 8 | 7 | 0 | 1 | 0 |
+| `corpus/07-cat3-fuel-energy-related.md` | 7 | 6 | 0 | 1 | 0 |
 | `corpus/08-other-upstream.md` | 8 | 8 | 0 | 0 | 0 |
 | `corpus/09-downstream-non-use.md` | 7 | 7 | 0 | 0 | 0 |
 | `corpus/10-cat11-use-of-sold-products.md` | 8 | 7 | 1 | 0 | 0 |
@@ -40,15 +40,15 @@ Of the 332 checked citations, 292 rest on a page-level check that records a page
 | `corpus/17-transition-plan-frameworks.md` | 8 | 8 | 0 | 0 | 0 |
 | `corpus/18-transition-plan-components.md` | 2 | 2 | 0 | 0 | 0 |
 | `corpus/19-measurement-workflow.md` | 13 | 13 | 0 | 0 | 0 |
-| `corpus/20-calculation-recipes.md` | 15 | 15 | 0 | 0 | 0 |
+| `corpus/20-calculation-recipes.md` | 16 | 16 | 0 | 0 | 0 |
 | `corpus/21-enablement-avoided-emissions.md` | 6 | 6 | 0 | 0 | 0 |
 | `corpus/22-csrd-esrs-2026.md` | 59 | 58 | 1 | 0 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 19 | 19 | 0 | 0 | 0 |
-| `corpus/24-data-centres-ai-demand.md` | 60 | 54 | 3 | 3 | 0 |
+| `corpus/24-data-centres-ai-demand.md` | 48 | 44 | 3 | 1 | 0 |
 
 9 of the 25 chapters carry at least one uncovered citation.
 
-## Uncovered citations (24)
+## Uncovered citations (22)
 
 | # | Chapter | Line | Key | Class | Why |
 |---:|---|---:|---|---|---|
@@ -74,8 +74,6 @@ Of the 332 checked citations, 292 rest on a page-level check that records a page
 | 20 | `corpus/24-data-centres-ai-demand.md` | 47 | `EU-DC-RATING-2026` | never opened | no read is recorded yet: the card `eu/eu-dc-rating-2026.md` stands in `docs/reports/card-check-queue.json` with no page check |
 | 21 | `corpus/24-data-centres-ai-demand.md` | 47 | `EU-DC-RATING-2026` | never opened | no read is recorded yet: the card `eu/eu-dc-rating-2026.md` stands in `docs/reports/card-check-queue.json` with no page check |
 | 22 | `corpus/24-data-centres-ai-demand.md` | 47 | `EU-DC-RATING-2026` | never opened | no read is recorded yet: the card `eu/eu-dc-rating-2026.md` stands in `docs/reports/card-check-queue.json` with no page check |
-| 23 | `corpus/24-data-centres-ai-demand.md` | 91 | `ISO-IEC-30134-2` | no document | the card `iso/iso-30134-2.md` is metadata-only: it records no file |
-| 24 | `corpus/24-data-centres-ai-demand.md` | 101 | `ISO-IEC-30134-2` | no document | the card `iso/iso-30134-2.md` is metadata-only: it records no file |
 
 ## Reconciliation of the uncovered keys (11)
 
