@@ -1,0 +1,91 @@
+{
+  "ledgers": [
+    {
+      "chapter": "corpus/04-emission-factors.md",
+      "ledger": "docs/numbers/emission-factors.json",
+      "page": "docs/numbers.html"
+    },
+    {
+      "chapter": "corpus/13-renewables-self-generation.md",
+      "ledger": "docs/numbers/renewables.json",
+      "page": "docs/numbers-renewables.html"
+    },
+    {
+      "chapter": "corpus/20-calculation-recipes.md",
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "page": "docs/numbers-recipes.html"
+    },
+    {
+      "chapter": "corpus/23-esrs-e1-1-transition-plan.md",
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "page": "docs/numbers-e1-1.html"
+    },
+    {
+      "chapter": "corpus/24-data-centres-ai-demand.md",
+      "ledger": "docs/numbers/data-centres.json",
+      "page": "docs/numbers-data-centres.html"
+    },
+    {
+      "chapter": "corpus/reference/company-data-cards.md",
+      "ledger": "docs/numbers/company-data-cards.json",
+      "page": "docs/numbers-company-cards.html"
+    },
+    {
+      "chapter": "corpus/05-cat1-purchased-goods-services.md",
+      "ledger": "docs/numbers/cat1.json",
+      "page": "docs/numbers-cat1.html"
+    },
+    {
+      "chapter": "corpus/07-cat3-fuel-energy-related.md",
+      "ledger": "docs/numbers/cat3.json",
+      "page": "docs/numbers-cat3.html"
+    },
+    {
+      "chapter": "corpus/reference/verification.md",
+      "ledger": "docs/numbers/verification.json",
+      "page": "docs/numbers-verification.html"
+    },
+    {
+      "chapter": "corpus/06-cat2-capital-goods.md",
+      "ledger": "docs/numbers/cat2.json",
+      "page": "docs/numbers-cat2.html"
+    },
+    {
+      "chapter": "corpus/10-cat11-use-of-sold-products.md",
+      "ledger": "docs/numbers/cat11.json",
+      "page": "docs/numbers-cat11.html"
+    },
+    {
+      "chapter": "corpus/12-network-energy-efficiency.md",
+      "ledger": "docs/numbers/net12.json",
+      "page": "docs/numbers-net12.html"
+    },
+    {
+      "chapter": "corpus/21-enablement-avoided-emissions.md",
+      "ledger": "docs/numbers/en21.json",
+      "page": "docs/numbers-en21.html"
+    },
+    {
+      "chapter": "corpus/09-downstream-non-use.md",
+      "ledger": "docs/numbers/dn09.json",
+      "page": "docs/numbers-dn09.html"
+    },
+    {
+      "chapter": "corpus/11-cat15-investments.md",
+      "ledger": "docs/numbers/in11.json",
+      "page": "docs/numbers-in11.html"
+    },
+    {
+      "chapter": "corpus/22-csrd-esrs-2026.md",
+      "ledger": "docs/numbers/es22.json",
+      "page": "docs/numbers-es22.html"
+    },
+    {
+      "chapter": "corpus/reference/bibliography.md",
+      "ledger": "docs/numbers/bib.json",
+      "page": "docs/numbers-bib.html"
+    }
+  ],
+  "note": "One entry per chapter that has a number ledger. The coverage table reads this file, so a chapter that is missing here shows no ledger at all.",
+  "schema_version": "1.0"
+}

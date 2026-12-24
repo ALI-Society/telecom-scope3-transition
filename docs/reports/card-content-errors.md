@@ -1,0 +1,24 @@
+# Card content errors — three cards whose words the document does not support
+
+Date: 2026-12-14. These are content errors, not page positions: the card said something the document does not say. No corpus sentence has been changed in any of the three cases.
+
+Two of the three were closed on 2026-12-14. The corpus citation is supported by the document we hold, at the page it names, so the card was rewritten to describe that document and the corpus key stayed as it was. The third stays open, because the document has no "five categories".
+
+| # | Card | Line | The card said | The document is | Corpus citation | State |
+|---:|---|---|---|---|---|---|
+| 1 | `sources/esrs/esrs-vc-2026-1560.md` | 36 | "Establishes five categories of voluntary standard datapoints, distinguishing between the cap applicable to undertakings with 10 employees or fewer and the cap applicable to undertakings with more than 10 employees." | No "five categories" appear. p. 3 prints Art. 3(2) "The value chain cap shall only comprise the datapoints specified in Annex II to this Regulation" and Art. 4; p. 33 prints "ANNEX II / List of disclosures covered by the value chain cap", with one column for undertakings with 10 employees or less and one for undertakings with more than 10 employees; the Standard has two modules, Basic (B1 to B11) and Comprehensive (C1 to C9), and Appendix B lists nine topics. | `[ESRS-VC-2026-1560, Art. 1(1); Art. 3(2); Annex II]` and `[ESRS-VC-2026-1560, Art. 4]` in `corpus/22-csrd-esrs-2026.md`, line 108: the corpus asks for the Annex II cap, not for a five-category list | **open**: the card is unchanged and the end state is the owner's |
+| 2 | `sources/connect/connect-europe-2026.md` | 3, 21, 27 | Title "Connect Europe Facility CEF Digital 2026"; "2026, Multiannual Work Programme 2024-2027 for CEF Digital"; file `C_2024_6891_1_EN_annexe_acte_autonome_cp_part1_v4_eLS4QqYtkAgxcLIN3H9zcXCrEl0_109000.pdf`, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`. | `State of Digital Communications 2026`, Connect Europe, February 2026, 116 pages, 12,124,590 bytes, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`. p. 69 prints that Scope 3 is around 80% of a telecoms operator's total carbon emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2. | `[CONNECT-EUROPE-2026, p. 69]` in `corpus/00-telecom-value-chain.md`, line 21: supported by the held report at p. 69 | **corrected 2026-12-14**: the card now describes the held report; the key `CONNECT-EUROPE-2026` is unchanged |
+| 3 | `sources/oecd/oecd-networks.md` | 3, 21, 27 | Title "OECD Enhancing the Resilience of Communication Networks"; "2025, Digital Economy Paper No. 374, May 2025"; 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`. | `The environmental sustainability of communication networks`, OECD Digital Economy Papers No. 372, 28 February 2025, 57 pages, 4,494,357 bytes, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`. p. 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split. | `[OECD-NETWORKS, p. 17]` in `corpus/00-telecom-value-chain.md`, line 68: supported by the held paper at p. 17 | **corrected 2026-12-14**: the card now describes the held paper; the key `OECD-NETWORKS` is unchanged |
+
+## The two corrections in full
+
+Both cards were rewritten to the document the repository holds. In each, the title, the publisher, the year and version, the page count, the byte count, the SHA-256 and the rights line now describe the held file; the corpus key was not changed; the body records the correction in a `Recorded correction` paragraph.
+
+- `connect-europe-2026`: the document is *State of Digital Communications 2026*, Connect Europe, February 2026, and not the European Commission CEF Digital work programme the card named. The address that serves it, `connecteurope.org/sites/default/files/2026-02/connectEU-Rapport-web-2026-onepage-v2.pdf`, answered HTTP 200, `application/pdf`, 12,124,590 bytes on 2026-12-14.
+- `oecd-networks`: the document is OECD Digital Economy Paper No. 372, *The environmental sustainability of communication networks*, 28 February 2025, and not Paper No. 374, *Enhancing the resilience of communication networks*, which the card named. The DOI `10.1787/d1cb2210-en` resolves to Paper No. 372's page, which answers HTTP 403 to a scripted client; the held file is that paper.
+
+## What this page does not do
+
+- It does not change a corpus sentence.
+- It does not decide the end state of the open row: a card that claims five categories the Standard does not have can be rewritten, or the citation can be removed. That is the owner's decision.
+- It does not cover page positions. The three position errors found in the same block were corrected on 2026-12-14 and are recorded in [card-check-queue.md](card-check-queue.md).

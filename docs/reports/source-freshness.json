@@ -1,0 +1,2412 @@
+{
+  "report": "source-freshness",
+  "schema_version": 1,
+  "reference_date": "2026-12-22",
+  "cutoff_date": "2025-06-22",
+  "base_main_sha": "c0404159d2a3e38953c1990e2fd1a8f7f5442245",
+  "scope": {
+    "read_only": "No corpus, ledger, source card, bibliography or claim-check-queue file was edited; no source was refreshed, deleted or marked unusable; no figure was changed and no replacement is proposed.",
+    "identities": "All bibliography keys, all card-only corpus keys and every keyless card referenced by a numeric ledger row or company table cell.",
+    "excluded": "Identities with zero numeric ledger rows, company cells and prose passages are listed separately and are not entries in the two freshness lists."
+  },
+  "rules": {
+    "age": "Age in months = (2026-12-22 - anchor date) in days / 30.4375, rounded to one decimal. Older than 18 months means the anchor date is before 2025-06-22.",
+    "anchor": "Use a stated publication, filing, issue or export day when given; otherwise a stated month midpoint (day 15); otherwise a stated fiscal period end when the publication year has no month and the period end is explicit; otherwise 1 July of the stated publication year. The anchor_basis field records the choice.",
+    "stated_period": "The stated publication date or fiscal period printed in the source card or bibliography; year-only entries say so.",
+    "ambiguity": "A fiscal-report entry is flagged when (a) a principal figure reference year differs from the document year, (b) a fiscal-year label gives no end date or calendar-year basis, (c) no fiscal period or basis is stated, or (d) publication and fiscal-period metadata conflict. Standards, guidance and studies are not tested for a fiscal period.",
+    "downstream": "Ledger rows are rows in docs/numbers/*.json mapped through row.card to its corpus key or card:<id>. Company cells are sourced cells in docs/reports/source-coverage.json counted once per resolved key (256 distinct sourced cells, 266 key-cell attachments). Prose passages are unique (file, line, key) citations on active non-table corpus lines that carry at least one non-year numeric token outside citations and URLs.",
+    "ordering": "Both lists and the entry array are ordered by downstream total descending, then entry id ascending.",
+    "flag_not_verdict": "Age and ambiguity are flags for re-checking; they do not delete a source, change a figure or mark a source unusable."
+  },
+  "summary": {
+    "listed_entries": 99,
+    "dependency_identities_total": 106,
+    "zero_dependency_identities": 7,
+    "source_cards_covered": 107,
+    "older_than_18_months": 43,
+    "ambiguous_fiscal_period": 34,
+    "in_both_lists": 5,
+    "in_at_least_one_list": 72,
+    "distinct_sourced_company_cells": 256,
+    "downstream": {
+      "ledger_rows": 161,
+      "company_cells": 266,
+      "prose_passages": 316,
+      "total": 743
+    }
+  },
+  "zero_dependency_omitted": [
+    "IEA",
+    "IFRS-TRANSITION-GUIDANCE",
+    "ITU-L1037",
+    "ITU-L1390",
+    "ITU-L1450",
+    "SBTI-CNZS-V2-TOR-2026",
+    "WORLD-BANK-GREENTEL"
+  ],
+  "lists": {
+    "older_than_18_months": [
+      "GHGP-S3",
+      "BT-AR-2025",
+      "VODAFONE-AR-2025",
+      "GHGP-S2",
+      "ITU-SUP57",
+      "TIM-SR-2023",
+      "TELEFONICA-AR-2023",
+      "IEA-ENERGY-AI",
+      "DT-AR-2024",
+      "GHGP-CORP",
+      "GSMA-MNZ-2025",
+      "IFRS-S2",
+      "BT-ESG-2025",
+      "CORDELLA-2021",
+      "GHGP-ICT",
+      "TPT",
+      "card:gsmai-going-green-4e-2025",
+      "EU-DC-2024",
+      "GHGP-FAQ",
+      "GHGP-PRODUCT",
+      "GHGP-S3-GUIDE",
+      "NGMN-ESR",
+      "TIM-AR-2024",
+      "VODAFONE-ESG-2025",
+      "ADEME-ARCEP",
+      "BIESER-2024",
+      "BT-CRP-2025",
+      "BT-METHOD-2025",
+      "BT-SCOPE3-2025",
+      "CSRD-2022-2464",
+      "ESRS-2023-2772",
+      "GSMA-CIRC",
+      "GSMA-MNZ-2024",
+      "GSMAI-EE",
+      "ITU-L1024",
+      "ITU-L1410",
+      "ITU-L1420",
+      "ITU-L1470",
+      "ITU-L1480",
+      "JRC-2020",
+      "OECD-NETWORKS",
+      "SBTI-ICT",
+      "UNCTAD-DER-2024"
+    ],
+    "ambiguous_fiscal_period": [
+      "CELLNEX-2025",
+      "EQUINIX-2025",
+      "ORANGE-URD-2025",
+      "ATT-2025",
+      "TMOBILE-2025",
+      "DT-AR-2025",
+      "TELEFONICA-AR-2025",
+      "VERIZON-2025",
+      "TIM-AR-2025",
+      "VERIZON-2024",
+      "EQUINIX-REPORT-2025",
+      "CELLNEX-2024",
+      "TIM-SR-2023",
+      "TELEFONICA-AR-2023",
+      "DT-AR-2024",
+      "AMERICAN-TOWER-2025",
+      "IHS-2025",
+      "TIM-CTP-2026",
+      "TMOBILE-CRR-2025",
+      "VERIZON-EMISSIONS",
+      "BT-AR-2026",
+      "TELEFONICA-AENOR-2025",
+      "ATT-GHG-2025",
+      "TIM-AR-2024",
+      "VODAFONE-ESG-2025",
+      "card:telefonica-cdp-climate-response-2026",
+      "card:telekom-climate-transition-plan-2025",
+      "CHUNGHWA-2025",
+      "DT-CR-2025",
+      "KDDI-2025",
+      "TELE2-2025",
+      "TELENOR-2025",
+      "TELIA-AR-2025",
+      "card:telekom-cdp-climate-response-2025"
+    ]
+  },
+  "entries": [
+    {
+      "id": "DESNZ-2026",
+      "key": "DESNZ-2026",
+      "cards": [
+        "desnz-2026-methodology",
+        "desnz-2026"
+      ],
+      "document_type": "Conversion factors and methodology",
+      "stated_period": "Published 11 June 2026; updated 31 July 2026",
+      "anchor_date": "2026-06-11",
+      "anchor_precision": "day",
+      "anchor_basis": "published 11 June 2026; updated 31 July 2026",
+      "age_months": 6.4,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 57,
+        "company_cells": 0,
+        "prose_passages": 9,
+        "total": 66
+      }
+    },
+    {
+      "id": "ESRS-2026-1563",
+      "key": "ESRS-2026-1563",
+      "cards": [
+        "esrs-2026-1563"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Regulation of 3 July 2026; OJ 21 September 2026",
+      "anchor_date": "2026-09-21",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L, 2026/1563, 21.9.2026; regulation dated 3 July 2026",
+      "age_months": 3.0,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 34,
+        "total": 34
+      }
+    },
+    {
+      "id": "GHGP-S3",
+      "key": "GHGP-S3",
+      "cards": [
+        "ghgp-scope3-standard-2011"
+      ],
+      "document_type": "Standard",
+      "stated_period": "September 2011 (first edition)",
+      "anchor_date": "2011-09-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "September 2011 edition",
+      "age_months": 183.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 34,
+        "total": 34
+      }
+    },
+    {
+      "id": "CELLNEX-2025",
+      "key": "CELLNEX-2025",
+      "cards": [
+        "cellnex-2025",
+        "cellnex-integrated-annual-report-2025"
+      ],
+      "document_type": "Integrated annual report",
+      "stated_period": "Financial year 2025 (no end date stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "fiscal year label 'financial year 2025' gives no end date or calendar-year basis"
+      ],
+      "downstream": {
+        "ledger_rows": 7,
+        "company_cells": 19,
+        "prose_passages": 6,
+        "total": 32
+      }
+    },
+    {
+      "id": "EQUINIX-2025",
+      "key": "EQUINIX-2025",
+      "cards": [
+        "equinix-2025"
+      ],
+      "document_type": "Sustainability data summary",
+      "stated_period": "2025 data summary (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 11,
+        "company_cells": 19,
+        "prose_passages": 2,
+        "total": 32
+      }
+    },
+    {
+      "id": "ORANGE-URD-2025",
+      "key": "ORANGE-URD-2025",
+      "cards": [
+        "orange-urd-2025"
+      ],
+      "document_type": "Universal registration document",
+      "stated_period": "2025 registration document (no period end stated); filed 2 April 2026",
+      "anchor_date": "2026-04-02",
+      "anchor_precision": "day",
+      "anchor_basis": "filed 2 April 2026",
+      "age_months": 8.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 24,
+        "prose_passages": 3,
+        "total": 30
+      }
+    },
+    {
+      "id": "ATT-2025",
+      "key": "ATT-2025",
+      "cards": [
+        "att-2025",
+        "att-crkpi-2025"
+      ],
+      "document_type": "Sustainability update",
+      "stated_period": "2025 report (no fiscal end date or calendar basis stated); July 2026 update; KPI page fetched 10 December 2026",
+      "anchor_date": "2026-07-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "July 2026 edition",
+      "age_months": 5.3,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 24,
+        "prose_passages": 2,
+        "total": 29
+      }
+    },
+    {
+      "id": "GSMA-MNZ-2026",
+      "key": "GSMA-MNZ-2026",
+      "cards": [
+        "gsma-mnz-2026"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published July 2026",
+      "anchor_date": "2026-07-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "sixth annual assessment, July 2026",
+      "age_months": 5.3,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 27,
+        "total": 29
+      }
+    },
+    {
+      "id": "TMOBILE-2025",
+      "key": "TMOBILE-2025",
+      "cards": [
+        "tmobile-2025"
+      ],
+      "document_type": "Sustainability data tables",
+      "stated_period": "2025 data tables (no fiscal end date or calendar basis stated); 2026 edition; published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 22,
+        "prose_passages": 5,
+        "total": 29
+      }
+    },
+    {
+      "id": "BT-AR-2025",
+      "key": "BT-AR-2025",
+      "cards": [
+        "bt-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Fiscal year ended 31 March 2025; published 9 June 2025",
+      "anchor_date": "2025-06-09",
+      "anchor_precision": "day",
+      "anchor_basis": "published 9 June 2025",
+      "age_months": 18.4,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 21,
+        "prose_passages": 4,
+        "total": 26
+      }
+    },
+    {
+      "id": "DT-AR-2025",
+      "key": "DT-AR-2025",
+      "cards": [
+        "dt-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Financial year 2025 (no end date stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "fiscal year label 'financial year 2025' gives no end date or calendar-year basis"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 19,
+        "prose_passages": 4,
+        "total": 24
+      }
+    },
+    {
+      "id": "VODAFONE-AR-2025",
+      "key": "VODAFONE-AR-2025",
+      "cards": [
+        "vodafone-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Fiscal year ended 31 March 2025; published 2025 (year only)",
+      "anchor_date": "2025-03-31",
+      "anchor_precision": "fiscal_period_end",
+      "anchor_basis": "fiscal year ended 31 March 2025; publication year 2025 only",
+      "age_months": 20.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 21,
+        "prose_passages": 3,
+        "total": 24
+      }
+    },
+    {
+      "id": "TELEFONICA-AR-2025",
+      "key": "TELEFONICA-AR-2025",
+      "cards": [
+        "telefonica-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "2025 report (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 19,
+        "prose_passages": 3,
+        "total": 23
+      }
+    },
+    {
+      "id": "VERIZON-2025",
+      "key": "VERIZON-2025",
+      "cards": [
+        "verizon-2025"
+      ],
+      "document_type": "Assurance report",
+      "stated_period": "Review report dated 23 June 2026 on 2025 environmental metrics (no reporting period end or basis stated)",
+      "anchor_date": "2026-06-23",
+      "anchor_precision": "day",
+      "anchor_basis": "review report dated 23 June 2026",
+      "age_months": 6.0,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no reporting period end or calendar basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 5,
+        "company_cells": 14,
+        "prose_passages": 4,
+        "total": 23
+      }
+    },
+    {
+      "id": "TIM-AR-2025",
+      "key": "TIM-AR-2025",
+      "cards": [
+        "tim-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "2025 report (no fiscal end date or calendar basis stated); approved 11 March 2026; published 2026",
+      "anchor_date": "2026-03-11",
+      "anchor_precision": "day",
+      "anchor_basis": "approved 11 March 2026",
+      "age_months": 9.4,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 14,
+        "prose_passages": 4,
+        "total": 22
+      }
+    },
+    {
+      "id": "GHGP-S2",
+      "key": "GHGP-S2",
+      "cards": [
+        "ghgp-scope2-guidance-2015"
+      ],
+      "document_type": "Guidance",
+      "stated_period": "January 2015 (2015 edition)",
+      "anchor_date": "2015-01-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "January 2015 edition",
+      "age_months": 143.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 18,
+        "total": 18
+      }
+    },
+    {
+      "id": "VERIZON-2024",
+      "key": "VERIZON-2024",
+      "cards": [
+        "verizon-2024"
+      ],
+      "document_type": "Responsible business update",
+      "stated_period": "2024 update (no fiscal period stated); published 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2024 differs from document year 2025",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 10,
+        "prose_passages": 1,
+        "total": 13
+      }
+    },
+    {
+      "id": "EQUINIX-REPORT-2025",
+      "key": "EQUINIX-REPORT-2025",
+      "cards": [
+        "equinix-report-2025"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "2025 report (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 5,
+        "prose_passages": 3,
+        "total": 12
+      }
+    },
+    {
+      "id": "CELLNEX-2024",
+      "key": "CELLNEX-2024",
+      "cards": [
+        "cellnex-2024",
+        "cellnex-integrated-annual-report-2024"
+      ],
+      "document_type": "Integrated annual report",
+      "stated_period": "Financial year 2024 (no end date stated); published 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2024 differs from document year 2025",
+        "fiscal year label 'financial year 2024' gives no end date or calendar-year basis"
+      ],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 5,
+        "prose_passages": 2,
+        "total": 11
+      }
+    },
+    {
+      "id": "ITU-SUP57",
+      "key": "ITU-SUP57",
+      "cards": [
+        "itu-sup57-2023"
+      ],
+      "document_type": "Technical supplement",
+      "stated_period": "Approved June 2023 (L Suppl. 57, 06/2023)",
+      "anchor_date": "2023-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "approved June 2023",
+      "age_months": 42.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 11,
+        "total": 11
+      }
+    },
+    {
+      "id": "TIM-SR-2023",
+      "key": "TIM-SR-2023",
+      "cards": [
+        "tim-sr-2023"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "2023 report (no fiscal end date or calendar basis stated); published 26 March 2024",
+      "anchor_date": "2024-03-26",
+      "anchor_precision": "day",
+      "anchor_basis": "published 26 March 2024",
+      "age_months": 32.9,
+      "older_than_18_months": true,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2023 differs from document year 2024",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 5,
+        "prose_passages": 3,
+        "total": 11
+      }
+    },
+    {
+      "id": "SBTI-CNZS-V2",
+      "key": "SBTI-CNZS-V2",
+      "cards": [
+        "sbti-cnzs-v2-2026",
+        "sbti-cnzs-v2-main-changes-2026"
+      ],
+      "document_type": "Standard and change note",
+      "stated_period": "Version history dated 11 June 2026; main changes document released 11 June 2026",
+      "anchor_date": "2026-06-11",
+      "anchor_precision": "day",
+      "anchor_basis": "version history dated 11 June 2026",
+      "age_months": 6.4,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 10,
+        "total": 10
+      }
+    },
+    {
+      "id": "TELEFONICA-AR-2023",
+      "key": "TELEFONICA-AR-2023",
+      "cards": [
+        "telefonica-ar-2023"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "2023 report (no fiscal end date or calendar basis stated); published 2024 (year only)",
+      "anchor_date": "2024-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2024 only; midpoint 1 July",
+      "age_months": 29.7,
+      "older_than_18_months": true,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2023 differs from document year 2024",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 5,
+        "prose_passages": 2,
+        "total": 10
+      }
+    },
+    {
+      "id": "BT-CDP-2025",
+      "key": "BT-CDP-2025",
+      "cards": [
+        "bt-cdp-climate-response-2025"
+      ],
+      "document_type": "CDP questionnaire",
+      "stated_period": "Reporting year ended 30 March 2025; CDP 2025 cycle; export dated 5 September 2025",
+      "anchor_date": "2025-09-05",
+      "anchor_precision": "day",
+      "anchor_basis": "export dated 5 September 2025",
+      "age_months": 15.5,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 6,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 8
+      }
+    },
+    {
+      "id": "CSRD-2026-470",
+      "key": "CSRD-2026-470",
+      "cards": [
+        "csrd-2026-470"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Directive of 24 February 2026; OJ 26 February 2026",
+      "anchor_date": "2026-02-26",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L, 2026/470, 26.2.2026; directive dated 24 February 2026",
+      "age_months": 9.8,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 8,
+        "total": 8
+      }
+    },
+    {
+      "id": "GHGP-S3-P1-2026",
+      "key": "GHGP-S3-P1-2026",
+      "cards": [
+        "ghgp-s3-p1-2026"
+      ],
+      "document_type": "Draft progress update",
+      "stated_period": "Published March 2026",
+      "anchor_date": "2026-03-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "March 2026 progress update",
+      "age_months": 9.3,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 8,
+        "total": 8
+      }
+    },
+    {
+      "id": "IEA-ENERGY-AI",
+      "key": "IEA-ENERGY-AI",
+      "cards": [
+        "iea-energy-ai"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 10 April 2025",
+      "anchor_date": "2025-04-10",
+      "anchor_precision": "day",
+      "anchor_basis": "10 April 2025",
+      "age_months": 20.4,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 0,
+        "prose_passages": 4,
+        "total": 8
+      }
+    },
+    {
+      "id": "DT-AR-2024",
+      "key": "DT-AR-2024",
+      "cards": [
+        "dt-ar-2024"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Financial year ended 31 December 2024; published 2025 (year only)",
+      "anchor_date": "2024-12-31",
+      "anchor_precision": "fiscal_period_end",
+      "anchor_basis": "financial year ended 31 December 2024; publication year 2025 only",
+      "age_months": 23.7,
+      "older_than_18_months": true,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2024 differs from document year 2025"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 5,
+        "prose_passages": 1,
+        "total": 7
+      }
+    },
+    {
+      "id": "AMERICAN-TOWER-2025",
+      "key": "AMERICAN-TOWER-2025",
+      "cards": [
+        "american-tower-energy-ghg-data-supplement-2025",
+        "american-tower-sustainability-report-2025"
+      ],
+      "document_type": "Sustainability report and data supplement",
+      "stated_period": "Fiscal year ended 31 December 2025; published 2025 (year only)",
+      "anchor_date": "2025-12-31",
+      "anchor_precision": "fiscal_period_end",
+      "anchor_basis": "fiscal year ended 31 December 2025; publication year 2025 only",
+      "age_months": 11.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "publication year 2025 conflicts with fiscal year ended 31 December 2025"
+      ],
+      "downstream": {
+        "ledger_rows": 5,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 6
+      }
+    },
+    {
+      "id": "GHGP-CORP",
+      "key": "GHGP-CORP",
+      "cards": [
+        "ghgp-corp-2004"
+      ],
+      "document_type": "Standard",
+      "stated_period": "March 2004 (revised edition)",
+      "anchor_date": "2004-03-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "revised edition, March 2004",
+      "age_months": 273.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 6,
+        "total": 6
+      }
+    },
+    {
+      "id": "IHS-2025",
+      "key": "IHS-2025",
+      "cards": [
+        "ihs-towers-sustainability-report-2025"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "Reporting period 1 January to 31 December 2025; published May 2026 (bibliography says 2025)",
+      "anchor_date": "2026-05-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "card says published May 2026; bibliography says 2025",
+      "age_months": 7.3,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "publication year conflict: bibliography says 2025, card says published May 2026"
+      ],
+      "downstream": {
+        "ledger_rows": 4,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 6
+      }
+    },
+    {
+      "id": "SBTI-CNZ-V2-CLAR-2026",
+      "key": "SBTI-CNZ-V2-CLAR-2026",
+      "cards": [
+        "sbti-cnz-v2-clar-2026"
+      ],
+      "document_type": "Consultation announcement",
+      "stated_period": "Published 10 December 2026",
+      "anchor_date": "2026-12-10",
+      "anchor_precision": "day",
+      "anchor_basis": "blog post dated 10 December 2026",
+      "age_months": 0.4,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 6,
+        "total": 6
+      }
+    },
+    {
+      "id": "GHGP-CS-P1-2025",
+      "key": "GHGP-CS-P1-2025",
+      "cards": [
+        "ghgp-cs-p1-2025"
+      ],
+      "document_type": "Draft progress update",
+      "stated_period": "Published December 2025",
+      "anchor_date": "2025-12-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "December 2025 draft progress update",
+      "age_months": 12.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 5,
+        "total": 5
+      }
+    },
+    {
+      "id": "TIM-CTP-2026",
+      "key": "TIM-CTP-2026",
+      "cards": [
+        "tim-climate-transition-plan-2026"
+      ],
+      "document_type": "Climate transition plan",
+      "stated_period": "2026 climate transition plan; 2024 base year and 2025 plan-perimeter inventory; no reporting period end stated",
+      "anchor_date": "2026-07-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "July 2026 edition",
+      "age_months": 5.3,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference years 2024, 2025 differ from document year 2026",
+        "no reporting period end stated; plan cites a 2024 base and 2025 inventory"
+      ],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 5,
+        "prose_passages": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "TMOBILE-CRR-2025",
+      "key": "TMOBILE-CRR-2025",
+      "cards": [
+        "tmobile-crr-2025"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "2025 report (no fiscal end date or calendar basis stated); published 2026 (year only); accessed 5 December 2026",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 5,
+        "prose_passages": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "VERIZON-EMISSIONS",
+      "key": "VERIZON-EMISSIONS",
+      "cards": [
+        "verizon-emissions"
+      ],
+      "document_type": "Emissions reporting web page",
+      "stated_period": "Live reporting page (no fixed fiscal period stated); reports 2025 progress; accessed 5 December 2026",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "live page gives no fixed reporting period end or calendar basis"
+      ],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 5,
+        "prose_passages": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "BT-AR-2026",
+      "key": "BT-AR-2026",
+      "cards": [
+        "bt-ar-2026"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "FY26 report restating FY25 (no fiscal year end date stated); published 4 June 2026",
+      "anchor_date": "2026-06-04",
+      "anchor_precision": "day",
+      "anchor_basis": "published 4 June 2026",
+      "age_months": 6.6,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "fiscal year labels FY26 and FY25 give no end date or calendar basis"
+      ],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 4
+      }
+    },
+    {
+      "id": "GSMA-MNZ-2025",
+      "key": "GSMA-MNZ-2025",
+      "cards": [
+        "gsma-mnz-2025"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published June 2025",
+      "anchor_date": "2025-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "fifth annual assessment, June 2025",
+      "age_months": 18.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 4
+      }
+    },
+    {
+      "id": "IFRS-S2",
+      "key": "IFRS-S2",
+      "cards": [
+        "ifrs-s2"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Standard June 2023; transition guidance June 2025; card year 2026",
+      "anchor_date": "2023-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "standard dated June 2023",
+      "age_months": 42.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 4,
+        "total": 4
+      }
+    },
+    {
+      "id": "TELEFONICA-AENOR-2025",
+      "key": "TELEFONICA-AENOR-2025",
+      "cards": [
+        "telefonica-aenor-2025"
+      ],
+      "document_type": "Verification statement",
+      "stated_period": "Verification of 2025 GHG inventory (no period end stated); statement dated 4 March 2026",
+      "anchor_date": "2026-03-04",
+      "anchor_precision": "day",
+      "anchor_basis": "verification statement dated 4 March 2026",
+      "age_months": 9.6,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "verification statement names a 2025 inventory without a fiscal end date or calendar basis"
+      ],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 4
+      }
+    },
+    {
+      "id": "ATT-GHG-2025",
+      "key": "ATT-GHG-2025",
+      "cards": [
+        "att-ghg-2025"
+      ],
+      "document_type": "Methodology",
+      "stated_period": "Reporting year 2025 (calendar year); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 3
+      }
+    },
+    {
+      "id": "BT-ESG-2025",
+      "key": "BT-ESG-2025",
+      "cards": [
+        "bt-esg-2025"
+      ],
+      "document_type": "ESG addendum",
+      "stated_period": "Period 1 April 2024 to 31 March 2025; published 5 June 2025",
+      "anchor_date": "2025-06-05",
+      "anchor_precision": "day",
+      "anchor_basis": "published 5 June 2025",
+      "age_months": 18.6,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "CORDELLA-2021",
+      "key": "CORDELLA-2021",
+      "cards": [
+        "cordella-2021"
+      ],
+      "document_type": "Journal article",
+      "stated_period": "Published 2021 (year only)",
+      "anchor_date": "2021-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2021 only; midpoint 1 July",
+      "age_months": 65.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 3
+      }
+    },
+    {
+      "id": "GHGP-ICT",
+      "key": "GHGP-ICT",
+      "cards": [
+        "ghgp-ict-sector-guidance-2017"
+      ],
+      "document_type": "Sector guidance",
+      "stated_period": "Published July 2017",
+      "anchor_date": "2017-07-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "July 2017 edition",
+      "age_months": 113.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "GHGP-ISO-2026",
+      "key": "GHGP-ISO-2026",
+      "cards": [
+        "ghgp-iso-2026"
+      ],
+      "document_type": "Announcement",
+      "stated_period": "29 July 2026 (announcement with Standard Development Plan v2.0)",
+      "anchor_date": "2026-07-29",
+      "anchor_precision": "day",
+      "anchor_basis": "announcement dated 29 July 2026",
+      "age_months": 4.8,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "IEA-KEY-AI-2026",
+      "key": "IEA-KEY-AI-2026",
+      "cards": [
+        "iea-key-ai-2026"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 16 April 2026",
+      "anchor_date": "2026-04-16",
+      "anchor_precision": "day",
+      "anchor_basis": "16 April 2026",
+      "age_months": 8.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 3
+      }
+    },
+    {
+      "id": "ITU-SUP64",
+      "key": "ITU-SUP64",
+      "cards": [
+        "itu-sup64"
+      ],
+      "document_type": "Technical supplement",
+      "stated_period": "June 2026 (L Suppl. 64, 06/2026)",
+      "anchor_date": "2026-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "June 2026 supplement",
+      "age_months": 6.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "TPT",
+      "key": "TPT",
+      "cards": [
+        "tpt-disclosure-framework-2023"
+      ],
+      "document_type": "Disclosure framework",
+      "stated_period": "October 2023 disclosure framework; sector guidance April 2024",
+      "anchor_date": "2023-10-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "October 2023 disclosure framework",
+      "age_months": 38.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "card:gsmai-going-green-4e-2025",
+      "key": null,
+      "cards": [
+        "gsmai-going-green-4e-2025"
+      ],
+      "document_type": "Benchmark report",
+      "stated_period": "Published March 2025",
+      "anchor_date": "2025-03-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "fourth edition, March 2025",
+      "age_months": 21.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 3,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 3
+      }
+    },
+    {
+      "id": "ECO-RATING",
+      "key": "ECO-RATING",
+      "cards": [
+        "ecorating-methodology",
+        "ecorating-statistics-2025"
+      ],
+      "document_type": "Methodology and statistics",
+      "stated_period": "Statistics report V2 dated 20 November 2025; companion methodology card Release 05 published 20 December 2023 (updated 2024)",
+      "anchor_date": "2025-11-20",
+      "anchor_precision": "day",
+      "anchor_basis": "statistics report V2 dated 20 November 2025",
+      "age_months": 13.0,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "ESRS-VC-2026-1560",
+      "key": "ESRS-VC-2026-1560",
+      "cards": [
+        "esrs-vc-2026-1560"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Regulation of 3 July 2026; OJ 21 September 2026",
+      "anchor_date": "2026-09-21",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L, 2026/1560, 21.9.2026; regulation dated 3 July 2026",
+      "age_months": 3.0,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "EU-DC-2024",
+      "key": "EU-DC-2024",
+      "cards": [
+        "eu-dc-2024"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "OJ publication 14 March 2024",
+      "anchor_date": "2024-03-14",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ publication date 14 March 2024",
+      "age_months": 33.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "GHGP-FAQ",
+      "key": "GHGP-FAQ",
+      "cards": [
+        "ghgp-faq"
+      ],
+      "document_type": "FAQ guidance",
+      "stated_period": "Published June 2022",
+      "anchor_date": "2022-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "June 2022 edition",
+      "age_months": 54.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "GHGP-PRODUCT",
+      "key": "GHGP-PRODUCT",
+      "cards": [
+        "ghgp-product-standard-2011"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Published September 2011",
+      "anchor_date": "2011-09-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "September 2011 edition",
+      "age_months": 183.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "GHGP-S3-GUIDE",
+      "key": "GHGP-S3-GUIDE",
+      "cards": [
+        "ghgp-scope3-calculation-guidance-2013"
+      ],
+      "document_type": "Technical guidance",
+      "stated_period": "2013 edition",
+      "anchor_date": "2013-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2013 only; midpoint 1 July",
+      "age_months": 161.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "ISO-IEC-30134-2",
+      "key": "ISO-IEC-30134-2",
+      "cards": [
+        "iso-30134-2"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "NGMN-ESR",
+      "key": "NGMN-ESR",
+      "cards": [
+        "ngmn-esr"
+      ],
+      "document_type": "Industry guidance",
+      "stated_period": "Published 20 May 2025",
+      "anchor_date": "2025-05-20",
+      "anchor_precision": "day",
+      "anchor_basis": "version 1.0, 20 May 2025",
+      "age_months": 19.1,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "PCAF",
+      "key": "PCAF",
+      "cards": [
+        "pcaf-2025"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Third edition, December 2025 (posted January 2026)",
+      "anchor_date": "2025-12-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "third edition dated December 2025 on its cover",
+      "age_months": 12.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "SBTI-CNZS",
+      "key": "SBTI-CNZS",
+      "cards": [
+        "sbti-cnzs-2026"
+      ],
+      "document_type": "Standard",
+      "stated_period": "Version 1.3.2, November 2026",
+      "anchor_date": "2026-11-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "version 1.3.2, November 2026",
+      "age_months": 1.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "TIM-AR-2024",
+      "key": "TIM-AR-2024",
+      "cards": [
+        "tim-ar-2024"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "2024 report (no fiscal end date or calendar basis stated); approved 5 March 2025; published 2025",
+      "anchor_date": "2025-03-05",
+      "anchor_precision": "day",
+      "anchor_basis": "approved 5 March 2025",
+      "age_months": 21.6,
+      "older_than_18_months": true,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2024 differs from document year 2025",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "VODAFONE-ESG-2025",
+      "key": "VODAFONE-ESG-2025",
+      "cards": [
+        "vodafone-esg-2025"
+      ],
+      "document_type": "ESG addendum",
+      "stated_period": "Vodafone fiscal year 2025 (no end date stated; file name carries fy26); published 3 June 2025",
+      "anchor_date": "2025-06-03",
+      "anchor_precision": "day",
+      "anchor_basis": "published 3 June 2025",
+      "age_months": 18.6,
+      "older_than_18_months": true,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "fiscal year 2025 gives no end date; source file name carries fy26"
+      ],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "card:telefonica-cdp-climate-response-2026",
+      "key": null,
+      "cards": [
+        "telefonica-cdp-climate-response-2026"
+      ],
+      "document_type": "CDP questionnaire",
+      "stated_period": "Reporting year ended 31 December 2025; CDP 2026 cycle; published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026"
+      ],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "card:telekom-climate-transition-plan-2025",
+      "key": null,
+      "cards": [
+        "telekom-climate-transition-plan-2025"
+      ],
+      "document_type": "Climate transition plan chapter",
+      "stated_period": "CR Report 2025 climate chapter (no reporting period end stated); cites 2023 and 2025 figures; published 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2023 differs from document year 2025",
+        "no reporting period end or calendar basis stated; chapter carries 2023 and 2025 figures"
+      ],
+      "downstream": {
+        "ledger_rows": 2,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "ADEME-ARCEP",
+      "key": "ADEME-ARCEP",
+      "cards": [
+        "adem-arcep-2025-update",
+        "adem-arcep"
+      ],
+      "document_type": "Government study",
+      "stated_period": "January 2025 update; companion earlier 2023 card",
+      "anchor_date": "2025-01-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "January 2025 update",
+      "age_months": 23.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "BIESER-2024",
+      "key": "BIESER-2024",
+      "cards": [
+        "bieser-2024"
+      ],
+      "document_type": "Journal article",
+      "stated_period": "Published 2024 (year only)",
+      "anchor_date": "2024-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2024 only; midpoint 1 July",
+      "age_months": 29.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "BT-CRP-2025",
+      "key": "BT-CRP-2025",
+      "cards": [
+        "bt-crp-2025"
+      ],
+      "document_type": "Carbon reduction plan",
+      "stated_period": "Fiscal year ended 31 March 2025; published June 2025",
+      "anchor_date": "2025-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "June 2025",
+      "age_months": 18.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "BT-METHOD-2025",
+      "key": "BT-METHOD-2025",
+      "cards": [
+        "bt-method-2025"
+      ],
+      "document_type": "Methodology",
+      "stated_period": "Published 23 May 2025",
+      "anchor_date": "2025-05-23",
+      "anchor_precision": "day",
+      "anchor_basis": "published 23 May 2025",
+      "age_months": 19.0,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "BT-SCOPE3-2025",
+      "key": "BT-SCOPE3-2025",
+      "cards": [
+        "bt-scope3-2025"
+      ],
+      "document_type": "Methodology",
+      "stated_period": "Published June 2025",
+      "anchor_date": "2025-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "June 2025",
+      "age_months": 18.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "CHUNGHWA-2025",
+      "key": "CHUNGHWA-2025",
+      "cards": [
+        "chunghwa-2025"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "Covering 2025 (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "CKH-GHG",
+      "key": "CKH-GHG",
+      "cards": [
+        "ckh-ghg"
+      ],
+      "document_type": "Reporting criteria",
+      "stated_period": "Published 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "CONNECT-EUROPE-2026",
+      "key": "CONNECT-EUROPE-2026",
+      "cards": [
+        "connect-europe-2026"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published February 2026",
+      "anchor_date": "2026-02-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "February 2026",
+      "age_months": 10.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "CSRD-2022-2464",
+      "key": "CSRD-2022-2464",
+      "cards": [
+        "csrd-2022-2464"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Directive of 14 December 2022; OJ 16 December 2022",
+      "anchor_date": "2022-12-16",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L 322, 16.12.2022; directive dated 14 December 2022",
+      "age_months": 48.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "DT-CR-2025",
+      "key": "DT-CR-2025",
+      "cards": [
+        "dt-cr-2025"
+      ],
+      "document_type": "Sustainability report",
+      "stated_period": "2025 report (no fiscal period stated); published 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ERICSSON-RAN",
+      "key": "ERICSSON-RAN",
+      "cards": [
+        "ericsson-ran"
+      ],
+      "document_type": "Industry report",
+      "stated_period": "Published June 2026",
+      "anchor_date": "2026-06-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "June 2026",
+      "age_months": 6.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ESRS-2023-2772",
+      "key": "ESRS-2023-2772",
+      "cards": [
+        "esrs-2023-2772"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Regulation of 31 July 2023; OJ 22 December 2023",
+      "anchor_date": "2023-12-22",
+      "anchor_precision": "day",
+      "anchor_basis": "OJ L, 2023/2772, 22.12.2023; regulation dated 31 July 2023",
+      "age_months": 36.0,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "EU-ACCT-2013-34-2026",
+      "key": "EU-ACCT-2013-34-2026",
+      "cards": [
+        "eu-accounting-directive-2013-34-consolidated-2026"
+      ],
+      "document_type": "Directive",
+      "stated_period": "Consolidated text of 18 March 2026 (directive of 26 June 2013)",
+      "anchor_date": "2026-03-18",
+      "anchor_precision": "day",
+      "anchor_basis": "consolidated text of 18 March 2026; directive dated 26 June 2013",
+      "age_months": 9.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "EU-DC-RATING-2026",
+      "key": "EU-DC-RATING-2026",
+      "cards": [
+        "eu-dc-rating-2026"
+      ],
+      "document_type": "Regulation",
+      "stated_period": "Adopted 21 September 2026; not yet published in OJ",
+      "anchor_date": "2026-09-21",
+      "anchor_precision": "day",
+      "anchor_basis": "adopted 21 September 2026; not yet published in OJ",
+      "age_months": 3.0,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GHGP-ISB-2026-25",
+      "key": "GHGP-ISB-2026-25",
+      "cards": [
+        "ghgp-isb-2026-25"
+      ],
+      "document_type": "Meeting summary",
+      "stated_period": "Meeting 18 November 2026; published 17 December 2026",
+      "anchor_date": "2026-12-17",
+      "anchor_precision": "day",
+      "anchor_basis": "published 17 December 2026 (meeting 18 November 2026)",
+      "age_months": 0.2,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GHGP-S2-OUTCOMES-2026",
+      "key": "GHGP-S2-OUTCOMES-2026",
+      "cards": [
+        "ghgp-s2-outcomes-2026"
+      ],
+      "document_type": "Workshop outcomes",
+      "stated_period": "Published 10 November 2026",
+      "anchor_date": "2026-11-10",
+      "anchor_precision": "day",
+      "anchor_basis": "10 November 2026",
+      "age_months": 1.4,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GHGP-S3-ISO-2026",
+      "key": "GHGP-S3-ISO-2026",
+      "cards": [
+        "ghgp-s3-iso-2026"
+      ],
+      "document_type": "Meeting presentation",
+      "stated_period": "Published 8 October 2026",
+      "anchor_date": "2026-10-08",
+      "anchor_precision": "day",
+      "anchor_basis": "8 October 2026",
+      "age_months": 2.5,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GSMA-CIRC",
+      "key": "GSMA-CIRC",
+      "cards": [
+        "gsma-circ"
+      ],
+      "document_type": "Sector guidance",
+      "stated_period": "Published 14 March 2025",
+      "anchor_date": "2025-03-14",
+      "anchor_precision": "day",
+      "anchor_basis": "last updated 14 March 2025",
+      "age_months": 21.3,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GSMA-MNZ-2024",
+      "key": "GSMA-MNZ-2024",
+      "cards": [
+        "gsma-mnz-2024"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 2024 (year only)",
+      "anchor_date": "2024-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2024 only; midpoint 1 July",
+      "age_months": 29.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "GSMAI-EE",
+      "key": "GSMAI-EE",
+      "cards": [
+        "gsmai-going-green-2e-2023"
+      ],
+      "document_type": "Benchmark report",
+      "stated_period": "Published February 2023",
+      "anchor_date": "2023-02-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "second edition, February 2023",
+      "age_months": 46.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-EWASTE-2025",
+      "key": "ITU-EWASTE-2025",
+      "cards": [
+        "itu-e-2025"
+      ],
+      "document_type": "Policy report",
+      "stated_period": "Second edition, 2025 (year only)",
+      "anchor_date": "2025-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2025 only; midpoint 1 July",
+      "age_months": 17.7,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-L1024",
+      "key": "ITU-L1024",
+      "cards": [
+        "itu-l1024"
+      ],
+      "document_type": "Recommendation",
+      "stated_period": "January 2021 (ITU-T L.1024 01/2021)",
+      "anchor_date": "2021-01-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "ITU-T L.1024 (01/2021)",
+      "age_months": 71.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-L1410",
+      "key": "ITU-L1410",
+      "cards": [
+        "itu-l1410"
+      ],
+      "document_type": "Recommendation",
+      "stated_period": "Approved November 2024 (ITU-T L.1410 11/2024)",
+      "anchor_date": "2024-11-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "approved November 2024",
+      "age_months": 25.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-L1420",
+      "key": "ITU-L1420",
+      "cards": [
+        "itu-l1420-2012"
+      ],
+      "document_type": "Recommendation",
+      "stated_period": "Approved February 2012 (ITU-T L.1420 02/2012)",
+      "anchor_date": "2012-02-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "approved February 2012",
+      "age_months": 178.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-L1470",
+      "key": "ITU-L1470",
+      "cards": [
+        "itu-l1470-2020"
+      ],
+      "document_type": "Recommendation",
+      "stated_period": "January 2020 (ITU-T L.1470 01/2020)",
+      "anchor_date": "2020-01-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "ITU-T L.1470 (01/2020)",
+      "age_months": 83.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "ITU-L1480",
+      "key": "ITU-L1480",
+      "cards": [
+        "itu-l1480"
+      ],
+      "document_type": "Recommendation",
+      "stated_period": "December 2022; revised July 2025 (card year 2025)",
+      "anchor_date": "2022-12-15",
+      "anchor_precision": "month_midpoint",
+      "anchor_basis": "December 2022; revised July 2025",
+      "age_months": 48.2,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "JRC-2020",
+      "key": "JRC-2020",
+      "cards": [
+        "jrc-2020"
+      ],
+      "document_type": "Guidance report",
+      "stated_period": "Published 2020 (year only)",
+      "anchor_date": "2020-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2020 only; midpoint 1 July",
+      "age_months": 77.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "KDDI-2025",
+      "key": "KDDI-2025",
+      "cards": [
+        "kddi-2025"
+      ],
+      "document_type": "Integrated annual report",
+      "stated_period": "Fiscal year ended 31 March 2025 (FY25.3); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "OECD-NETWORKS",
+      "key": "OECD-NETWORKS",
+      "cards": [
+        "oecd-networks"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 28 February 2025",
+      "anchor_date": "2025-02-28",
+      "anchor_precision": "day",
+      "anchor_basis": "28 February 2025",
+      "age_months": 21.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "SBTI-ICT",
+      "key": "SBTI-ICT",
+      "cards": [
+        "sbti-ict-2020"
+      ],
+      "document_type": "Guidance",
+      "stated_period": "Published 2020 (year only)",
+      "anchor_date": "2020-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2020 only; midpoint 1 July",
+      "age_months": 77.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "TELE2-2025",
+      "key": "TELE2-2025",
+      "cards": [
+        "tele2-2025"
+      ],
+      "document_type": "Annual and sustainability report",
+      "stated_period": "Report for 2025 (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "TELENOR-2025",
+      "key": "TELENOR-2025",
+      "cards": [
+        "telenor-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Report for 2025 (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "TELIA-AR-2025",
+      "key": "TELIA-AR-2025",
+      "cards": [
+        "telia-ar-2025"
+      ],
+      "document_type": "Annual report",
+      "stated_period": "Report for 2025 (no fiscal end date or calendar basis stated); published 2026 (year only)",
+      "anchor_date": "2026-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2026 only; midpoint 1 July",
+      "age_months": 5.7,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2025 differs from document year 2026",
+        "no fiscal end date or calendar-year basis stated"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "UNCTAD-DER-2024",
+      "key": "UNCTAD-DER-2024",
+      "cards": [
+        "unctad-der-2024"
+      ],
+      "document_type": "Sector report",
+      "stated_period": "Published 2024 (year only)",
+      "anchor_date": "2024-07-01",
+      "anchor_precision": "year_midpoint",
+      "anchor_basis": "publication year 2024 only; midpoint 1 July",
+      "age_months": 29.7,
+      "older_than_18_months": true,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 0,
+        "company_cells": 0,
+        "prose_passages": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "card:telekom-cdp-climate-response-2025",
+      "key": null,
+      "cards": [
+        "telekom-cdp-climate-response-2025"
+      ],
+      "document_type": "CDP questionnaire",
+      "stated_period": "Reporting year ended 30 December 2024 as printed; CDP 2025 cycle; export dated 27 March 2026",
+      "anchor_date": "2026-03-27",
+      "anchor_precision": "day",
+      "anchor_basis": "export dated 27 March 2026",
+      "age_months": 8.9,
+      "older_than_18_months": false,
+      "period_ambiguous": true,
+      "ambiguity_reasons": [
+        "figure reference year 2024 differs from document year 2025"
+      ],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "card:vodafone-cdp-climate-response-2025",
+      "key": null,
+      "cards": [
+        "vodafone-cdp-climate-response-2025"
+      ],
+      "document_type": "CDP questionnaire",
+      "stated_period": "Reporting year ended 30 March 2025; CDP 2025 cycle; export dated 14 December 2025",
+      "anchor_date": "2025-12-14",
+      "anchor_precision": "day",
+      "anchor_basis": "export dated 14 December 2025",
+      "age_months": 12.3,
+      "older_than_18_months": false,
+      "period_ambiguous": false,
+      "ambiguity_reasons": [],
+      "downstream": {
+        "ledger_rows": 1,
+        "company_cells": 0,
+        "prose_passages": 0,
+        "total": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "candidates": [
+    {
+      "example": "Unit restatement in the emission-factors chapter",
+      "ledger": "docs/numbers/emission-factors.json",
+      "quantity": "grid electricity, per kWh",
+      "real": {
+        "cell": "E25",
+        "line": "row 25, Electricity generated",
+        "sheet": "UK electricity",
+        "source": "desnz-2026",
+        "unit": "kgCO2e per kWh",
+        "value": "0.13096"
+      },
+      "row": "ef-09"
+    },
+    {
+      "example": "Corrected value in the verification register",
+      "ledger": "docs/numbers/verification.json",
+      "quantity": "average car, per vehicle-kilometre",
+      "real": {
+        "cell": "D54",
+        "line": "row 54, Average car, Diesel column",
+        "sheet": "Passenger vehicles",
+        "source": "desnz-2026",
+        "unit": "kgCO2e per vehicle-kilometre",
+        "value": "0.17265"
+      },
+      "row": "vr-09"
+    },
+    {
+      "example": "Recipe 11, leased tower energy",
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "quantity": "energy per communications site, company-wide",
+      "real": {
+        "evidence": "at-4",
+        "line": 6,
+        "note": "company-wide operational energy per communications site, 2025 column",
+        "page": 4,
+        "quote": "Company-wide 10.9 10.6 11.0",
+        "source": "american-tower-energy-ghg-data-supplement-2025",
+        "unit": "MWh per site",
+        "value": "11.0"
+      },
+      "row": "cr-58"
+    }
+  ],
+  "checked_on": "2026-12-18",
+  "rule": "A candidate is a published value, read from a workbook cell or a recorded report page, for the same quantity as a sourced figure of the corpus. No example result is shown: results that depended on invented inputs have been removed from the chapters. A figure with no candidate is listed with a reason: no document states it, or a value of that kind is published and the register holds none.",
+  "sources": [
+    {
+      "card": "desnz-2026",
+      "file": ".verify/desnz-2026.xlsx",
+      "id": "desnz-2026",
+      "kind": "workbook",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook)",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+    },
+    {
+      "card": "american-tower-energy-ghg-data-supplement-2025",
+      "id": "american-tower-energy-ghg-data-supplement-2025",
+      "kind": "report",
+      "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922",
+      "title": "American Tower, Energy and Greenhouse Gas Emissions Data, 2025 supplement",
+      "url": "https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf"
+    },
+    {
+      "card": "iea-energy-ai",
+      "id": "iea-energy-ai",
+      "kind": "report",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "title": "IEA, Energy and AI (2025)",
+      "url": "https://www.iea.org/reports/energy-and-ai"
+    }
+  ],
+  "without": [
+    {
+      "ledger": "docs/numbers/verification.json",
+      "reason": "No cell states a consumed-electricity factor; it is the sum of the generated factor and the losses factor.",
+      "row": "vr-02",
+      "status": "no published value"
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "reason": "A published total energy: the register holds the company's report, and no second published value for the same total is recorded.",
+      "row": "cr-63",
+      "status": "no published value"
+    }
+  ]
+}

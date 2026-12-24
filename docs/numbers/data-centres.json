@@ -1,0 +1,66 @@
+{
+  "chapter": "corpus/24-data-centres-ai-demand.md",
+  "chapter_key": "S3-TEL-24",
+  "chapter_title": "Data centres and AI demand: Scope 3 accounting",
+  "checked_on": "2026-12-18",
+  "evidence": "docs/numbers/data-centres.evidence.json",
+  "page": {
+    "context": "against the text layer of <em>Energy and AI</em> (IEA, 2025), page 63, held by card <code>iea-energy-ai</code> with SHA-256 <code>3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4</code>",
+    "heading": "Every sourced number of the data-centre chapter",
+    "kicker": "Numbers · Data centres",
+    "lede": "The market figures come from an agency report and are read on its page. The worked example built on invented inputs has been removed; the formulas remain in named quantities.",
+    "note": "The 2026 update of the IEA report is served at iea.org/files only through a browser session; on 2026-12-09 the same file was taken from the IEA storage host, which carries the same GUID, and its hash matches the card. The 485 TWh is read on page 10 of that file. The worked example is labelled illustrative in the chapter, so its inputs are recorded as invented and its results as derived.",
+    "title": "Data centres and AI demand: every number, autonomous or derived · Scope 3 in Telecommunications"
+  },
+  "rows": [
+    {
+      "anchor_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
+      "card": "iea-energy-ai",
+      "corpus_text": "data-centre electricity consumption at 415 TWh in 2024",
+      "corpus_value": "415",
+      "evidence": "iea-63-415",
+      "id": "dc-01",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "PDF page 63, chapter 2",
+      "pdf_page": 63,
+      "quoted_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
+      "source_value": "415",
+      "unit": "TWh",
+      "verdict": "matches"
+    },
+    {
+      "anchor_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
+      "card": "iea-energy-ai",
+      "corpus_text": "projected 945 TWh by 2030 in its Base Case",
+      "corpus_value": "945",
+      "evidence": "iea-63-945",
+      "id": "dc-02",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "PDF page 63, chapter 2",
+      "pdf_page": 63,
+      "quoted_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
+      "source_value": "945",
+      "unit": "TWh",
+      "verdict": "matches"
+    },
+    {
+      "card": "iea-key-ai-2026",
+      "corpus_text": "put consumption at 485 TWh in 2025",
+      "corpus_value": "485",
+      "evidence": "iea-10-485",
+      "id": "dc-03",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "PDF page 10, executive summary of the 2026 update",
+      "page_read": "2026-12-11, page 10: 'roughly doubling from 485 TWh in 2025 to 950 TWh in 2030' prints 485; page read; the card's text extract was missing the figure.",
+      "pdf_page": 10,
+      "quoted_line": "consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,",
+      "source_value": "485",
+      "unit": "TWh",
+      "verdict": "matches"
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,159 @@
+{
+  "cases": {
+    "att-04": {
+      "components": [
+        {"line": "Category 1: Purchased Goods & Services 2,836,562", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 2836562},
+        {"line": "Category 2: Capital Goods 2,214,103", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 2214103},
+        {"line": "Category 3: Fuel- and Energy-Related Activities 989,006", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 989006},
+        {"line": "Category 13: Downstream Leased Assets 745,741", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 745741},
+        {"line": "Category 7: Employee Commuting 463,597", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 463597},
+        {"line": "Category 11: Use of Sold Products 325,923", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 325923},
+        {"line": "Category 4 (9): Upstream & Downstream Transportation & Distribution * 105,733", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 105733},
+        {"line": "Category 5: Waste in Operations 78,884", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 78884},
+        {"line": "Category 6: Business Travel ** 54,746", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 54746},
+        {"line": "Category 15: Investments 17,643", "source": "AT&T Basis of Calculations for GHG Emissions 2025, PDF p. 9", "value": 17643}
+      ],
+      "kind": "sum",
+      "note": "The ten printed category lines add to 7,831,938 tCO2e; the page prints no single total.",
+      "result": 7831938,
+      "unit": "tCO2e"
+    },
+    "cr-82": {
+      "denominator": {
+        "line": "portfolio of 113,801 sites - around 120k including",
+        "source": "Cellnex Integrated Annual Report 2025, PDF p. 12",
+        "value": 113801
+      },
+      "kind": "ratio",
+      "numerator": {
+        "line": "Total energy consumption 1,421,442 1,431,744 1,160,230",
+        "source": "Cellnex Integrated Annual Report 2025, PDF p. 100, 'Total energy consumption by source', 2025 column",
+        "value": 1421442
+      },
+      "precision": "One decimal: 1,421,442 / 113,801 = 12.490593... rounds to 12.5.",
+      "precision_source": "Row cr-82 sets round: 1; the two components are rows cr-63 and cr-64.",
+      "result": 12.5,
+      "tolerance": 0.05,
+      "tolerance_basis": "half of the last published decimal: 0.05 MWh per site",
+      "unit": "MWh per site"
+    },
+    "cx-01": {
+      "kind": "rounding",
+      "precision": "The page prints two decimals; the ledger publishes whole tonnes (round: 0).",
+      "precision_quote": "1,099,324.23 456,936.04 319,086.58",
+      "precision_source": "Cellnex Integrated Annual Report 2024, p. 186; OCR page 186; row cx-01 sets source_value 456936.04 and round: 0",
+      "result": 456936,
+      "source_value": 456936.04,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the last published unit: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "cx-02": {
+      "kind": "rounding",
+      "precision": "The page prints two decimals; the ledger publishes whole tonnes (round: 0).",
+      "precision_quote": "336,730.76 346,206.87 340,798.08",
+      "precision_source": "Cellnex Integrated Annual Report 2024, p. 186; OCR page 186; row cx-02 sets source_value 346206.87 and round: 0",
+      "result": 346207,
+      "source_value": 346206.87,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the last published unit: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "tef-05": {
+      "components": [
+        {
+          "line": "Scope 3 GHG emissions (tCO2e) 1,930,051 1,970,583",
+          "source": "Telefonica Annual Report 2023, PDF p. 113",
+          "value": 1970583
+        },
+        {
+          "line": "Investments”, which in 2023 amounted to 35,060 tCO2e.",
+          "source": "Telefonica Annual Report 2023, PDF p. 114",
+          "value": 35060
+        }
+      ],
+      "kind": "sum",
+      "note": "Page 113 prints the Scope 3 headline without Category 15; page 114 prints Category 15. The total including Category 15 is not printed as one line.",
+      "result": 2005643,
+      "unit": "tCO2e"
+    },
+    "tim-03": {
+      "kind": "rounding",
+      "precision": "The E1-6 table prints two decimals; the ledger publishes whole tonnes (round: 0).",
+      "precision_quote": "Gross Scope 2 Location-Based GHG emissions tCO2eq 302,249.37 350,081.45",
+      "precision_source": "TIM Annual Report 2025, PDF p. 188, E1-6 table, 2024 column; row tim-03 in docs/numbers/company-data-cards.json sets source_value 350081.45 and round: 0",
+      "result": 350081,
+      "source_value": 350081.45,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the last published unit: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "tim-04": {
+      "kind": "rounding",
+      "precision": "The E1-6 table prints two decimals; the ledger publishes whole tonnes (round: 0).",
+      "precision_quote": "Gross Scope 2 Location-Based GHG emissions tCO2eq 302,249.37 350,081.45",
+      "precision_source": "TIM Annual Report 2025, PDF p. 188, E1-6 table, 2025 column; row tim-04 in docs/numbers/company-data-cards.json sets source_value 302249.37 and round: 0",
+      "result": 302249,
+      "source_value": 302249.37,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the last published unit: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "tim-05": {
+      "kind": "rounding",
+      "precision": "The E1-6 table prints two decimals; the ledger publishes whole tonnes (round: 0).",
+      "precision_quote": "Gross Scope 1 GHG emissions tCO2eq 31,853.30 49,569.70",
+      "precision_source": "TIM Annual Report 2025, PDF p. 188, E1-6 table, 2025 column; row tim-05 in docs/numbers/company-data-cards.json sets source_value 31853.3 and round: 0",
+      "result": 31853,
+      "source_value": 31853.30,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the last published unit: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "tim-06": {
+      "components": [
+        {"line": "Location Based kgCO2 eq 408,430,773", "source": "TIM Sustainability Report 2023, PDF p. 138 (printed p. 140), [305-2] table", "value": 408430773}
+      ],
+      "divisor": 1000,
+      "kind": "conversion",
+      "note": "The table prints kilograms; the ledger prints tonnes. 1,000 kg = 1 t.",
+      "result": 408430.773,
+      "unit": "tCO2e"
+    },
+    "tim-08": {
+      "kind": "rounding",
+      "precision": "The [305-2] table prints kilograms; the ledger row is labelled 'rounded to the tonne' and publishes the whole tonne.",
+      "precision_quote": "Location Based kgCO2 eq 408,430,773; row label: TIM - Scope 2 location-based, 2023 column, rounded to the tonne",
+      "precision_source": "TIM Sustainability Report 2023, PDF p. 138 (printed p. 140), [305-2] table; row tim-08 in docs/numbers/company-data-cards.json",
+      "result": 408431,
+      "source_divisor": 1000,
+      "source_value": 408430773,
+      "tolerance": 0.5,
+      "tolerance_basis": "half of the declared tonne: 0.5 tCO2e",
+      "unit": "tCO2e"
+    },
+    "vz-06": {
+      "components": [
+        {"line": "Scope 1 greenhouse gas (GHG) emissions Metric tonnes (MT) of CO2 equivalent (CO2e)1 283,397", "source": "Verizon 2025 review report, PDF p. 3 (Appendix A p. 1)", "value": 283397},
+        {"line": "Scope 2 GHG emissions (market-based) MT of CO2e 1 878,832", "source": "Verizon 2025 review report, PDF p. 3 (Appendix A p. 1)", "value": 878832}
+      ],
+      "kind": "sum",
+      "note": "The schedule prints Scope 1 and market-based Scope 2 and no Scope 1+2 total.",
+      "result": 1162229,
+      "unit": "tCO2e"
+    },
+    "vz-07": {
+      "components": [
+        {"line": "Scope 1 greenhouse gas (GHG) emissions Metric tonnes (MT) of CO2 equivalent (CO2e)1 283,397", "source": "Verizon 2025 review report, PDF p. 3 (Appendix A p. 1)", "value": 283397},
+        {"line": "Scope 2 GHG emissions (market-based) MT of CO2e 1 878,832", "source": "Verizon 2025 review report, PDF p. 3 (Appendix A p. 1)", "value": 878832},
+        {"line": "Scope 3 GHG emissions MT of CO2e 1 11,999,234", "source": "Verizon 2025 review report, PDF p. 3 (Appendix A p. 1)", "value": 11999234}
+      ],
+      "kind": "sum",
+      "note": "The schedule prints the three scopes and no market-based total.",
+      "result": 13161463,
+      "unit": "tCO2e"
+    }
+  },
+  "description": "Declared arithmetic for ledger rows that are not a single printed number. The checker applies only these cases: an exact sum of printed components, a declared unit conversion, or a declared rounding tolerance. No other difference is accepted.",
+  "schema": 1
+}

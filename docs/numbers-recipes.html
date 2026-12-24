@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculation recipes: every number, against its source · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/docs/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/docs/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261209a">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers · Calculation recipes</p>
+    <h1>Every sourced number of the calculation recipes</h1>
+    <p class="lede">Recipes 1-3 use DESNZ 2026 factors; Recipe 11 uses the tower companies&#x27; published totals and site counts. Every invented activity, factor and example result has been removed; unit identities are stated in words.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-18 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in <code>docs/numbers/calculation-recipes.evidence.json</code> for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p class="small">Recipes 1-3 use the UK 2026 DESNZ factors, which are read from the workbook cells. The tower company figures are read from the page text, quoted in the evidence file with the table header so a reader can see which column carries the figure. Recipes 4-14 use invented factors, and the chapter says so; those rows cannot rest on a source and do not pretend to.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="matches" data-ledger-row="cr-09">
+          <td class="value-cell"><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25)<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The 2026 UK factor for electricity generated, the one recipe 1 multiplies.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-10">
+          <td class="value-cell"><code>2.58354</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>2.58354</code></td>
+          <td>worksheet &#x27;Fuels&#x27;, row 72 (cell D72)<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The diesel average biofuel blend row, per litre.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-11">
+          <td class="value-cell"><code>0.61101</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>0.61101</code></td>
+          <td>worksheet &#x27;WTT- fuels&#x27;, row 71 (cell D71)<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The well-to-tank factor for the same fuel, per litre.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-12">
+          <td class="value-cell"><code>0.03682</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.03682</code></td>
+          <td>worksheet &#x27;WTT- UK electricity&#x27;, row 19 (cell E19)<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Well-to-tank factor for UK electricity generation.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-13">
+          <td class="value-cell"><code>0.01299</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.01299</code></td>
+          <td>worksheet &#x27;Transmission and distribution&#x27;, row 22 (cell E22)<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The separate T&amp;D loss factor.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-58">
+          <td class="value-cell"><code>11.0</code><sup class="summary-link"><a href="rows.html#row-cr-58" title="Summary note for row cr-58: card, page and evidence type">note</a></sup></td>
+          <td>MWh per site</td>
+          <td><code>11.0</code></td>
+          <td>PDF page 4, table &#x27;Regional Property Segment Operational Energy Intensity by Communications Site&#x27;, 2025 column<br><span class="small">&ldquo;Company-wide 10.9 10.6 11.0&rdquo;</span></td>
+          <td><a href="sources.html">american-tower-energy-ghg-data-supplement-2025</a></td>
+          <td>matches</td>
+          <td>The 2025 column of the company-wide row.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-59">
+          <td class="value-cell"><code>2.0</code><sup class="summary-link"><a href="rows.html#row-cr-59" title="Summary note for row cr-59: card, page and evidence type">note</a></sup></td>
+          <td>MWh per site</td>
+          <td><code>2.0</code></td>
+          <td>PDF page 4, table &#x27;Regional Property Segment Operational Energy Intensity by Communications Site&#x27;, 2025 column<br><span class="small">&ldquo;Company-wide 10.9 10.6 11.0&rdquo;</span></td>
+          <td><a href="sources.html">american-tower-energy-ghg-data-supplement-2025</a></td>
+          <td>matches</td>
+          <td>The 2025 column of the Europe row.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-60">
+          <td class="value-cell"><code>1.9</code><sup class="summary-link"><a href="rows.html#row-cr-60" title="Summary note for row cr-60: card, page and evidence type">note</a></sup></td>
+          <td>MWh per site</td>
+          <td><code>1.9</code></td>
+          <td>PDF page 4, table &#x27;Regional Property Segment Operational Energy Intensity by Communications Site&#x27;, 2025 column<br><span class="small">&ldquo;Company-wide 10.9 10.6 11.0&rdquo;</span></td>
+          <td><a href="sources.html">american-tower-energy-ghg-data-supplement-2025</a></td>
+          <td>matches</td>
+          <td>The 2025 column of the U.S. and Canada row.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-61">
+          <td class="value-cell"><code>0.5</code><sup class="summary-link"><a href="rows.html#row-cr-61" title="Summary note for row cr-61: card, page and evidence type">note</a></sup></td>
+          <td>MWh per site</td>
+          <td><code>0.5</code></td>
+          <td>PDF page 4, table &#x27;Regional Property Segment Operational Energy Intensity by Communications Site&#x27;, 2025 column<br><span class="small">&ldquo;Company-wide 10.9 10.6 11.0&rdquo;</span></td>
+          <td><a href="sources.html">american-tower-energy-ghg-data-supplement-2025</a></td>
+          <td>matches</td>
+          <td>The 2025 column of the Latin America row.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-62">
+          <td class="value-cell"><code>53.1</code><sup class="summary-link"><a href="rows.html#row-cr-62" title="Summary note for row cr-62: card, page and evidence type">note</a></sup></td>
+          <td>MWh per site</td>
+          <td><code>53.1</code></td>
+          <td>PDF page 4, table &#x27;Regional Property Segment Operational Energy Intensity by Communications Site&#x27;, 2025 column<br><span class="small">&ldquo;Company-wide 10.9 10.6 11.0&rdquo;</span></td>
+          <td><a href="sources.html">american-tower-energy-ghg-data-supplement-2025</a></td>
+          <td>matches</td>
+          <td>The 2025 column of the Africa and Asia-Pacific row.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-63">
+          <td class="value-cell"><code>1421442</code><sup class="summary-link"><a href="rows.html#row-cr-63" title="Summary note for row cr-63: card, page and evidence type">note</a></sup></td>
+          <td>MWh</td>
+          <td><code>1,421,442</code></td>
+          <td>printed page 100 (PDF page 100), table &#x27;Total energy consumption by source&#x27;, 2025 column<br><span class="small">&ldquo;Total energy consumption 1,421,442 1,431,744 1,160,230&rdquo;</span></td>
+          <td><a href="sources.html">cellnex-2025</a></td>
+          <td>matches</td>
+          <td>The chapter cites p. 101; the figure is printed on page 100, whose footer reads &#x27;&lt; 100 &gt;&#x27;.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-64">
+          <td class="value-cell"><code>113801</code><sup class="summary-link"><a href="rows.html#row-cr-64" title="Summary note for row cr-64: card, page and evidence type">note</a></sup></td>
+          <td>sites</td>
+          <td><code>113801</code></td>
+          <td>PDF page 12, &#x27;portfolio of 113,801 sites&#x27;<br><span class="small">&ldquo;portfolio of 113,801 sites - around 120k including&rdquo;</span></td>
+          <td><a href="sources.html">cellnex-2025</a></td>
+          <td>matches</td>
+          <td>The chapter gives p. 101 for this count as well; the count is on page 12, and page 67 repeats it in a table.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-66">
+          <td class="value-cell"><code>3833903</code></td>
+          <td>MWh</td>
+          <td><code>3,833,903</code></td>
+          <td>PDF page 31, table &#x27;Energy consumption (MWh)&#x27;, 2025 column<br><span class="small">&ldquo;Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903&rdquo;</span></td>
+          <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
+          <td>matches</td>
+          <td>Total energy for 2025, the last column of the table.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-67">
+          <td class="value-cell"><code>37590</code></td>
+          <td>towers</td>
+          <td><code>37590</code></td>
+          <td>PDF page 4, &#x27;of 37,590 positions us as one of the largest&#x27;<br><span class="small">&ldquo;of 37,590 positions us as one of the largest&rdquo;</span></td>
+          <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
+          <td>matches</td>
+          <td>The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-69">
+          <td class="value-cell"><code>3426268</code></td>
+          <td>MWh</td>
+          <td><code>3,426,268</code></td>
+          <td>PDF page 31, table &#x27;Energy consumption (MWh)&#x27;, row &#x27;Diesel (tower)&#x27;, 2025 column<br><span class="small">&ldquo;Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903&rdquo;</span></td>
+          <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
+          <td>matches</td>
+          <td>The diesel row of the same table, 2025 column.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-82">
+          <td class="value-cell"><code>12.5</code><sup class="summary-link"><a href="rows.html#row-cr-82" title="Summary note for row cr-82: card, page and evidence type">note</a></sup></td>
+          <td>MWh</td>
+          <td><span class="small">{cr-63} / {cr-64}</span></td>
+          <td>arithmetic on cr-63 and cr-64<br><span class="small"></span></td>
+          <td><a href="sources.html">cellnex-2025</a></td>
+          <td>matches</td>
+          <td>1,421,442 MWh over 113,801 sites gives 12.49059322853050500434969816, printed as 12.5. Rounding declared in field round: 1.<br><span class="small">Chain: cr-63 (1,421,442 MWh) / cr-64 (113,801 sites) = 12.490593...; declared 12.5; equal only after rounding to 1 decimal (field round: 1). Arithmetic verified 2026-12-09: the row stays as a derived row naming its two mother rows.</span></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-83">
+          <td class="value-cell"><code>102.0</code></td>
+          <td>MWh</td>
+          <td><span class="small">{cr-66} / {cr-67}</span></td>
+          <td>arithmetic on cr-66 and cr-67<br><span class="small"></span></td>
+          <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
+          <td>matches</td>
+          <td>3,833,903 MWh over 37,590 towers gives 101.9926310188880021282255919, printed as 102.0. Rounding declared in field round: 1.<br><span class="small">Chain: cr-66 (3,833,903 MWh) / cr-67 (37,590 towers) = 101.992631...; declared 102.0; equal only after rounding to 1 decimal (field round: 1). Arithmetic verified 2026-12-09: the row stays as a derived row naming its two mother rows.</span></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-90">
+          <td class="value-cell"><code>0.07835</code></td>
+          <td>kgCO2e per tonne-kilometre</td>
+          <td><code>0.07835</code></td>
+          <td>worksheet &#x27;Freighting goods&#x27;, row 57 (cell D57)<br><span class="small">Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-91">
+          <td class="value-cell"><code>520.58</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>520.58</code></td>
+          <td>worksheet &#x27;Waste disposal&#x27;, row 52 (cell I52)<br><span class="small">Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -&gt; 2, and 520.58023 rounded half-up to 2 places is 520.58.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-92">
+          <td class="value-cell"><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>worksheet &#x27;Waste disposal&#x27;, row 59 (cell I59)<br><span class="small">Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-93">
+          <td class="value-cell"><code>0.15282</code></td>
+          <td>kgCO2e per passenger-kilometre</td>
+          <td><code>0.15282</code></td>
+          <td>worksheet &#x27;Business travel- air&#x27;, row 27 (cell E27)<br><span class="small">Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">A superscript <strong>note</strong> on a published number opens its row in the <a href="rows.html">row table</a> on this site, with the card, page and evidence type.</p>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/20-calculation-recipes.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

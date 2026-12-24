@@ -1,0 +1,18 @@
+{
+  "chapter": "corpus/23-esrs-e1-1-transition-plan.md",
+  "chapter_key": "S3-TEL-23",
+  "chapter_title": "ESRS E1-1: the climate transition plan disclosure",
+  "checked_on": "2026-12-18",
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent.",
+  "page": {
+    "context": "against a worked example whose figures the chapter itself declares invented; there is no external source to read them in",
+    "heading": "No sourced number remains in the E1-1 chapter",
+    "kicker": "Numbers · ESRS E1-1",
+    "lede": "The worked reconciliations were built entirely on invented figures and have been removed. The chapter states the E1-8, E1-6 and E1-1 bridge in named quantities, with no example result.",
+    "note": "This chapter has no autonomous figure: the two worked examples are invented, and the citations point to the legal text of ESRS E1-1, not to a data table. Percentages in the prose are not in the ledger because the scanner counts only quantities with a unit. The derived rows are still checkable: each formula names the rows it uses, and the tool recomputes the value from their numbers.",
+    "title": "ESRS E1-1: every number, autonomous or derived · Scope 3 in Telecommunications"
+  },
+  "rows": [],
+  "schema_version": "1.0"
+}

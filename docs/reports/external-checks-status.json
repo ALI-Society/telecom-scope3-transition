@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "run_id": "51606050053",
+  "workflow": "external-checks",
+  "checks_run": 7,
+  "checks": [
+    {
+      "name": "check_pdf_fingerprints",
+      "command": "python3 tools/check_pdf_fingerprints.py --check",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 40.6,
+      "detail": "OK: every source card is in the fingerprint report (378 cards, 323 with held PDF)"
+    },
+    {
+      "name": "check_web_fingerprints",
+      "command": "python3 tools/check_web_fingerprints.py --check",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 0.1,
+      "detail": "OK: every web source is in the fingerprint report (13 sources)"
+    },
+    {
+      "name": "verify_sources",
+      "command": "python3 tools/verify_sources.py",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 779.9,
+      "detail": "Block: 378 of 378 cards reached a verdict in 779.8s; 0 cards are in other blocks and were not checked by this run."
+    },
+    {
+      "name": "verify_ledger_values",
+      "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 1.0,
+      "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
+    },
+    {
+      "name": "verify_values",
+      "command": "python3 tools/verify_values.py --text-dir .verify/text",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 0.2,
+      "detail": "declared arithmetic applied: 0"
+    },
+    {
+      "name": "check_quote_fidelity",
+      "command": "python3 tools/check_quote_fidelity.py --check",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_seconds": 0.4,
+      "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=5 changed_sources=0"
+    },
+    {
+      "name": "check_locator_plausibility",
+      "command": "python3 tools/check_locator_plausibility.py --check",
+      "status": "fail",
+      "exit_code": 1,
+      "duration_seconds": 0.8,
+      "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
+    }
+  ],
+  "not_executable_in_ci": [
+    {
+      "name": "build_pdf_fingerprints",
+      "reason": "needs every held PDF to match its declared SHA-256; six do not, so it cannot pass on a clean checkout (CI included)."
+    },
+    {
+      "name": "build_web_fingerprints",
+      "reason": "needs .web-archive/, which is gitignored and never shipped; CI has no local web archive."
+    },
+    {
+      "name": "pdf_text_fingerprint",
+      "reason": "needs a reader-chosen held PDF (single-document command); not a batch control."
+    },
+    {
+      "name": "web_source_archive",
+      "reason": "needs a reader-chosen URL and a writable .web-archive/ (single-document command); not a batch control."
+    },
+    {
+      "name": "verify_sources (chunked)",
+      "reason": "the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check."
+    }
+  ]
+}

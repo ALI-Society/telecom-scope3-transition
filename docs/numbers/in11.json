@@ -1,0 +1,19 @@
+{
+  "chapter": "corpus/11-cat15-investments.md",
+  "chapter_key": "S3-TEL-11",
+  "chapter_title": "Scope 3 Category 15: investments",
+  "checked_on": "2026-12-18",
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent.",
+  "page": {
+    "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
+    "heading": "No sourced number remains in the Category 15 chapter",
+    "kicker": "Numbers - Category 15",
+    "lede": "The joint-venture worked example was built on an invented figure and has been removed. The chapter states the attribution factor in named quantities; no sourced unit-bearing quantity remains.",
+    "note": "The chapter prints no sourced figure: it says the numbers are invented to show the arithmetic. The joint-venture stake is carried in the formula, not in a row of its own.",
+    "title": "Category 15: every number, autonomous or derived - Scope 3 in Telecommunications"
+  },
+  "require_page_line": true,
+  "rows": [],
+  "schema_version": "1.0"
+}

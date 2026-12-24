@@ -1,0 +1,28 @@
+{
+  "entries": {
+    "iea-10-485": {
+      "file": ".verify/l24/key-ai.pdf",
+      "page": 10,
+      "quoted_line": "consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,",
+      "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
+      "text": "The central projection for electricity demand from data centres remains close to the\ntrajectory set out in the IEA’s 2025 report. Our updated projections see electricity\nconsumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,\naccounting for around 3% of global electricity demand by that date. Electricity consumption\nfrom AI-focused data centres grows much faster than overall data centre electricity"
+    },
+    "iea-63-415": {
+      "file": ".verify/l24/energy-ai.pdf",
+      "page": 63,
+      "quoted_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "text": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030\nin the Base Case, representing just under 3% of total global electricity consumption in 2030.\nThis is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which\naccounted for around 1.5% of today’s global electricity demand. From 2024 to 2030, data\ncentre electricity consumption grows by around 15% per year, more than four times faster"
+    },
+    "iea-63-945": {
+      "file": ".verify/l24/energy-ai.pdf",
+      "page": 63,
+      "quoted_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "text": "are the increases in the stock and wattage of servers\nGlobal results\nGlobal electricity consumption by data centres is projected to reach around 945 TWh by 2030\nin the Base Case, representing just under 3% of total global electricity consumption in 2030.\nThis is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which"
+    }
+  },
+  "extracted_on": "2026-12-09",
+  "extracted_with": "pypdfium2, text layer of the PDF; the printed line and two lines either side",
+  "schema_version": "1.0"
+}

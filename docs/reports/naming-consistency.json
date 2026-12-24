@@ -1,0 +1,1310 @@
+{
+  "schema_version": "1.0",
+  "report": "Naming consistency",
+  "date": "2026-12-21",
+  "applied": false,
+  "statement": "Census only. Nothing was applied: no citation, key, figure or sentence was changed. The Proposal columns name the single form I would keep for a later editing pass.",
+  "scope": {
+    "repository": "avvohacker/telecom-scope3-transition",
+    "commit": "1c5fca7f2711d76b4ff0fdb1b47aed31ca3ca014",
+    "bibliography_entries": 93,
+    "bibliography_keys_cited_in_corpus": 93,
+    "source_cards": 376,
+    "source_cards_with_one_key": 107,
+    "source_cards_with_two_keys": 0,
+    "source_cards_without_key": 269,
+    "keys_with_held_material": 89,
+    "keys_without_held_material": [
+      "ERICSSON-RAN",
+      "IEA",
+      "ISO-IEC-30134-2",
+      "VERIZON-EMISSIONS"
+    ]
+  },
+  "Bibliography duplicates": {
+    "counts": {
+      "two_keys_same_document_findings": 0,
+      "same_document_two_years_two_keys_findings": 0,
+      "key_year_mismatch_findings": 1,
+      "key_year_mismatch_evidence_rows": 9,
+      "cards_declaring_two_keys": 0,
+      "same_file_hash_pairs": 7,
+      "same_file_hash_card_rows": 14,
+      "keys_with_multiple_cards_total": 8,
+      "keys_with_multiple_cards_different_files": 6,
+      "keys_with_multiple_cards_different_file_rows": 12,
+      "needs_human_eye_findings": 5,
+      "needs_human_eye_rows": 26
+    },
+    "lookalike_pairs_checked_and_distinct": [
+      "GHGP-ISO-2026 vs GHGP-S3-ISO-2026",
+      "IEA-ENERGY-AI vs IEA-KEY-AI-2026",
+      "SBTI-CNZS-V2 vs SBTI-CNZS-V2-TOR-2026 vs SBTI-CNZ-V2-CLAR-2026",
+      "EQUINIX-2025 vs EQUINIX-REPORT-2025",
+      "TMOBILE-2025 vs TMOBILE-CRR-2025",
+      "ATT-2025 vs ATT-GHG-2025",
+      "VERIZON-2025 vs VERIZON-EMISSIONS",
+      "annual editions: DT-AR-2024/DT-AR-2025, BT-AR-2025/BT-AR-2026, GSMA-MNZ-2024/2025/2026, CELLNEX-2024/CELLNEX-2025, TIM-AR-2024/TIM-AR-2025, TELEFONICA-AR-2023/TELEFONICA-AR-2025"
+    ],
+    "same_document_two_keys": [],
+    "same_document_two_years_two_keys": [],
+    "key_year_vs_held_document": [
+      {
+        "id": "Y-1",
+        "key": "VODAFONE-ESG-2025",
+        "kind": "key year differs from the year printed in the held document",
+        "bibliography_year": 2025,
+        "printed_year": 2026,
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 271,
+            "page": null,
+            "exact_text": "Published: 2025.",
+            "role": "bibliography year"
+          },
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 273,
+            "page": null,
+            "exact_text": "Vodafone Group Plc. *ESG Addendum 2025 and 2025 ESG Methodology*, 3 June 2025. Emissions across the value chain and the Scope 3 category method.",
+            "role": "bibliography citation"
+          },
+          {
+            "file": "sources/vodafone/vodafone-esg-2025.md",
+            "line": 6,
+            "page": null,
+            "exact_text": "year: 2025",
+            "role": "source card year"
+          },
+          {
+            "file": "sources/vodafone/vodafone-esg-2025.md",
+            "line": 8,
+            "page": null,
+            "exact_text": "file_url: https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/esg/esg-addendum-methodology-fy26.pdf",
+            "role": "source card file URL"
+          },
+          {
+            "file": "sources/vodafone/vodafone-esg-2025.md",
+            "line": 15,
+            "page": null,
+            "exact_text": "licence: \"© Vodafone Group Plc, 2026. All rights reserved.\"",
+            "role": "source card licence"
+          },
+          {
+            "file": ".verify/sources/vodafone-esg-2025.pdf",
+            "line": 2,
+            "page": 1,
+            "exact_text": "ESG Addendum Methodology 2026",
+            "role": "held document title"
+          },
+          {
+            "file": ".verify/sources/vodafone-esg-2025.pdf",
+            "line": 1,
+            "page": 2,
+            "exact_text": "Vodafone Group Plc ESG Addendum 2026",
+            "role": "held document page header"
+          },
+          {
+            "file": ".verify/sources/vodafone-esg-2025.pdf",
+            "line": 62,
+            "page": 3,
+            "exact_text": "operational control during the year 1 April 2025 to 31 March",
+            "role": "held document reporting period"
+          },
+          {
+            "file": ".verify/sources/vodafone-esg-2025.pdf",
+            "line": 63,
+            "page": 3,
+            "exact_text": "2026: Europe (Albania, Czech Republic, Germany, Greece,",
+            "role": "held document reporting period"
+          }
+        ],
+        "reason": "The entry and the source card say 2025, but the held PDF that matches the card's SHA-256 is the 2026 edition: its title is 'ESG Addendum Methodology 2026', pages 2-42 are headed 'ESG Addendum 2026', the reporting period runs to 31 March 2026, the file URL contains fy26, and the card's own licence line says 2026. Either the key and year belong to 2026, or the held file should be the 2025 Addendum named by the entry.",
+        "proposal": "VODAFONE-ESG-2026"
+      }
+    ],
+    "same_file_hash_pairs": [
+      {
+        "id": "SC-1",
+        "pair_key": "CELLNEX-2024",
+        "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+        "cards": [
+          "sources/cellnex/cellnex-2024.md",
+          "sources/cellnex/cellnex-integrated-annual-report-2024.md"
+        ],
+        "keep": "sources/cellnex/cellnex-2024.md",
+        "evidence": [
+          {
+            "file": "sources/cellnex/cellnex-2024.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+            "keys": [
+              "CELLNEX-2024"
+            ],
+            "year": "2025",
+            "title": "Cellnex Telecom, S.A. 2024 Integrated Annual Report"
+          },
+          {
+            "file": "sources/cellnex/cellnex-integrated-annual-report-2024.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+            "keys": [
+              "CELLNEX-2024"
+            ],
+            "year": "2024",
+            "title": "Integrated Annual Report 2024"
+          }
+        ],
+        "reason": "Identical SHA-256 in both cards; both declare corpus_keys: [CELLNEX-2024], and both give the same document URL. Card year fields differ (2025 vs 2024).",
+        "proposal": "sources/cellnex/cellnex-2024.md"
+      },
+      {
+        "id": "SC-2",
+        "pair_key": "CELLNEX-2025",
+        "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+        "cards": [
+          "sources/cellnex/cellnex-2025.md",
+          "sources/cellnex/cellnex-integrated-annual-report-2025.md"
+        ],
+        "keep": "sources/cellnex/cellnex-2025.md",
+        "evidence": [
+          {
+            "file": "sources/cellnex/cellnex-2025.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+            "keys": [
+              "CELLNEX-2025"
+            ],
+            "year": "2026",
+            "title": "Cellnex Telecom, S.A. 2025 Integrated Annual Report"
+          },
+          {
+            "file": "sources/cellnex/cellnex-integrated-annual-report-2025.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+            "keys": [
+              "CELLNEX-2025"
+            ],
+            "year": "2025",
+            "title": "Integrated Annual Report 2025"
+          }
+        ],
+        "reason": "Identical SHA-256 in both cards; both declare corpus_keys: [CELLNEX-2025], and both give the same document URL. Card year fields differ (2026 vs 2025).",
+        "proposal": "sources/cellnex/cellnex-2025.md"
+      },
+      {
+        "id": "SC-3",
+        "pair_key": "GHGP-ISB-2026-25",
+        "sha256": "312d1f285f211bec5e480e97799c7fc746d05d29e5edc5baf78fc48bc8febd98",
+        "cards": [
+          "sources/ghgp/ghgp-isb-meeting-25-2026.md",
+          "sources/ghgprotocol/ghgp-isb-2026-25.md"
+        ],
+        "keep": "sources/ghgprotocol/ghgp-isb-2026-25.md",
+        "evidence": [
+          {
+            "file": "sources/ghgp/ghgp-isb-meeting-25-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 312d1f285f211bec5e480e97799c7fc746d05d29e5edc5baf78fc48bc8febd98",
+            "keys": [],
+            "year": "2026",
+            "title": "Independent Standard Board – Meeting #25 Summary"
+          },
+          {
+            "file": "sources/ghgprotocol/ghgp-isb-2026-25.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 312d1f285f211bec5e480e97799c7fc746d05d29e5edc5baf78fc48bc8febd98",
+            "keys": [
+              "GHGP-ISB-2026-25"
+            ],
+            "year": "2026",
+            "title": "Independent Standards Board (ISB) Meeting #25 Summary"
+          }
+        ],
+        "reason": "Identical SHA-256, title, URL and file_url in both cards. sources/ghgprotocol/ghgp-isb-2026-25.md declares corpus_keys: [GHGP-ISB-2026-25]; sources/ghgp/ghgp-isb-meeting-25-2026.md declares corpus_keys: [] (no key).",
+        "proposal": "sources/ghgprotocol/ghgp-isb-2026-25.md"
+      },
+      {
+        "id": "SC-4",
+        "pair_key": "GHGP-S3-ISO-2026",
+        "sha256": "544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8",
+        "cards": [
+          "sources/ghgp/ghgp-s3-twg-2026-10-08.md",
+          "sources/ghgprotocol/ghgp-s3-iso-2026.md"
+        ],
+        "keep": "sources/ghgprotocol/ghgp-s3-iso-2026.md",
+        "evidence": [
+          {
+            "file": "sources/ghgp/ghgp-s3-twg-2026-10-08.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8",
+            "keys": [],
+            "year": "2026",
+            "title": "Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation"
+          },
+          {
+            "file": "sources/ghgprotocol/ghgp-s3-iso-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8",
+            "keys": [
+              "GHGP-S3-ISO-2026"
+            ],
+            "year": "2026",
+            "title": "Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation"
+          }
+        ],
+        "reason": "Identical SHA-256, title, URL and file_url in both cards. sources/ghgprotocol/ghgp-s3-iso-2026.md declares corpus_keys: [GHGP-S3-ISO-2026]; sources/ghgp/ghgp-s3-twg-2026-10-08.md declares corpus_keys: [] (no key).",
+        "proposal": "sources/ghgprotocol/ghgp-s3-iso-2026.md"
+      },
+      {
+        "id": "SC-5",
+        "pair_key": "GHGP-S2-OUTCOMES-2026",
+        "sha256": "e7f47f4763eb6b6bb3c664d82757defab146b0bcfe54d18ace588fa69e3f55b4",
+        "cards": [
+          "sources/ghgp/ghgp-scope2-workshop-outcomes-2026.md",
+          "sources/ghgprotocol/ghgp-s2-outcomes-2026.md"
+        ],
+        "keep": "sources/ghgprotocol/ghgp-s2-outcomes-2026.md",
+        "evidence": [
+          {
+            "file": "sources/ghgp/ghgp-scope2-workshop-outcomes-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: e7f47f4763eb6b6bb3c664d82757defab146b0bcfe54d18ace588fa69e3f55b4",
+            "keys": [],
+            "year": "2026",
+            "title": "Overview of the Outcomes from Scope 2 Technical Working Group Workshop"
+          },
+          {
+            "file": "sources/ghgprotocol/ghgp-s2-outcomes-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: e7f47f4763eb6b6bb3c664d82757defab146b0bcfe54d18ace588fa69e3f55b4",
+            "keys": [
+              "GHGP-S2-OUTCOMES-2026"
+            ],
+            "year": "2026",
+            "title": "Overview of the Outcomes from Scope 2 Technical Working Group Workshop"
+          }
+        ],
+        "reason": "Identical SHA-256, title, URL and file_url in both cards. sources/ghgprotocol/ghgp-s2-outcomes-2026.md declares corpus_keys: [GHGP-S2-OUTCOMES-2026]; sources/ghgp/ghgp-scope2-workshop-outcomes-2026.md declares corpus_keys: [] (no key).",
+        "proposal": "sources/ghgprotocol/ghgp-s2-outcomes-2026.md"
+      },
+      {
+        "id": "SC-6",
+        "pair_key": "ITU-L1450",
+        "sha256": "6b616b22ea9053c7c925afc9297ddf7218371e396fb015dbfac51e120b4cf218",
+        "cards": [
+          "sources/itu/itu-l1450-2025.md",
+          "sources/itu/itu-l1450.md"
+        ],
+        "keep": "sources/itu/itu-l1450.md",
+        "evidence": [
+          {
+            "file": "sources/itu/itu-l1450-2025.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 6b616b22ea9053c7c925afc9297ddf7218371e396fb015dbfac51e120b4cf218",
+            "keys": [],
+            "year": "2025",
+            "title": "Recommendation ITU-T L.1450: Methodologies for the assessment of the environmental impact of the information and communication technology sector"
+          },
+          {
+            "file": "sources/itu/itu-l1450.md",
+            "line": 10,
+            "page": null,
+            "exact_text": "sha256: 6b616b22ea9053c7c925afc9297ddf7218371e396fb015dbfac51e120b4cf218",
+            "keys": [
+              "ITU-L1450"
+            ],
+            "year": "2025",
+            "title": "Recommendation ITU-T L.1450 — Methodologies for the assessment of the environmental impact of the ICT sector"
+          }
+        ],
+        "reason": "Identical SHA-256, title, URL and file_url in both cards. sources/itu/itu-l1450.md declares corpus_keys: [ITU-L1450]; sources/itu/itu-l1450-2025.md declares corpus_keys: [] (no key).",
+        "proposal": "sources/itu/itu-l1450.md"
+      },
+      {
+        "id": "SC-7",
+        "pair_key": "SBTI-CNZS-V2-TOR-2026",
+        "sha256": "3146f152ad46cd457236db2e6fa21e9a2c6d51ec5bfb101e526c8f98f9d9f731",
+        "cards": [
+          "sources/sbti/sbti-cnzs-v2-consultation-tor-2026.md",
+          "sources/sbti/sbti-cnzs-v2-tor-2026.md"
+        ],
+        "keep": "sources/sbti/sbti-cnzs-v2-tor-2026.md",
+        "evidence": [
+          {
+            "file": "sources/sbti/sbti-cnzs-v2-consultation-tor-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 3146f152ad46cd457236db2e6fa21e9a2c6d51ec5bfb101e526c8f98f9d9f731",
+            "keys": [],
+            "year": "2026",
+            "title": "Corporate Net-Zero Standard V2.0: Target Base Year Assessment, Third-Party Assurance, Inventory Basis and Target Implementation Criteria — Terms of Reference for proposed limited revisions, group exception, and partial temporary suspension"
+          },
+          {
+            "file": "sources/sbti/sbti-cnzs-v2-tor-2026.md",
+            "line": 12,
+            "page": null,
+            "exact_text": "sha256: 3146f152ad46cd457236db2e6fa21e9a2c6d51ec5bfb101e526c8f98f9d9f731",
+            "keys": [
+              "SBTI-CNZS-V2-TOR-2026"
+            ],
+            "year": "2026",
+            "title": "Corporate Net-Zero Standard V2.0: Target Base Year Assessment, Third-Party Assurance, Inventory Basis and Target Implementation Criteria — Terms of Reference for proposed limited revisions, group exception, and partial temporary suspension"
+          }
+        ],
+        "reason": "Identical SHA-256, title, URL and file_url in both cards. sources/sbti/sbti-cnzs-v2-tor-2026.md declares corpus_keys: [SBTI-CNZS-V2-TOR-2026]; sources/sbti/sbti-cnzs-v2-consultation-tor-2026.md declares corpus_keys: [] (no key).",
+        "proposal": "sources/sbti/sbti-cnzs-v2-tor-2026.md"
+      }
+    ],
+    "keys_with_multiple_cards_different_files": [
+      {
+        "id": "MC-1",
+        "key": "ADEME-ARCEP",
+        "cards": [
+          "sources/adem/adem-arcep-2025-update.md",
+          "sources/adem/adem-arcep.md"
+        ],
+        "keep": "sources/adem/adem-arcep-2025-update.md",
+        "evidence": [
+          {
+            "file": "sources/adem/adem-arcep-2025-update.md",
+            "line": 16,
+            "page": null,
+            "exact_text": "corpus_keys: [ADEME-ARCEP]",
+            "year": "2025",
+            "title": "Evaluation de l'impact environnemental du numérique en France — Mise à jour de l'étude ADEME-Arcep"
+          },
+          {
+            "file": "sources/adem/adem-arcep.md",
+            "line": 14,
+            "page": null,
+            "exact_text": "corpus_keys: [ADEME-ARCEP]",
+            "year": "2023",
+            "title": "ADEME-Arcep Study on Digital Environmental Footprint"
+          }
+        ],
+        "reason": "Both cards declare ADEME-ARCEP but hold different files: the 2025 update (SHA-256 627a723ad432..., year 2025) and the 2023 study (SHA-256 b8e8030ec509..., year 2023). The bibliography cites the 2025 update.",
+        "proposal": "sources/adem/adem-arcep-2025-update.md"
+      },
+      {
+        "id": "MC-2",
+        "key": "AMERICAN-TOWER-2025",
+        "cards": [
+          "sources/americantower/american-tower-energy-ghg-data-supplement-2025.md",
+          "sources/americantower/american-tower-sustainability-report-2025.md"
+        ],
+        "keep": "sources/americantower/american-tower-energy-ghg-data-supplement-2025.md",
+        "evidence": [
+          {
+            "file": "sources/americantower/american-tower-energy-ghg-data-supplement-2025.md",
+            "line": 17,
+            "page": null,
+            "exact_text": "corpus_keys: [AMERICAN-TOWER-2025]",
+            "year": "2025",
+            "title": "Energy and Greenhouse Gas Emissions Data: 2025 Sustainability Report supplement"
+          },
+          {
+            "file": "sources/americantower/american-tower-sustainability-report-2025.md",
+            "line": 17,
+            "page": null,
+            "exact_text": "corpus_keys: [AMERICAN-TOWER-2025]",
+            "year": "2025",
+            "title": "2025 Sustainability Executive Report"
+          }
+        ],
+        "reason": "Both cards declare AMERICAN-TOWER-2025 but hold different files: the cited 2025 data supplement (SHA-256 686ebc9ee091...) and the 2025 Sustainability Executive Report (SHA-256 f2bc63521bad...). Both are 2025.",
+        "proposal": "sources/americantower/american-tower-energy-ghg-data-supplement-2025.md"
+      },
+      {
+        "id": "MC-3",
+        "key": "ATT-2025",
+        "cards": [
+          "sources/att/att-2025.md",
+          "sources/att/att-crkpi-2025.md"
+        ],
+        "keep": "sources/att/att-2025.md",
+        "evidence": [
+          {
+            "file": "sources/att/att-2025.md",
+            "line": 16,
+            "page": null,
+            "exact_text": "corpus_keys: [ATT-2025]",
+            "year": "2026",
+            "title": "2025 Sustainability Update"
+          },
+          {
+            "file": "sources/att/att-crkpi-2025.md",
+            "line": 20,
+            "page": null,
+            "exact_text": "corpus_keys: [ATT-2025]",
+            "year": "2026",
+            "title": "AT&T Corporate Responsibility KPIs"
+          }
+        ],
+        "reason": "Both cards declare ATT-2025 but hold different files: the 2025 Sustainability Update (SHA-256 12d7782269f6...) and the Corporate Responsibility KPIs page/file (SHA-256 7f821cd33c1d...). The bibliography lists both URLs in one entry.",
+        "proposal": "sources/att/att-2025.md"
+      },
+      {
+        "id": "MC-4",
+        "key": "DESNZ-2026",
+        "cards": [
+          "sources/desnz/desnz-2026-methodology.md",
+          "sources/desnz/desnz-2026.md"
+        ],
+        "keep": "sources/desnz/desnz-2026.md",
+        "evidence": [
+          {
+            "file": "sources/desnz/desnz-2026-methodology.md",
+            "line": 17,
+            "page": null,
+            "exact_text": "corpus_keys: [DESNZ-2026]",
+            "year": "2026",
+            "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026, Methodology Paper"
+          },
+          {
+            "file": "sources/desnz/desnz-2026.md",
+            "line": 17,
+            "page": null,
+            "exact_text": "corpus_keys: [DESNZ-2026]",
+            "year": "2026",
+            "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook)"
+          }
+        ],
+        "reason": "Both cards declare DESNZ-2026 but hold different files: the methodology paper (SHA-256 e15e575e3d54...) and the conversion-factors workbook (SHA-256 b5c4f2f86cdc...). Corpus citations name both the worksheets and the methodology paper.",
+        "proposal": "sources/desnz/desnz-2026.md"
+      },
+      {
+        "id": "MC-5",
+        "key": "ECO-RATING",
+        "cards": [
+          "sources/ecorating/ecorating-methodology.md",
+          "sources/ecorating/ecorating-statistics-2025.md"
+        ],
+        "keep": "sources/ecorating/ecorating-statistics-2025.md",
+        "evidence": [
+          {
+            "file": "sources/ecorating/ecorating-methodology.md",
+            "line": 15,
+            "page": null,
+            "exact_text": "corpus_keys: [ECO-RATING]",
+            "year": "2024",
+            "title": "Eco Rating — Methodology overview (Release 05, 2024)"
+          },
+          {
+            "file": "sources/ecorating/ecorating-statistics-2025.md",
+            "line": 16,
+            "page": null,
+            "exact_text": "corpus_keys: [ECO-RATING]",
+            "year": "2025",
+            "title": "Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics"
+          }
+        ],
+        "reason": "Both cards declare ECO-RATING but hold different files: the 2025 statistics report cited by the bibliography (SHA-256 40d54cc0d80d...) and the 2024 methodology overview (SHA-256 d7fd6e9aead7..., year 2024).",
+        "proposal": "sources/ecorating/ecorating-statistics-2025.md"
+      },
+      {
+        "id": "MC-6",
+        "key": "SBTI-CNZS-V2",
+        "cards": [
+          "sources/sbti/sbti-cnzs-v2-2026.md",
+          "sources/sbti/sbti-cnzs-v2-main-changes-2026.md"
+        ],
+        "keep": "sources/sbti/sbti-cnzs-v2-2026.md",
+        "evidence": [
+          {
+            "file": "sources/sbti/sbti-cnzs-v2-2026.md",
+            "line": 16,
+            "page": null,
+            "exact_text": "corpus_keys: [SBTI-CNZS-V2]",
+            "year": "2026",
+            "title": "SBTi Corporate Net-Zero Standard, version 2.0"
+          },
+          {
+            "file": "sources/sbti/sbti-cnzs-v2-main-changes-2026.md",
+            "line": 16,
+            "page": null,
+            "exact_text": "corpus_keys: [SBTI-CNZS-V2]",
+            "year": "2026",
+            "title": "Corporate Net-Zero Standard V2.0 Main Changes Document"
+          }
+        ],
+        "reason": "Both cards declare SBTI-CNZS-V2 but hold different files: the Corporate Net-Zero Standard V2.0 (SHA-256 3f61766aa5c0...) and the Main Changes Document (SHA-256 94d1ea1db626...). The bibliography gives both links in one entry.",
+        "proposal": "sources/sbti/sbti-cnzs-v2-2026.md"
+      }
+    ],
+    "needs_a_human_eye": [
+      {
+        "id": "H-1",
+        "key": "ITU-L1480",
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 559,
+            "page": null,
+            "exact_text": "Published: 2022.",
+            "role": "bibliography year"
+          },
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 561,
+            "page": null,
+            "exact_text": "ITU-T. *Recommendation L.1480: Enabling the Net Zero transition — Assessing how the use of ICT solutions impacts greenhouse gas emissions of other sectors*, December 2022, revised July 2025.",
+            "role": "bibliography citation"
+          },
+          {
+            "file": "sources/itu/itu-l1480.md",
+            "line": 6,
+            "page": null,
+            "exact_text": "year: \"2025\"",
+            "role": "source card year"
+          },
+          {
+            "file": "sources/itu/itu-l1480.md",
+            "line": 10,
+            "page": null,
+            "exact_text": "sha256: 92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f",
+            "role": "source card hash"
+          },
+          {
+            "file": "sources/itu/itu-l1480.md",
+            "line": 11,
+            "page": null,
+            "exact_text": "file_url: \"https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-L.1480-202507-I!!PDF-E&type=items\"",
+            "role": "source card file URL"
+          },
+          {
+            "file": ".verify/sources/itu-l1480.pdf",
+            "line": 4,
+            "page": 1,
+            "exact_text": "ITU-T L.1480 (12/2022)",
+            "role": "held document issue date"
+          },
+          {
+            "file": ".verify/sources/itu-l1480.pdf",
+            "line": 33,
+            "page": 4,
+            "exact_text": "© ITU 2022",
+            "role": "held document copyright"
+          }
+        ],
+        "why": "The citation names two editions (December 2022, revised July 2025). The source card describes the 2025 revision (year 2025, hash 92e65a..., file URL ending 202507), but the held PDF is the 12/2022 edition (hash 09c164..., ITU-T L.1480 (12/2022), © ITU 2022). Confirm whether the entry cites the 2022 edition or the 2025 revision.",
+        "proposal": "ITU-L1480 (2022)"
+      },
+      {
+        "id": "H-2",
+        "key": "IHS-2025",
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 454,
+            "page": null,
+            "exact_text": "Published: 2025.",
+            "role": "bibliography year"
+          },
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 456,
+            "page": null,
+            "exact_text": "IHS Holding Limited. *2025 Sustainability Report*, 2025. Energy use by source with tower diesel, tower count and the hybrid, generator-only and grid breakdown.",
+            "role": "bibliography citation"
+          },
+          {
+            "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+            "line": 1,
+            "page": 1,
+            "exact_text": "2025",
+            "role": "held document cover"
+          },
+          {
+            "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+            "line": 9,
+            "page": 2,
+            "exact_text": "latest annual Sustainability Report published in May 2026; our",
+            "role": "held document publication statement"
+          },
+          {
+            "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+            "line": 10,
+            "page": 2,
+            "exact_text": "previous report was published in May 2025.",
+            "role": "held document publication statement"
+          }
+        ],
+        "why": "The cover prints 2025 and the entry says 2025, but the report states it was published in May 2026 (the PDF was created on 22 May 2026). Confirm whether the entry year is the report year (2025) or the publication year (2026, as used for ATT-2025).",
+        "proposal": "IHS-2025"
+      },
+      {
+        "id": "H-3",
+        "key": "AMERICAN-TOWER-2025",
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 447,
+            "page": null,
+            "exact_text": "Published: 2025.",
+            "role": "bibliography year"
+          },
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 449,
+            "page": null,
+            "exact_text": "American Tower Corporation. *Energy and Greenhouse Gas Emissions Data: 2025 Sustainability Report supplement*, 2025. Operational energy intensity per communications site by region and the absolute energy by source, same page; perimeter note on customer equipment in Scope 3 Category 13.",
+            "role": "bibliography citation"
+          },
+          {
+            "file": ".verify/lotto8/atc-2025-energy-ghg-data-supplement.pdf",
+            "line": 1,
+            "page": 1,
+            "exact_text": "American Tower | 2025 Sustainability Report",
+            "role": "held supplement cover"
+          },
+          {
+            "file": ".verify/lotto8/atc_2025_sustainability_executive_report.pdf",
+            "line": 6,
+            "page": 14,
+            "exact_text": "© 2026 ATC TRS V LLC. All rights reserved.",
+            "role": "held executive report copyright"
+          }
+        ],
+        "why": "The cited supplement and the executive report print 2025 as the report year, but the executive report carries © 2026 and both PDFs were created in June 2026. Confirm the entry year (2025 report year vs 2026 publication year).",
+        "proposal": "AMERICAN-TOWER-2025"
+      },
+      {
+        "id": "H-4",
+        "key": "IFRS-S2",
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 190,
+            "page": null,
+            "exact_text": "Published: 2023.",
+            "role": "bibliography year"
+          },
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 192,
+            "page": null,
+            "exact_text": "International Sustainability Standards Board (ISSB). *IFRS S2 Climate-related Disclosures*, June 2023; IFRS Foundation guidance *Disclosing information about an entity's climate-related transition, including information about transition plans, in accordance with IFRS S2*, June 2025.",
+            "role": "bibliography citation"
+          },
+          {
+            "file": "sources/eu/ifrs-s2.md",
+            "line": 7,
+            "page": null,
+            "exact_text": "year: 2026",
+            "role": "source card year"
+          },
+          {
+            "file": "sources/eu/ifrs-s2.md",
+            "line": 8,
+            "page": null,
+            "exact_text": "version: \"issued 2026\"",
+            "role": "source card version"
+          },
+          {
+            "file": ".verify/lotto10/ifrs-test.bin",
+            "line": 2,
+            "page": 1,
+            "exact_text": "June 2023",
+            "role": "held IFRS S2 issue date"
+          },
+          {
+            "file": ".verify/lotto10/ifrs-test.bin",
+            "line": 10,
+            "page": 3,
+            "exact_text": "© IFRS Foundation 2023",
+            "role": "held IFRS S2 copyright"
+          }
+        ],
+        "why": "The held IFRS S2 standard prints June 2023 and © IFRS Foundation 2023, matching the entry year 2023, but the source card says year 2026 and version 'issued 2026' while its file URL path includes /2023/issued/. The entry also cites separate June 2025 guidance. Confirm the card year and whether one key is intended for both documents.",
+        "proposal": "IFRS-S2 (2023)"
+      },
+      {
+        "id": "H-5",
+        "key": "SBTI-CNZS-V2-TOR-2026",
+        "evidence": [
+          {
+            "file": "corpus/reference/bibliography.md",
+            "line": 165,
+            "page": null,
+            "exact_text": "Published: 2026.",
+            "role": "bibliography year"
+          },
+          {
+            "file": ".verify/lotto32/sbti-cnzs-v2-tor-2026.pdf",
+            "line": 12,
+            "page": 1,
+            "exact_text": "December 2026",
+            "role": "held document version date"
+          },
+          {
+            "file": ".verify/lotto32/sbti-cnzs-v2-tor-2026.pdf",
+            "line": 17,
+            "page": 2,
+            "exact_text": "address: 66 Lincoln's Inn Fields, London, England, WC2A 3LH. SBTI Services Limited is a wholly owned subsidiary of Science Based Targets Initiative. © SBTi 2025",
+            "role": "held document footer"
+          },
+          {
+            "file": ".verify/lotto32/sbti-cnzs-v2-tor-2026.pdf",
+            "line": 27,
+            "page": 3,
+            "exact_text": "© SBTi 2026",
+            "role": "held document copyright"
+          }
+        ],
+        "why": "The title page and version say Version 1.0, December 2026, matching the entry year; the page 2 footer prints © SBTi 2025 while page 3 prints © SBTi 2026. Confirm the 2025 line is a stale template footer, not a second year.",
+        "proposal": "SBTI-CNZS-V2-TOR-2026 (2026)"
+      }
+    ]
+  },
+  "Terminology variants": {
+    "method": "All 407 Markdown files under corpus/ and sources/ (29 corpus files and 378 sources files). Each line is counted after removing inline code spans, Markdown link targets, URLs and machine frontmatter fields (id, url, file_url, pdf_url, sha256, corpus_keys, accessed, bytes, pages, domain, status, link_status, source_type, verification_method). Human-readable frontmatter fields (title, version, licence, summary) and quoted source text are included. Counts are case-sensitive occurrence counts. Every row gives one example line exactly as written in the file.",
+    "ideas": [
+      {
+        "idea": "Emission scopes (Scope 1, Scope 2, Scope 3)",
+        "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)",
+        "rows": [
+          {
+            "spelling": "Scope 3",
+            "count": 919,
+            "file": "corpus/15-supplier-engagement.md",
+            "line": 93,
+            "exact_text": "- How does the plan handle its own Scope 3?",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "Scope 1",
+            "count": 665,
+            "file": "corpus/20-calculation-recipes.md",
+            "line": 50,
+            "exact_text": "Scope 1     = litres x combustion factor",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "Scope 2",
+            "count": 545,
+            "file": "corpus/20-calculation-recipes.md",
+            "line": 184,
+            "exact_text": "5. Scope 2 reports both methods.",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "scope 3",
+            "count": 58,
+            "file": "sources/pcaf/pcaf-2025.md",
+            "line": 41,
+            "exact_text": "- The phase-in of scope 3 of investees, Table 5.1-1, p. 41.",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "scope 2",
+            "count": 50,
+            "file": "corpus/16-target-setting-sbti.md",
+            "line": 114,
+            "exact_text": "- Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.1, p. 30]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, \"What happens next\"]`",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "scope 1",
+            "count": 34,
+            "file": "sources/ghgp/ghgp-corp-2004.md",
+            "line": 37,
+            "exact_text": "- The scope 1, 2 and 3 boundary definitions, which are the framework the telecom value chain inventory is built on.",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "Scopes 1",
+            "count": 32,
+            "file": "corpus/reference/company-data-cards.md",
+            "line": 178,
+            "exact_text": "**Perimeter.** BT Group's wholly owned and joint operations and subsidiaries, with a fiscal year ending 31 March. The reported set is 11 categories: 1-8 and 11-13. Categories 9 and 10 are not applicable; Category 14 is excluded as too small; Category 15 is excluded because most investee emissions are already in Scopes 1 and 2. [BT-METHOD-2025, p. 1; BT-SCOPE3-2025, pp. 5-6]",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          },
+          {
+            "spelling": "scopes 1",
+            "count": 20,
+            "file": "sources/telekom/telekom-cdp-climate-response-2025.md",
+            "line": 37,
+            "exact_text": "- Base year: 2020 (base year end 12/30/2020) for the scopes 1-3 targets, while the operational target keeps 2017 as its base.",
+            "proposal": "Scope 1, Scope 2, Scope 3 (capital Scope; plural Scopes only in ranges)"
+          }
+        ]
+      },
+      {
+        "idea": "Boundary method (location-based and market-based)",
+        "proposal": "location-based / market-based (lowercase, hyphenated)",
+        "rows": [
+          {
+            "spelling": "market-based",
+            "count": 316,
+            "file": "corpus/19-measurement-workflow.md",
+            "line": 165,
+            "exact_text": "2. Scope 2 market-based is reported without location-based.",
+            "proposal": "location-based / market-based (lowercase, hyphenated)"
+          },
+          {
+            "spelling": "location-based",
+            "count": 208,
+            "file": "corpus/20-calculation-recipes.md",
+            "line": 37,
+            "exact_text": "location-based = kWh x grid generation factor",
+            "proposal": "location-based / market-based (lowercase, hyphenated)"
+          },
+          {
+            "spelling": "Market-based",
+            "count": 21,
+            "file": "corpus/13-renewables-self-generation.md",
+            "line": 24,
+            "exact_text": "- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`",
+            "proposal": "location-based / market-based (lowercase, hyphenated)"
+          },
+          {
+            "spelling": "Location-based",
+            "count": 12,
+            "file": "corpus/13-renewables-self-generation.md",
+            "line": 23,
+            "exact_text": "- **Location-based**: average emission intensity of the grid where the electricity is consumed.",
+            "proposal": "location-based / market-based (lowercase, hyphenated)"
+          },
+          {
+            "spelling": "location based",
+            "count": 1,
+            "file": "sources/flexential/flexential-esg-report-fy2025.md",
+            "line": 45,
+            "exact_text": "> \"Flexential increased total consumption of renewable and carbon free electricity on a location based basis in 2025, while the overall proportion of carbon free energy declined modestly year over year due to changes in regional utility generation mixes and portfolio expansion.\"",
+            "proposal": "location-based / market-based (lowercase, hyphenated)"
+          }
+        ]
+      },
+      {
+        "idea": "Net zero",
+        "proposal": "net zero (lowercase, two words)",
+        "rows": [
+          {
+            "spelling": "net zero",
+            "count": 102,
+            "file": "corpus/18-transition-plan-components.md",
+            "line": 24,
+            "exact_text": "2. **Ambition**: the long-term goal (net zero by 2050 or earlier) and the near-term targets.",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          },
+          {
+            "spelling": "net-zero",
+            "count": 83,
+            "file": "corpus/16-target-setting-sbti.md",
+            "line": 103,
+            "exact_text": "4. **Long-term net-zero target**, if the company makes a net-zero claim.",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          },
+          {
+            "spelling": "Net-Zero",
+            "count": 74,
+            "file": "corpus/16-target-setting-sbti.md",
+            "line": 21,
+            "exact_text": "Two versions of the SBTi Corporate Net-Zero Standard are relevant:",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          },
+          {
+            "spelling": "Net Zero",
+            "count": 56,
+            "file": "corpus/reference/bibliography.md",
+            "line": 491,
+            "exact_text": "GSMA. *Mobile Net Zero 2024: State of the Industry on Climate Action*, 2024.",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          },
+          {
+            "spelling": "Net zero",
+            "count": 15,
+            "file": "sources/orange/orange-climate-transition-plan-2025.md",
+            "line": 52,
+            "exact_text": "- Net zero carbon page: <https://www.orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040>",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          },
+          {
+            "spelling": "Net-zero",
+            "count": 6,
+            "file": "sources/cisco/cisco-fy25-purpose-report.md",
+            "line": 36,
+            "exact_text": "- Net-zero goal: reduce absolute Scope 1, 2 and 3 emissions by 90% by 2040 against an FY19 base year and neutralise the remaining emissions (PDF p. 8).",
+            "proposal": "net zero (lowercase, two words; sentence start/title capitalised; quotes as printed)"
+          }
+        ]
+      },
+      {
+        "idea": "Carbon neutral",
+        "proposal": "carbon neutral (noun: carbon neutrality; CarbonNeutral only as brand name)",
+        "rows": [
+          {
+            "spelling": "carbon neutrality",
+            "count": 10,
+            "file": "sources/kddi/kddi-tcfd-2026.md",
+            "line": 37,
+            "exact_text": "- Governance: the Sustainability Committee meets every six months to revise the carbon neutrality action plan; climate-related KPIs are included in performance evaluation for executive compensation, and environmental KPIs are set for business divisions and employees (web page, no page).",
+            "proposal": "carbon neutral (noun: carbon neutrality)"
+          },
+          {
+            "spelling": "carbon neutral",
+            "count": 9,
+            "file": "sources/phoenix/phoenix-tower-sustainability-report-2025.md",
+            "line": 41,
+            "exact_text": "- Targets: the report describes current GHG, energy and carbon-credit actions as interim milestones and says PTI is working to define baselines, target years and long-term decarbonisation goals beyond its current carbon neutral goals (p. 17).",
+            "proposal": "carbon neutral (noun: carbon neutrality)"
+          },
+          {
+            "spelling": "CarbonNeutral",
+            "count": 1,
+            "file": "sources/phoenix/phoenix-tower-sustainability-report-2025.md",
+            "line": 40,
+            "exact_text": "- Certification and performance: the report cites a fifth CarbonNeutral Company certification and a **1.95% reduction** in Scope 1 and 2 emissions across its site portfolio in 2025 (p. 7); it reports **100% compliance** with its SLL key performance indicators and a GRESB Infrastructure Assessment score of **97/100** (p. 9).",
+            "proposal": "carbon neutral (keep CarbonNeutral only as the certification brand)"
+          }
+        ]
+      },
+      {
+        "idea": "GHG Protocol",
+        "proposal": "GHG Protocol",
+        "rows": [
+          {
+            "spelling": "GHG Protocol",
+            "count": 224,
+            "file": "corpus/reference/bibliography.md",
+            "line": 118,
+            "exact_text": "GHG Protocol. *Scope 3 Frequently Asked Questions*, June 2022.",
+            "proposal": "GHG Protocol (quotes/titles as printed)"
+          },
+          {
+            "spelling": "Greenhouse Gas Protocol",
+            "count": 14,
+            "file": "corpus/reference/bibliography.md",
+            "line": 343,
+            "exact_text": "BT Group plc. *Value Chain Scope 3: Greenhouse Gas Protocol Accounting and Reporting*, June 2025. Scope 3 share, category coverage and method; the 81% statement is on p. 2 and the excluded categories on p. 5.",
+            "proposal": "GHG Protocol (quotes/titles as printed)"
+          },
+          {
+            "spelling": "GHG-Protocol",
+            "count": 1,
+            "file": "sources/siemens/siemens-sustainability-statement-2026.md",
+            "line": 42,
+            "exact_text": "> \"Siemens tracks gross Scopes 1, 2, 3 and total GHG emissions in accordance with the GHG-Protocol.\"",
+            "proposal": "GHG Protocol (quotes/titles as printed)"
+          }
+        ]
+      },
+      {
+        "idea": "SBTi",
+        "proposal": "SBTi",
+        "rows": [
+          {
+            "spelling": "SBTi",
+            "count": 264,
+            "file": "corpus/17-transition-plan-frameworks.md",
+            "line": 88,
+            "exact_text": "- **SBTi**: validates the targets that the plan must deliver.",
+            "proposal": "SBTi (full name Science Based Targets initiative only when written out; quotes as printed)"
+          },
+          {
+            "spelling": "Science Based Targets initiative",
+            "count": 47,
+            "file": "corpus/reference/bibliography.md",
+            "line": 143,
+            "exact_text": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+            "proposal": "SBTi (full name Science Based Targets initiative only when written out; quotes as printed)"
+          },
+          {
+            "spelling": "Science Based Targets Initiative",
+            "count": 2,
+            "file": "sources/sbti/sbti-ict-2020.md",
+            "line": 45,
+            "exact_text": "> \"This document has been jointly developed by the ITU, GeSI, GSMA and the Science Based Targets Initiative.\"",
+            "proposal": "SBTi (full name Science Based Targets initiative only when written out; quotes as printed)"
+          },
+          {
+            "spelling": "SBTI",
+            "count": 1,
+            "file": "sources/sbti/sbti-ict-2020.md",
+            "line": 16,
+            "exact_text": "licence: \"© ITU, GESI, GSMA, SBTI. No reuse licence is stated in the document.\"",
+            "proposal": "SBTi (full name Science Based Targets initiative only when written out; quotes as printed)"
+          }
+        ]
+      },
+      {
+        "idea": "Scope 3 categories",
+        "proposal": "Scope 3 categories; labels Category N (N = 1–15)",
+        "rows": [
+          {
+            "spelling": "Scope 3 categories",
+            "count": 73,
+            "file": "corpus/15-supplier-engagement.md",
+            "line": 62,
+            "exact_text": "- Scope 1, Scope 2 location-based and market-based, and Scope 3 categories.",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "Scope 3 Category",
+            "count": 42,
+            "file": "corpus/reference/glossary.md",
+            "line": 55,
+            "exact_text": "**Financed emissions.** Emissions associated with loans and investments, reported in Scope 3 Category 15. `[PCAF, Part A, ch. 5]`",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "Scope 3 category",
+            "count": 32,
+            "file": "corpus/19-measurement-workflow.md",
+            "line": 90,
+            "exact_text": "- Calculate each Scope 3 category independently, then reconcile totals.",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "Scope 3 Categories",
+            "count": 11,
+            "file": "sources/cdp/cdp-supply-chain-scope3-guidance-2023.md",
+            "line": 39,
+            "exact_text": "- Relevance: there are 15 Scope 3 categories and not all are relevant; companies are asked to follow the GHG Protocol criteria and justify exclusions, and CDP points to its Technical Note: Relevance of Scope 3 Categories by Sector (printed pp. 4-5, PDF pp. 5-6).",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "scope 3 categories",
+            "count": 5,
+            "file": "sources/telefonica/telefonica-cdp-climate-response-2026.md",
+            "line": 37,
+            "exact_text": "- Base years: 2016 for scope 3 categories (C7.5, base year end 12/31/2016) and 2015 for the operational target (C7.53.1.11).",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "scope 3 category",
+            "count": 5,
+            "file": "sources/pcaf/pcaf-2025.md",
+            "line": 38,
+            "exact_text": "- Part A, Financed Emissions, for scope 3 category 15: the asset classes, the attribution rules and the data quality scoring the corpus cites.",
+            "proposal": "Scope 3 categories"
+          },
+          {
+            "spelling": "Category N (N = 1–15)",
+            "count": 620,
+            "file": "corpus/07-cat3-fuel-energy-related.md",
+            "line": 40,
+            "exact_text": "Category 3 = WTT of fuels consumed",
+            "proposal": "Category N (spell out Category, capital C)"
+          },
+          {
+            "spelling": "Categories N (N = 1–15)",
+            "count": 76,
+            "file": "corpus/02-scope3-categories.md",
+            "line": 114,
+            "exact_text": "- Categories 4–8: [Other upstream](08-other-upstream.md)",
+            "proposal": "Category N (spell out Category, capital C)"
+          },
+          {
+            "spelling": "category N (N = 1–15)",
+            "count": 38,
+            "file": "sources/ghgp/ghgp-scope3-calculation-guidance-2013.md",
+            "line": 46,
+            "exact_text": "Technical Guidance for Calculating Scope 3 Emissions, category 1 (purchased goods and services).",
+            "proposal": "Category N (spell out Category, capital C)"
+          },
+          {
+            "spelling": "categories N (N = 1–15)",
+            "count": 31,
+            "file": "sources/nttdata/ntt-global-data-centers-sustainability-report-2026.md",
+            "line": 39,
+            "exact_text": "- Scope 3 coverage: non-relevant categories 4 and 8–12 and 14 are omitted; Category 13 uses market-based emission factors from FY24 (PDF p. 18, note 4).",
+            "proposal": "Category N (spell out Category, capital C)"
+          },
+          {
+            "spelling": "Cat. N (N = 1–15)",
+            "count": 4,
+            "file": "corpus/reference/company-data-cards.md",
+            "line": 304,
+            "exact_text": "| Company | Year | Scope 3 (Mt) | Scope 3 share* | Cat. 1 | Cat. 2 | Cat. 1+2 | Cat. 15 |",
+            "proposal": "Category N (spell out Category, capital C)"
+          }
+        ],
+        "note": "Phrase counts and label counts overlap: a string such as 'Scope 3 Category 1' contributes to both a phrase row and a label row. Label counts are summed over N = 1–15."
+      },
+      {
+        "idea": "Words for a company's reporting year",
+        "proposal": "reporting year in prose; FY2025 (four digits, no space) for a specific fiscal year",
+        "rows": [
+          {
+            "spelling": "reporting year",
+            "count": 83,
+            "file": "corpus/01-scopes-boundaries-consolidation.md",
+            "line": 74,
+            "exact_text": "- Record divestments and acquisitions in the reporting year.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "fiscal year",
+            "count": 42,
+            "file": "corpus/reference/company-data-cards.md",
+            "line": 124,
+            "exact_text": "**Perimeter.** Continuing operations, on a fiscal year ending 31 March. Vodafone Spain and Vodafone Italy are treated as discontinued operations and excluded from the continuing-operations series. The annual report notes that prior periods were restated for the new shape of the Group and for the Scope 3 methodology. [VODAFONE-AR-2025, pp. 7, 36]",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "financial year",
+            "count": 29,
+            "file": "corpus/reference/bibliography.md",
+            "line": 252,
+            "exact_text": "Deutsche Telekom. *Annual Report 2024: The 2024 financial year*, 2025. Consolidated Group; the Scope 1-3 table is on p. 135.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "financial years",
+            "count": 20,
+            "file": "corpus/22-csrd-esrs-2026.md",
+            "line": 36,
+            "exact_text": "The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31]`. Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "Reporting year",
+            "count": 11,
+            "file": "corpus/15-supplier-engagement.md",
+            "line": 64,
+            "exact_text": "- Reporting year and assurance status.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "Fiscal year",
+            "count": 7,
+            "file": "corpus/reference/bibliography.md",
+            "line": 308,
+            "exact_text": "BT Group plc. *Annual Report 2025*, 9 June 2025. Fiscal year ended 31 March 2025; the Scope 1-3 table is on p. 71.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "Financial year",
+            "count": 4,
+            "file": "sources/kpn/kpn-integrated-annual-report-2025.md",
+            "line": 23,
+            "exact_text": "**Year and version.** Financial year 2025; the Board of Management signed the report on 20 February 2026 and the report states it is subject to adoption at the AGM on 15 April 2026.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "reporting-year",
+            "count": 3,
+            "file": "sources/cdp/cdp-climate-change-scoring-essential-criteria-2026.md",
+            "line": 40,
+            "exact_text": "- Emissions exclusions and Scope 1 and 2: EC-CC13 requires no relevant exclusions from any Scope unless excluded due to a recent acquisition or merger (p. 28); EC-CC14 requires disclosure of reporting-year Scope 1 emissions, location-based Scope 2 emissions and, where applicable, market-based Scope 2 emissions (pp. 28-29).",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "Fiscal Year",
+            "count": 3,
+            "file": "sources/meta/meta-sustainability-report-2026.md",
+            "line": 23,
+            "exact_text": "**Year and version.** The 2026 Sustainability Report reflects Meta's environmental strategy, activities and performance through Fiscal Year 2025, unless otherwise noted (PDF p. 70); the cover reads \"2026 Reporting on Fiscal Year 2025\".",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "fiscal years",
+            "count": 2,
+            "file": "corpus/reference/company-data-cards.md",
+            "line": 26,
+            "exact_text": "- Vodafone and BT Group report fiscal years ending 31 March. Their \"FY25\" is the year from 1 April 2024 to 31 March 2025, not calendar 2025.",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "Financial years",
+            "count": 1,
+            "file": "corpus/22-csrd-esrs-2026.md",
+            "line": 40,
+            "exact_text": "| Financial years | Who reports under the amended CSRD | ESRS version |",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "reporting years",
+            "count": 1,
+            "file": "sources/cdp/cdp-restatements-2026.md",
+            "line": 44,
+            "exact_text": "- Case 2, sufficient data: if company AB includes the acquired company in Year X, it has two options—no restatement, comparing AB with A and explaining the merger or acquisition as the reason for the significant change, or restating Year X-1 and comparing with the recalculated figure, so the reported change is due to reasons other than the structural change; emissions for up to 5 past reporting years can be restated in 7.6, 7.7 and 7.8.1 (p. 6).",
+            "proposal": "reporting year"
+          },
+          {
+            "spelling": "FYNN (two-digit, no space; e.g. FY25)",
+            "count": 157,
+            "file": "sources/bt/bt-climate-transition-plan-2025.md",
+            "line": 39,
+            "exact_text": "- Base year: FY17, April 2016 to March 2017, for every target in the plan.",
+            "proposal": "FY2025 (four-digit year, no space) for a specific fiscal year",
+            "forms": {
+              "FY25": 67,
+              "FY26": 25,
+              "FY24": 19,
+              "FY17": 9,
+              "FY19": 9,
+              "FY23": 7,
+              "FY20": 4,
+              "FY21": 4,
+              "FY30": 3,
+              "FY40": 3,
+              "FY31": 2,
+              "FY41": 2,
+              "FY22": 2,
+              "FY15": 1
+            }
+          },
+          {
+            "spelling": "FYYYY (four-digit, no space; e.g. FY2025)",
+            "count": 55,
+            "file": "sources/lenovo/lenovo-esg-report-2025-26.md",
+            "line": 37,
+            "exact_text": "- Near-term targets for FY2029/30 include a 50% absolute cut in Scope 1 and 2 emissions against FY2018/19 and a 35% reduction in Scope 3 emissions from use of sold products for comparable products (PDF p. 21).",
+            "proposal": "FY2025 (four-digit year, no space) for a specific fiscal year",
+            "forms": {
+              "FY2025": 16,
+              "FY2024": 12,
+              "FY2027": 11,
+              "FY2026": 11,
+              "FY2013": 1,
+              "FY2040": 1,
+              "FY2030": 1,
+              "FY2029": 1,
+              "FY2018": 1
+            }
+          },
+          {
+            "spelling": "FY YYYY / FY YY (space before year; e.g. FY 2025)",
+            "count": 10,
+            "file": "sources/flexential/flexential-esg-report-fy2025.md",
+            "line": 23,
+            "exact_text": "**Year and version.** The Flexential ESG Report FY 2025, published on 8 July 2026 according to the official Flexential report page and press release; the PDF metadata gives 6 July 2026. The report labels the year FY2025.",
+            "proposal": "FY2025 (four-digit year, no space) for a specific fiscal year",
+            "forms": {
+              "FY 2025": 9,
+              "FY 2026": 1
+            }
+          },
+          {
+            "spelling": "FY’NN / FY'NN (apostrophe, two-digit year; e.g. FY’26)",
+            "count": 5,
+            "file": "sources/everpure/everpure-flashblade-family-pcf-2026.md",
+            "line": 23,
+            "exact_text": "**Publisher and year.** Everpure, Inc.; Product Carbon Footprint FY’26, document ID51910-01-en-07/26, copyright 2026 (p. 2).",
+            "proposal": "FY2025 (four-digit year, no space) for a specific fiscal year",
+            "forms": {
+              "FY’26": 4,
+              "FY'26": 1
+            }
+          }
+        ],
+        "note": "FY token counts are grouped by written style; the exact FY forms inside each group are listed in the JSON forms field. Standalone SBT occurs twice in corpus/reference/verification.md as 'SBT pathway' (a science-based target, not the initiative) and is not counted as an SBTi spelling."
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "note": "One decision per key that docs/reports/evidence-coverage.md lists as uncovered, taken on 2026-12-14 by opening the card that holds the document and comparing its title, publisher, year and pages with the citation; updated on 2026-12-21 after four cards were added for keys that had no card (GHGP-ISB-2026-25, GHGP-S3-ISO-2026, GHGP-S2-OUTCOMES-2026 and SBTI-CNZS-V2-TOR-2026). This is a reconciliation of names only: no chapter sentence or source card text is changed. A key whose card already declares it needs no rename, and stays uncovered because no page read is recorded; the to-correct list is now empty because every uncovered key resolves to a card that holds its document; updated on 2026-12-24 after the EU-DC-RATING-2026 card was added; updated on 2026-12-24 after the EU-ACCT-2013-34-2026 consolidated directive card was added.",
+  "checked_on": "2026-12-24",
+  "decisions": [
+    {
+      "key": "EU-ACCT-2013-34-2026",
+      "citations": 1,
+      "card": "eu/eu-accounting-directive-2013-34-consolidated-2026.md",
+      "card_key": "EU-ACCT-2013-34-2026",
+      "cited": "European Parliament and Council of the European Union, Directive 2013/34/EU of 26 June 2013 (consolidated text of 18 March 2026), corpus/reference/bibliography.md line 225; the chapter cites Art. 34(1)(aa), (3)-(4) and Art. 2(20) for who may express the limited assurance opinion",
+      "card_document": "Directive 2013/34/EU consolidated text of 18 March 2026: PDF, 117 pages, 1,055,352 bytes, SHA-256 4a4b956b7236834cad3afa6462a9802174077cc629c53a9d3d13d859b2ba2999; header 02013L0034 — EN — 18.03.2026 — 007.001; Art. 34(1)(aa) p. 68, Art. 34(3)-(4) p. 69, Art. 2(20) p. 6",
+      "decision": "same-document",
+      "reason": "The new card holds the consolidated Directive 2013/34/EU cited by the key: title, publisher, consolidation date and the cited page locators match the bibliography and the sentence.",
+      "action": "no change; the 1 citation stays uncovered because no page read is recorded in the card-check queue"
+    },
+    {
+      "key": "GHGP-S3-ISO-2026",
+      "citations": 7,
+      "card": "ghgprotocol/ghgp-s3-iso-2026.md",
+      "card_key": "GHGP-S3-ISO-2026",
+      "cited": "GHG Protocol, Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026, 820.33 KB, cover marked working draft, do not cite (corpus/reference/bibliography.md, line 82); the chapter cites pages 1, 2, 11, 16 and 17 and clause 6.4.4",
+      "card_document": "Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026, 39 pages, 840,018 bytes, cover prints Working draft, do not cite, SHA-256 544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8",
+      "decision": "same-document",
+      "reason": "The new card holds the presentation cited by the key: title, date, byte count (820.33 KB) and cover markings match the bibliography.",
+      "action": "the key is now declared by sources/ghgprotocol/ghgp-s3-iso-2026.md; the 7 citations resolve to that card and stay uncovered because no page read is recorded yet. The earlier card sources/ghgp/ghgp-s3-twg-2026-10-08.md is unchanged."
+    },
+    {
+      "key": "IEA",
+      "citations": 2,
+      "card": "iea/iea-2025.md",
+      "card_key": "IEA",
+      "cited": "International Energy Agency (IEA), Emissions Factors 2025 database and country-level electricity data, 2025 (corpus/reference/bibliography.md, line 629); the chapter cites the country electricity factors and the current set to use for the reporting year",
+      "card_document": "International Energy Agency (IEA). Emissions Factors 2025 database and country-level electricity data, 2025, no file: metadata-only, the product page answers HTTP 403 to a scripted client and needs an IEA account",
+      "decision": "same-document",
+      "reason": "Title, publisher and year are the same; the card declares the key IEA already.",
+      "action": "no change; the 2 citations stay uncovered because no file is held"
+    },
+    {
+      "key": "ERICSSON-RAN",
+      "citations": 2,
+      "card": "ericsson/ericsson-ran.md",
+      "card_key": "ERICSSON-RAN",
+      "cited": "Ericsson, Breaking the Energy Curve in RAN, Ericsson Technology Review, June 2026 (corpus/reference/bibliography.md, line 599); the chapter cites the RAN share of network energy and the radio share of RAN energy",
+      "card_document": "Ericsson. Breaking the Energy Curve in RAN, Ericsson Technology Review, June 2026, 8 pages, 268,831 bytes, SHA-256 151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9, file not held",
+      "decision": "same-document",
+      "reason": "The title is the same and the card declares the key ERICSSON-RAN already.",
+      "action": "no change; the 2 citations stay uncovered because the site answered 403 to a browser session on 14 December 2026"
+    },
+    {
+      "key": "JRC-2020",
+      "citations": 1,
+      "card": "jrc/jrc-2020.md",
+      "card_key": "JRC-2020",
+      "cited": "Joint Research Centre (JRC), European Commission, Guidance for the Assessment of Material Efficiency: Application to Smartphones, JRC116106, 2020 (corpus/reference/bibliography.md, line 638); the chapter cites section 5.4.1.1 and Table 30 for the 77.2 kgCO2e baseline and the stage shares",
+      "card_document": "Guidance for the Assessment of Material Efficiency: Application to Smartphones, JRC of the European Commission, 2020, 197 pages, 4,335,155 bytes, SHA-256 d1c26c6d5d2862a123e3a65f1c9f578a9c7d408472d6c8bde035a1fea4966f56, file not held",
+      "decision": "same-document",
+      "reason": "Title, publisher and year are the same and the card declares the key JRC-2020 already.",
+      "action": "no change; the citation stays uncovered because no file with the card's SHA-256 is held: the edition the publisher serves today has 183 pages, and that edition question is the owner's"
+    },
+    {
+      "key": "GSMAI-EE",
+      "citations": 1,
+      "card": "gsma/gsmai-going-green-2e-2023.md",
+      "card_key": "GSMAI-EE",
+      "cited": "GSMA Intelligence, Going green: benchmarking the energy efficiency of mobile networks, second edition, February 2023 (corpus/reference/bibliography.md, line 494, which places the 87% RAN share and the 0.13 kWh per GB figure on p. 11)",
+      "card_document": "Going green: benchmarking the energy efficiency of mobile networks (second edition), GSMA Intelligence, 2023, 25 pages, no file: metadata-only, the report needs a GSMA Intelligence account",
+      "decision": "same-document",
+      "reason": "Title, publisher, year and edition are the same and the card declares the key GSMAI-EE already; the cited p. 11 sits inside the card's 25 pages.",
+      "action": "no change; the citation stays uncovered because the report needs an account"
+    },
+    {
+      "key": "ISO-IEC-30134-2",
+      "citations": 3,
+      "card": "iso/iso-30134-2.md",
+      "card_key": "ISO-IEC-30134-2",
+      "cited": "International Organization for Standardization and International Electrotechnical Commission, ISO/IEC 30134-2:2026 Information technology - Data centres - Key performance indicators - Part 2: Power usage effectiveness (PUE), 2026 (corpus/reference/bibliography.md, line 128); the chapter cites section 3.1.2 for the PUE definition",
+      "card_document": "ISO/IEC 30134-2:2026, edition 2, 2026-01, ISO and IEC, 2026, no file: the standard is sold at CHF 159, pages 0 and bytes 0 in the card",
+      "decision": "same-document",
+      "reason": "The title, the part, the publisher and the year are the same and the card declares the key ISO-IEC-30134-2 already.",
+      "action": "no change; the 3 citations stay uncovered because the standard is sold and no copy is public"
+    },
+    {
+      "key": "GHGP-ISB-2026-25",
+      "citations": 1,
+      "card": "ghgprotocol/ghgp-isb-2026-25.md",
+      "card_key": "GHGP-ISB-2026-25",
+      "cited": "GHG Protocol, Independent Standards Board (ISB) Meeting #25 Summary, 18 November 2026, published 17 December 2026 (corpus/reference/bibliography.md, line 91); the chapter cites the reported greenhouse gases and global warming potential values in agenda item 3",
+      "card_document": "Independent Standards Board (ISB) Meeting #25 Summary, 18 November 2026 (published 17 December 2026), 6 pages, 209,934 bytes, SHA-256 312d1f285f211bec5e480e97799c7fc746d05d29e5edc5baf78fc48bc8febd98",
+      "decision": "same-document",
+      "reason": "The new card holds the minutes cited by the key: title, date and page count match the bibliography.",
+      "action": "the key is now declared by sources/ghgprotocol/ghgp-isb-2026-25.md; the citation resolves to that card and stays uncovered because no page read is recorded yet. The earlier card sources/ghgp/ghgp-isb-meeting-25-2026.md is unchanged."
+    },
+    {
+      "key": "GHGP-S2-OUTCOMES-2026",
+      "citations": 2,
+      "card": "ghgprotocol/ghgp-s2-outcomes-2026.md",
+      "card_key": "GHGP-S2-OUTCOMES-2026",
+      "cited": "GHG Protocol, Overview of the Outcomes from Scope 2 Technical Working Group Workshop, 10 November 2026 (corpus/reference/bibliography.md, line 51); the chapter cites the market-based method, its hourly calculation and the phase-in paragraphs",
+      "card_document": "Overview of the Outcomes from Scope 2 Technical Working Group Workshop, 10 November 2026, 2 pages, 82,575 bytes, workshop outcomes and not a published standard, SHA-256 e7f47f4763eb6b6bb3c664d82757defab146b0bcfe54d18ace588fa69e3f55b4",
+      "decision": "same-document",
+      "reason": "The new card holds the workshop outcomes overview cited by the key: title, date and document status match the bibliography.",
+      "action": "the key is now declared by sources/ghgprotocol/ghgp-s2-outcomes-2026.md; the 2 citations resolve to that card and stay uncovered because no page read is recorded yet. The earlier card sources/ghgp/ghgp-scope2-workshop-outcomes-2026.md is unchanged."
+    },
+    {
+      "key": "SBTI-CNZS-V2-TOR-2026",
+      "citations": 1,
+      "card": "sbti/sbti-cnzs-v2-tor-2026.md",
+      "card_key": "SBTI-CNZS-V2-TOR-2026",
+      "cited": "SBTi, Corporate Net-Zero Standard V2.0: Target Base Year Assessment, Third-Party Assurance, Inventory Basis and Target Implementation Criteria - Terms of Reference for proposed limited revisions, group exception, and partial temporary suspension, Draft for Public Comment, Version 1.0, December 2026 (corpus/reference/bibliography.md, line 163); the chapter cites the proposed partial temporary suspension of criterion CNZS-C7.1",
+      "card_document": "Corporate Net-Zero Standard V2.0 Terms of Reference, Draft for Public Comment, Version 1.0, December 2026, 44 pages, 1,017,743 bytes, SHA-256 3146f152ad46cd457236db2e6fa21e9a2c6d51ec5bfb101e526c8f98f9d9f731",
+      "decision": "same-document",
+      "reason": "The new card holds the public consultation Terms of Reference cited by the key: title, version and date match the bibliography.",
+      "action": "the key is now declared by sources/sbti/sbti-cnzs-v2-tor-2026.md; the citation resolves to that card and stays uncovered because no page read is recorded yet. The earlier card sources/sbti/sbti-cnzs-v2-consultation-tor-2026.md is unchanged."
+    },
+    {
+      "key": "EU-DC-RATING-2026",
+      "citations": 3,
+      "card": "eu/eu-dc-rating-2026.md",
+      "card_key": "EU-DC-RATING-2026",
+      "cited": "European Commission, Commission Delegated Regulation (EU) C(2026) 3472 final of 21 September 2026 supplementing Directive (EU) 2023/1791 and amending Commission Delegated Regulation (EU) 2024/1364 as regards a common Union rating scheme for data centres (corpus/reference/bibliography.md, line 128); the chapter cites the adoption date, the PUE and WUE classes in Annex I, and the entry-into-force rule in Article 7",
+      "card_document": "Commission Delegated Regulation C(2026) 3472 final of 21 September 2026: act PDF, 15 pages, 261,042 bytes, SHA-256 ef5fb45bd9d5e53a48e644cc251b1c945015981b4e2e8bd6227a144facacf95b; annexes PDF, 12 pages, 432,803 bytes, SHA-256 5c04e77384e20dd01f8cd701331c6752fadef0766529e0d47fcc9910555c3694; adopted 21 September 2026, not yet published in the Official Journal",
+      "decision": "same-document",
+      "reason": "The new card holds the Commission Delegated Regulation cited by the key: title, adopting body, adoption date and both PDFs match the bibliography.",
+      "action": "no change; the 3 citations stay uncovered because no page read is recorded in the card-check queue"
+    }
+  ],
+  "to_correct": []
+}

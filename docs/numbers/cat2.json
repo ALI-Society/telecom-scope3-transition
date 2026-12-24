@@ -1,0 +1,19 @@
+{
+  "chapter": "corpus/06-cat2-capital-goods.md",
+  "chapter_key": "S3-TEL-06",
+  "chapter_title": "Scope 3 Category 2: capital goods",
+  "checked_on": "2026-12-18",
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent.",
+  "page": {
+    "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
+    "heading": "No sourced number remains in the Category 2 chapter",
+    "kicker": "Numbers - Category 2",
+    "lede": "The worked example was built entirely on invented figures and has been removed. The chapter states Category 2 in named quantities; no sourced unit-bearing quantity remains.",
+    "note": "No row here rests on a document: the chapter prints no factor from a source, and says the factors are invented. The counts of sites, kilometres and cubic metres carry no unit of their own and sit in the formulas.",
+    "title": "Category 2: every number, autonomous or derived - Scope 3 in Telecommunications"
+  },
+  "require_page_line": true,
+  "rows": [],
+  "schema_version": "1.0"
+}

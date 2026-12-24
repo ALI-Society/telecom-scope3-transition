@@ -1,0 +1,2165 @@
+{
+ "counts": {
+  "pages_fetched": 34,
+  "ids_on_pages": 143,
+  "row_ids_on_pages": 0,
+  "row_links": 75,
+  "internal_row_links": 0,
+  "pages_with_row_links": 8,
+  "resolve_on_site": 0,
+  "missing_id_on_site": 0,
+  "destination_not_on_site": 75,
+  "resolve_at_destination": 75,
+  "missing_id_at_destination": 0,
+  "row_in_register": 75,
+  "publication_gaps": 75,
+  "register_errors": 0
+ },
+ "links": [
+  {
+   "page": "numbers-bib.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-bib-02",
+   "id": "bib-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/bib.json",
+   "register_value": "100",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dt-01",
+   "id": "dt-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "10141734",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dt-02",
+   "id": "dt-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "9733536",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dt-03",
+   "id": "dt-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "3979565",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dt-04",
+   "id": "dt-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "4002218",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dt-05",
+   "id": "dt-05",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "3736800",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vod-01",
+   "id": "vod-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "6.61",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-01",
+   "id": "tef-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1036537",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-02",
+   "id": "tef-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "721983",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-03",
+   "id": "tef-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "705207",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-04",
+   "id": "tef-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "35060",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-05",
+   "id": "tef-05",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2005643",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tef-06",
+   "id": "tef-06",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "17830",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-ora-01",
+   "id": "ora-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1063777",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-ora-02",
+   "id": "ora-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1104385",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-ora-03",
+   "id": "ora-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1025455",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-01",
+   "id": "tim-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2025399.85",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-02",
+   "id": "tim-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2170925.37",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-03",
+   "id": "tim-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "350081",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-04",
+   "id": "tim-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "302249",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-05",
+   "id": "tim-05",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "31853",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-06",
+   "id": "tim-06",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "408430.773",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-07",
+   "id": "tim-07",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "408430773",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-tim-08",
+   "id": "tim-08",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "408431",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-att-04",
+   "id": "att-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "7831938",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-01",
+   "id": "vz-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "3511076",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-02",
+   "id": "vz-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "3596917",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-03",
+   "id": "vz-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "3335994",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-04",
+   "id": "vz-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "18189022",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-05",
+   "id": "vz-05",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "11999234",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-06",
+   "id": "vz-06",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1162229",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vz-07",
+   "id": "vz-07",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "13161463",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-01",
+   "id": "cx-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "456936",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-02",
+   "id": "cx-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "346207",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-03",
+   "id": "cx-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "414708.87",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-04",
+   "id": "cx-04",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "297577.28",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-05",
+   "id": "cx-05",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "331703",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-06",
+   "id": "cx-06",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "803745",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-07",
+   "id": "cx-07",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "824286",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cx-08",
+   "id": "cx-08",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "288926",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-01",
+   "id": "eq-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2536000",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-02",
+   "id": "eq-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2482200",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-03",
+   "id": "eq-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "2478700",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-07",
+   "id": "eq-07",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "273970",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-08",
+   "id": "eq-08",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "273263",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-09",
+   "id": "eq-09",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "264179",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-11",
+   "id": "eq-11",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1715200",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-12",
+   "id": "eq-12",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1441900",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-13",
+   "id": "eq-13",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "30161",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-14",
+   "id": "eq-14",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "234018",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-15",
+   "id": "eq-15",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1623917",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-16",
+   "id": "eq-16",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "1888096",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-company-cards.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-eq-18",
+   "id": "eq-18",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/company-data-cards.json",
+   "register_value": "100",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-data-centres.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dc-01",
+   "id": "dc-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/data-centres.json",
+   "register_value": "415",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-data-centres.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-dc-02",
+   "id": "dc-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/data-centres.json",
+   "register_value": "945",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-net12.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-c12-01",
+   "id": "c12-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/net12.json",
+   "register_value": "300",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-58",
+   "id": "cr-58",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "11.0",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-59",
+   "id": "cr-59",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "2.0",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-60",
+   "id": "cr-60",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "1.9",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-61",
+   "id": "cr-61",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "0.5",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-62",
+   "id": "cr-62",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "53.1",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-63",
+   "id": "cr-63",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "1421442",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-64",
+   "id": "cr-64",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "113801",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-cr-82",
+   "id": "cr-82",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/calculation-recipes.json",
+   "register_value": "12.5",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-renewables.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-rn-01",
+   "id": "rn-01",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/renewables.json",
+   "register_value": "54",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-02",
+   "id": "vr-02",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "0.14396",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-12",
+   "id": "vr-12",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "290",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-13",
+   "id": "vr-13",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "300",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-14",
+   "id": "vr-14",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "54",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-15",
+   "id": "vr-15",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "415",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-16",
+   "id": "vr-16",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "945",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-18",
+   "id": "vr-18",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "273970",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-19",
+   "id": "vr-19",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "273263",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers-verification.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-vr-20",
+   "id": "vr-20",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/verification.json",
+   "register_value": "264179",
+   "outcome": "publication gap"
+  },
+  {
+   "page": "numbers.html",
+   "href": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md#user-content-row-ef-03",
+   "id": "ef-03",
+   "destination_anchor": true,
+   "site_anchor": false,
+   "register_file": "docs/numbers/emission-factors.json",
+   "register_value": "0.14396",
+   "outcome": "publication gap"
+  }
+ ],
+ "served": {
+  "checked_on": "2026-12-11",
+  "url": "https://avvohacker.github.io/telecom-scope3-transition/rows.html",
+  "counts": {
+   "rows_page_status": "200",
+   "rows_page_bytes": 35809,
+   "rows_page_sha256": "e02ec05f1dd4f9cffb7e27bb388253cf7f3f7c9e7897f7b1ed4be94143735972",
+   "rows_page_identical_to_local": true,
+   "ids_on_served_page": 163,
+   "ids_in_local_file": 163,
+   "anchors_checked": 75,
+   "holds": 75,
+   "missing": 0,
+   "wrong_row": 0,
+   "elements_present": 75,
+   "browser_fragment_holds": 163,
+   "browser_fragment_attempts": 163,
+   "origin_pages": 8,
+   "origin_pages_identical": 8,
+   "link_targets_answered": 75
+  },
+  "anchors": [
+   {
+    "page": "numbers-bib.html",
+    "id": "bib-02",
+    "anchor": "row-bib-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "dt-01",
+    "anchor": "row-dt-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "dt-02",
+    "anchor": "row-dt-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "dt-03",
+    "anchor": "row-dt-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "dt-04",
+    "anchor": "row-dt-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "dt-05",
+    "anchor": "row-dt-05",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vod-01",
+    "anchor": "row-vod-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-01",
+    "anchor": "row-tef-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-02",
+    "anchor": "row-tef-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-03",
+    "anchor": "row-tef-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-04",
+    "anchor": "row-tef-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-05",
+    "anchor": "row-tef-05",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tef-06",
+    "anchor": "row-tef-06",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "ora-01",
+    "anchor": "row-ora-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "ora-02",
+    "anchor": "row-ora-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "ora-03",
+    "anchor": "row-ora-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-01",
+    "anchor": "row-tim-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-02",
+    "anchor": "row-tim-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-03",
+    "anchor": "row-tim-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-04",
+    "anchor": "row-tim-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-05",
+    "anchor": "row-tim-05",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-06",
+    "anchor": "row-tim-06",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-07",
+    "anchor": "row-tim-07",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "tim-08",
+    "anchor": "row-tim-08",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "att-04",
+    "anchor": "row-att-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-01",
+    "anchor": "row-vz-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-02",
+    "anchor": "row-vz-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-03",
+    "anchor": "row-vz-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-04",
+    "anchor": "row-vz-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-05",
+    "anchor": "row-vz-05",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-06",
+    "anchor": "row-vz-06",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "vz-07",
+    "anchor": "row-vz-07",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-01",
+    "anchor": "row-cx-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-02",
+    "anchor": "row-cx-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-03",
+    "anchor": "row-cx-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-04",
+    "anchor": "row-cx-04",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-05",
+    "anchor": "row-cx-05",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-06",
+    "anchor": "row-cx-06",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-07",
+    "anchor": "row-cx-07",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "cx-08",
+    "anchor": "row-cx-08",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-01",
+    "anchor": "row-eq-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-02",
+    "anchor": "row-eq-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-03",
+    "anchor": "row-eq-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-07",
+    "anchor": "row-eq-07",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-08",
+    "anchor": "row-eq-08",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-09",
+    "anchor": "row-eq-09",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-11",
+    "anchor": "row-eq-11",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-12",
+    "anchor": "row-eq-12",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-13",
+    "anchor": "row-eq-13",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-14",
+    "anchor": "row-eq-14",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-15",
+    "anchor": "row-eq-15",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-16",
+    "anchor": "row-eq-16",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-company-cards.html",
+    "id": "eq-18",
+    "anchor": "row-eq-18",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-data-centres.html",
+    "id": "dc-01",
+    "anchor": "row-dc-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-data-centres.html",
+    "id": "dc-02",
+    "anchor": "row-dc-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-net12.html",
+    "id": "c12-01",
+    "anchor": "row-c12-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-58",
+    "anchor": "row-cr-58",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-59",
+    "anchor": "row-cr-59",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-60",
+    "anchor": "row-cr-60",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-61",
+    "anchor": "row-cr-61",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-62",
+    "anchor": "row-cr-62",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-63",
+    "anchor": "row-cr-63",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-64",
+    "anchor": "row-cr-64",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-recipes.html",
+    "id": "cr-82",
+    "anchor": "row-cr-82",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-renewables.html",
+    "id": "rn-01",
+    "anchor": "row-rn-01",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-02",
+    "anchor": "row-vr-02",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-12",
+    "anchor": "row-vr-12",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-13",
+    "anchor": "row-vr-13",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-14",
+    "anchor": "row-vr-14",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-15",
+    "anchor": "row-vr-15",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-16",
+    "anchor": "row-vr-16",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-18",
+    "anchor": "row-vr-18",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-19",
+    "anchor": "row-vr-19",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers-verification.html",
+    "id": "vr-20",
+    "anchor": "row-vr-20",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   },
+   {
+    "page": "numbers.html",
+    "id": "ef-03",
+    "anchor": "row-ef-03",
+    "served_element": true,
+    "row_matches_card": true,
+    "origin_page_status": "200",
+    "origin_page_href_present": true,
+    "link_target": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md",
+    "link_target_status": "200",
+    "verdict": "holds"
+   }
+  ],
+  "retarget": {
+   "checked_on": "2026-12-11",
+   "target_form": "rows.html#row-<id>",
+   "relative_path_from": "docs/<page>.html",
+   "relative_path_to": "docs/rows.html",
+   "links_changed": 75,
+   "pages": 8,
+   "old_fragment_form": "#user-content-row-<id>",
+   "old_fragments_left": 0,
+   "browser": {
+    "engine": "Chromium 160 (headless), Playwright",
+    "served_from": "docs/ served over HTTP on 127.0.0.1:3001",
+    "clicked": 75,
+    "landed_on_tr": 75,
+    "off_site": 0,
+    "wrong_row": 0,
+    "missing": 0
+   },
+   "links": [
+    {
+     "page": "numbers-bib.html",
+     "href": "rows.html#row-bib-02",
+     "anchor": "row-bib-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-01",
+     "anchor": "row-dt-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-02",
+     "anchor": "row-dt-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-03",
+     "anchor": "row-dt-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-04",
+     "anchor": "row-dt-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-05",
+     "anchor": "row-dt-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vod-01",
+     "anchor": "row-vod-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-01",
+     "anchor": "row-tef-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-02",
+     "anchor": "row-tef-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-03",
+     "anchor": "row-tef-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-04",
+     "anchor": "row-tef-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-05",
+     "anchor": "row-tef-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-06",
+     "anchor": "row-tef-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-01",
+     "anchor": "row-ora-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-02",
+     "anchor": "row-ora-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-03",
+     "anchor": "row-ora-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-01",
+     "anchor": "row-tim-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-02",
+     "anchor": "row-tim-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-03",
+     "anchor": "row-tim-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-04",
+     "anchor": "row-tim-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-05",
+     "anchor": "row-tim-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-06",
+     "anchor": "row-tim-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-07",
+     "anchor": "row-tim-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-08",
+     "anchor": "row-tim-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-att-04",
+     "anchor": "row-att-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-01",
+     "anchor": "row-vz-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-02",
+     "anchor": "row-vz-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-03",
+     "anchor": "row-vz-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-04",
+     "anchor": "row-vz-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-05",
+     "anchor": "row-vz-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-06",
+     "anchor": "row-vz-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-07",
+     "anchor": "row-vz-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-01",
+     "anchor": "row-cx-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-02",
+     "anchor": "row-cx-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-03",
+     "anchor": "row-cx-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-04",
+     "anchor": "row-cx-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-05",
+     "anchor": "row-cx-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-06",
+     "anchor": "row-cx-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-07",
+     "anchor": "row-cx-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-08",
+     "anchor": "row-cx-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-01",
+     "anchor": "row-eq-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-02",
+     "anchor": "row-eq-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-03",
+     "anchor": "row-eq-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-07",
+     "anchor": "row-eq-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-08",
+     "anchor": "row-eq-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-09",
+     "anchor": "row-eq-09",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-11",
+     "anchor": "row-eq-11",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-12",
+     "anchor": "row-eq-12",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-13",
+     "anchor": "row-eq-13",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-14",
+     "anchor": "row-eq-14",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-15",
+     "anchor": "row-eq-15",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-16",
+     "anchor": "row-eq-16",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-18",
+     "anchor": "row-eq-18",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-data-centres.html",
+     "href": "rows.html#row-dc-01",
+     "anchor": "row-dc-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-data-centres.html",
+     "href": "rows.html#row-dc-02",
+     "anchor": "row-dc-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-net12.html",
+     "href": "rows.html#row-c12-01",
+     "anchor": "row-c12-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-58",
+     "anchor": "row-cr-58",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-59",
+     "anchor": "row-cr-59",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-60",
+     "anchor": "row-cr-60",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-61",
+     "anchor": "row-cr-61",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-62",
+     "anchor": "row-cr-62",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-63",
+     "anchor": "row-cr-63",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-64",
+     "anchor": "row-cr-64",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-82",
+     "anchor": "row-cr-82",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-renewables.html",
+     "href": "rows.html#row-rn-01",
+     "anchor": "row-rn-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-02",
+     "anchor": "row-vr-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-12",
+     "anchor": "row-vr-12",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-13",
+     "anchor": "row-vr-13",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-14",
+     "anchor": "row-vr-14",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-15",
+     "anchor": "row-vr-15",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-16",
+     "anchor": "row-vr-16",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-18",
+     "anchor": "row-vr-18",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-19",
+     "anchor": "row-vr-19",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-20",
+     "anchor": "row-vr-20",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers.html",
+     "href": "rows.html#row-ef-03",
+     "anchor": "row-ef-03",
+     "landed_on_tr": true
+    }
+   ]
+  }
+ }
+}

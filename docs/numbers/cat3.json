@@ -1,0 +1,69 @@
+{
+  "chapter": "corpus/07-cat3-fuel-energy-related.md",
+  "chapter_key": "S3-TEL-07",
+  "chapter_title": "Scope 3 Category 3: fuel- and energy-related activities",
+  "checked_on": "2026-12-18",
+  "page": {
+    "context": "against the DESNZ 2026 conversion factors, held by card <code>desnz-2026</code>",
+    "heading": "Every sourced number of the Category 3 chapter",
+    "kicker": "Numbers - Category 3",
+    "lede": "Three factors come from the DESNZ 2026 workbook and are named by worksheet and cell. The illustrative volumes and their results have been removed; the factors remain for the reporting year's metered activity.",
+    "note": "A factor that sits in a cell is located by worksheet and cell, which is more exact than a page line; the three factors are read out of the workbook by the tool at check time. The invented inputs carry no locator, and the page says so.",
+    "title": "Category 3: every number, autonomous or derived - Scope 3 in Telecommunications"
+  },
+  "require_page_line": true,
+  "rows": [
+    {
+      "card": "desnz-2026",
+      "cell": "E19",
+      "corpus_text": "0.03682 kgCO2e",
+      "corpus_value": "0.03682",
+      "file": ".verify/desnz-2026.xlsx",
+      "id": "c3-01",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19",
+      "round": 5,
+      "row_label": "WTT factor for UK electricity, 2026",
+      "sheet": "WTT- UK electricity",
+      "source_value": "0.03682",
+      "unit": "kgCO2e per kWh",
+      "verdict": "matches"
+    },
+    {
+      "card": "desnz-2026",
+      "cell": "E22",
+      "corpus_text": "0.01299 kgCO2e",
+      "corpus_value": "0.01299",
+      "file": ".verify/desnz-2026.xlsx",
+      "id": "c3-02",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22",
+      "round": 5,
+      "row_label": "Transmission and distribution loss factor, 2026",
+      "sheet": "Transmission and distribution",
+      "source_value": "0.01299",
+      "unit": "kgCO2e per kWh",
+      "verdict": "matches"
+    },
+    {
+      "card": "desnz-2026",
+      "cell": "D71",
+      "corpus_text": "0.61101 kgCO2e",
+      "corpus_value": "0.61101",
+      "file": ".verify/desnz-2026.xlsx",
+      "id": "c3-03",
+      "kind": "source",
+      "origin": "autonomous",
+      "page": "DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71",
+      "round": 5,
+      "row_label": "WTT factor for diesel, average biofuel blend, 2026",
+      "sheet": "WTT- fuels",
+      "source_value": "0.61101",
+      "unit": "kgCO2e per litre",
+      "verdict": "matches"
+    }
+  ],
+  "schema_version": "1.0"
+}

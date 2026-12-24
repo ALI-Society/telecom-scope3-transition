@@ -1,0 +1,37 @@
+{
+  "value_cards": [
+    "telenor-2025",
+    "telia-ar-2025",
+    "tele2-2025",
+    "kddi-2025",
+    "chunghwa-2025",
+    "desnz-2026",
+    "american-tower-energy-ghg-data-supplement-2025",
+    "att-ghg-2025",
+    "cellnex-2025",
+    "desnz-2026-methodology",
+    "dt-ar-2024",
+    "dt-ar-2025",
+    "equinix-2025",
+    "equinix-report-2025",
+    "gsma-mnz-2025",
+    "gsma-mnz-2026",
+    "iea-energy-ai",
+    "telefonica-ar-2023",
+    "telefonica-ar-2025",
+    "telefonica-cdp-climate-response-2026",
+    "telekom-cdp-climate-response-2025",
+    "telekom-climate-transition-plan-2025",
+    "tim-ar-2024",
+    "tim-ar-2025",
+    "tim-sr-2023",
+    "verizon-2024",
+    "verizon-2025",
+    "vodafone-cdp-climate-response-2025"
+  ],
+  "ocr_cards": [
+    "orange-urd-2025",
+    "cellnex-2024"
+  ],
+  "ocr_note": "Seven image-only rows were read with RapidOCR 2026-12-10: Orange URD 2025 PDF page 383 (ora-01..03) and Cellnex 2024 PDF pages 185-187 (cx-01..04). The OCR text keeps the page markers and every verdict has the -ocr suffix. cellnex-2024 and orange-urd-2025 are the two OCR cards."
+}
