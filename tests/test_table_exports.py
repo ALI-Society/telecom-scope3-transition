@@ -26,6 +26,7 @@ package. The three total rows in the corpus are the illustrative E1-8 tables in
 from __future__ import annotations
 
 import fnmatch
+import hashlib
 import json
 import re
 import unittest
@@ -157,6 +158,25 @@ TOTALS: dict[tuple[str, int], TotalSpec] = {}
 
 
 class TableExportContractTest(unittest.TestCase):
+    def test_export_hashes_cover_the_canonical_sources_and_csv(self):
+        paths = {
+            "source": "corpus/reference/verification.md",
+            "company_data_cards": "corpus/reference/company-data-cards.md",
+            "bibliography": "corpus/reference/bibliography.md",
+            "csv": "dist/tables.csv",
+        }
+        hashes = {}
+        for key, path in paths.items():
+            with self.subTest(path=path):
+                hashes[path] = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
+                self.assertEqual(self.export[key]["path"], path)
+                self.assertEqual(self.export[key]["sha256"], hashes[path], path)
+        hashes["dist/tables.json"] = hashlib.sha256(EXPORT.read_bytes()).hexdigest()
+        self.assertCountEqual(
+            (EXPORT.parent / "tables.sha256").read_text().splitlines(),
+            [f"{digest}  {path}" for path, digest in hashes.items()],
+        )
+
     @classmethod
     def setUpClass(cls) -> None:
         cls.tables: list[Table] = []

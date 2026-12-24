@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the site's export links match the versioned snapshot.
+"""Verify the snapshot bytes, checksum inventory, full text and export links.
 
 The JSON-LD Dataset block in docs/corpus.html and the links in docs/llms.txt
 must list exactly the files in docs/dist/<version>/. The check extracts the
@@ -14,6 +14,7 @@ The script uses only the Python standard library.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -21,9 +22,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "dist" / "manifest.json"
-CORPUS_HTML = ROOT / "docs" / "corpus.html"
-LLMS_TXT = ROOT / "docs" / "llms.txt"
+EXPORTS = (
+    "corpus.jsonl", "manifest.json", "routing.json", "bibliography.json",
+    "corrections.json", "corpus.md", "tables.csv", "tables.json",
+    "tables.schema.json", "tables.sha256", "corpus.schema.json",
+)
 
 JSONLD_PATTERN = re.compile(
     r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL
@@ -52,6 +55,8 @@ def jsonld_names(html: str, version: str) -> list[str]:
     if len(blocks) != 1:
         raise ValueError(f"expected one JSON-LD block, found {len(blocks)}")
     data = json.loads(blocks[0])
+    if not isinstance(data, dict):
+        raise ValueError("JSON-LD block is not an object")
     distribution = data.get("distribution")
     if not isinstance(distribution, list) or not distribution:
         raise ValueError("JSON-LD block has no distribution list")
@@ -94,41 +99,83 @@ def report(source: str, names: list[str], files: set[str], version: str) -> list
     return errors
 
 
+def checksum_errors(snapshot: Path, digests: dict[str, str]) -> list[str]:
+    """Require one checksum per expected export. Never open paths from the list."""
+    path = snapshot / "checksums.sha256"
+    label = path.relative_to(ROOT)
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeError) as exc:
+        return [f"{label}: {exc}"]
+
+    errors = []
+    expected = {str((snapshot / name).relative_to(ROOT)) for name in EXPORTS}
+    seen = set()
+    for number, line in enumerate(lines, 1):
+        match = re.fullmatch(r"([0-9a-f]{64})  (.+)", line)
+        if not match:
+            errors.append(f"{label}:{number}: invalid checksum entry")
+            continue
+        digest, name = match.groups()
+        if name not in expected:
+            errors.append(f"{label}:{number}: unexpected path {name}")
+        elif name in seen:
+            errors.append(f"{label}:{number}: duplicate path {name}")
+        elif name in digests and digest != digests[name]:
+            errors.append(f"{label}:{number}: SHA-256 mismatch for {name}")
+        seen.add(name)
+    for name in sorted(expected - seen):
+        errors.append(f"{label}: missing checksum for {name}")
+    return errors
+
+
+def snapshot_errors(snapshot: Path) -> list[str]:
+    errors = []
+    digests = {}
+    for name in EXPORTS:
+        target = snapshot / name
+        try:
+            data = target.read_bytes()
+            digests[str(target.relative_to(ROOT))] = hashlib.sha256(data).hexdigest()
+            if (ROOT / "dist" / name).read_bytes() != data:
+                errors.append(f"dist/{name} differs from {target.relative_to(ROOT)}")
+        except OSError as exc:
+            errors.append(str(exc))
+    try:
+        if (ROOT / "dist/corpus.md").read_bytes() != (ROOT / "docs/llms-full.txt").read_bytes():
+            errors.append("dist/corpus.md differs from docs/llms-full.txt")
+    except OSError as exc:
+        errors.append(str(exc))
+    errors.extend(checksum_errors(snapshot, digests))
+    return errors
+
+
 def main() -> int:
     try:
-        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        version = "v" + str(manifest["corpus_version"])
+        manifest = json.loads((ROOT / "dist/manifest.json").read_text(encoding="utf-8"))
+        version = "v" + manifest["corpus_version"]
+        if not re.fullmatch(r"v[0-9]+(?:\.[0-9]+)+", version):
+            raise ValueError(f"invalid corpus version {version!r}")
     except (OSError, KeyError, TypeError, ValueError) as exc:
         print(f"ERROR: dist/manifest.json: {exc}", file=sys.stderr)
         return 1
 
     snapshot = ROOT / "docs" / "dist" / version
-    if not snapshot.is_dir():
-        print(
-            f"ERROR: missing snapshot directory {snapshot.relative_to(ROOT)}",
-            file=sys.stderr,
-        )
-        return 1
-    files = {path.name for path in snapshot.iterdir() if path.is_file()}
-    if not files:
-        print(f"ERROR: no files in {snapshot.relative_to(ROOT)}", file=sys.stderr)
+    try:
+        files = {path.name for path in snapshot.iterdir() if path.is_file()}
+    except OSError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
         return 1
 
-    errors = []
-    try:
-        jsonld = jsonld_names(CORPUS_HTML.read_text(encoding="utf-8"), version)
-    except (OSError, ValueError) as exc:
-        errors.append(f"docs/corpus.html: {exc}")
-        jsonld = []
-    try:
-        llms_links = llms_names(LLMS_TXT.read_text(encoding="utf-8"), version)
-    except (OSError, ValueError) as exc:
-        errors.append(f"docs/llms.txt: {exc}")
-        llms_links = []
-
-    if not errors:
-        errors.extend(report("docs/corpus.html JSON-LD", jsonld, files, version))
-        errors.extend(report("docs/llms.txt", llms_links, files, version))
+    errors = snapshot_errors(snapshot)
+    for extra in sorted(files - set(EXPORTS) - {"checksums.sha256"}):
+        errors.append(f"unexpected export in docs/dist/{version}/: {extra}")
+    for path, parse in (("docs/corpus.html", jsonld_names), ("docs/llms.txt", llms_names)):
+        try:
+            names = parse((ROOT / path).read_text(encoding="utf-8"), version)
+            errors.extend(report(path, names, files, version))
+        except (OSError, ValueError) as exc:
+            errors.append(f"{path}: {exc}")
 
     if errors:
         for error in errors:
@@ -137,7 +184,7 @@ def main() -> int:
         return 1
 
     print(
-        f"OK: JSON-LD and llms.txt list the {len(files)} exports in "
+        f"OK: export bytes, checksums, full text and both link lists match "
         f"docs/dist/{version}/."
     )
     return 0

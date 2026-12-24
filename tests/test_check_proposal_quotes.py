@@ -123,7 +123,7 @@ class PunctuationMatchTest(unittest.TestCase):
 
 
 class CheckerCliTest(unittest.TestCase):
-    def run_sheet(self, page_text, passage):
+    def run_sheet(self, page_text, passage, *flags):
         sheet = (
             "| ID | Location | Exiting text | Entering text | SHA-256 (exiting) | "
             "SHA-256 (entering) | Kind | Source passage (verbatim, with page) |\n"
@@ -145,8 +145,27 @@ class CheckerCliTest(unittest.TestCase):
             sheet_path = Path(tmp) / "sheet.md"
             sheet_path.write_text(sheet, encoding="utf-8")
             with contextlib.redirect_stdout(out):
-                rc = checker.main(["--sheet", str(sheet_path), "--check"])
+                rc = checker.main(["--sheet", str(sheet_path), "--check", *flags])
         return rc, out.getvalue()
+
+    def test_summary_preserves_failed_check_status(self):
+        rc, out = self.run_sheet("Unrelated text.", "Quoted words. (p. 5)", "--summary")
+        self.assertIn("Waiting: 1", out)
+        self.assertEqual(rc, 1, out)
+
+    def test_match_on_wrong_page_stays_open(self):
+        rc, out = self.run_sheet("Quoted words.", "Quoted words. (p. 9)")
+        self.assertIn("Found on another page: 1", out)
+        self.assertEqual(rc, 1, out)
+
+    def test_empty_or_truncated_sheet_cannot_pass(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sheet.md"
+            for text in ("", "| 17 | missing columns |"):
+                with self.subTest(text=text), contextlib.redirect_stdout(io.StringIO()), \
+                        contextlib.redirect_stderr(io.StringIO()):
+                    path.write_text(text)
+                    self.assertEqual(checker.main(["--sheet", str(path), "--check"]), 1)
 
     def test_exact_match_with_pdf_line_break_is_found(self):
         rc, out = self.run_sheet(

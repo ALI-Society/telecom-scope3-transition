@@ -8,18 +8,20 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
+failed_checks=()
+
 run_check() {
   local label="$1"
   shift
   local start end rc
   start=$(date +%s)
-  set +e
-  "$@"
-  rc=$?
-  set -e
+  rc=0
+  "$@" || rc=$?
   end=$(date +%s)
   echo "CHECK: ${label} — exit ${rc} — $((end - start))s"
-  return "${rc}"
+  if (( rc != 0 )); then
+    failed_checks+=("$label (exit $rc)")
+  fi
 }
 
 # --- corpus and site structure ---
@@ -77,8 +79,15 @@ run_check "coverage table numbers" python3 tools/check_numbers.py --check --cove
 run_check "substitution page numbers" python3 tools/check_numbers.py --check --substitutions docs/substitutions.html
 run_check "numeric value inventory" python3 tools/inventory_numbers.py --check
 run_check "numeric values vs sources" python3 tools/verify_values.py --text-dir .verify/text --check
-run_check "versioned site exports" bash -c 'python3 tools/check_site_exports.py; version=$(python3 -c "import json; print(\"v\" + json.load(open(\"dist/manifest.json\"))[\"corpus_version\"])"); for file in corpus.jsonl manifest.json routing.json bibliography.json corrections.json corpus.md tables.csv tables.json tables.schema.json tables.sha256 corpus.schema.json; do cmp "dist/$file" "docs/dist/$version/$file"; done; cmp dist/corpus.md docs/llms-full.txt; sha256sum -c "docs/dist/$version/checksums.sha256"'
+run_check "versioned site exports" python3 tools/check_site_exports.py
 
 # --- unit tests ---
 run_check "Python unit tests" python3 -m unittest discover -s tests -p 'test_*.py'
 run_check "Node unit tests" node --test "tests/**/*.js"
+
+# Report every independent failure, even if later checks succeed.
+if (( ${#failed_checks[@]} )); then
+  printf 'Offline checks failed (%d):\n' "${#failed_checks[@]}" >&2
+  printf '  %s\n' "${failed_checks[@]}" >&2
+  exit 1
+fi

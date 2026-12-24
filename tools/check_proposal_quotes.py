@@ -58,6 +58,11 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
+if __package__:
+    from .proposal_rows import proposals
+else:
+    from proposal_rows import proposals
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SHEET = ROOT / "docs/reports/proposal-sheet.md"
 
@@ -1242,21 +1247,11 @@ def main(argv=None) -> int:
     sheet_path = Path(args.sheet)
     if not sheet_path.is_absolute():
         sheet_path = (ROOT / sheet_path).resolve()
-    rows: list[dict] = []
-    for line in sheet_path.read_text(encoding="utf-8").splitlines():
-        if not line.startswith("| ") or line.startswith("| ID") or line.startswith("|---"):
-            continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) < 8 or not cells[0].isdigit():
-            continue
-        rows.append(
-            {
-                "id": cells[0],
-                "exiting": cells[2],
-                "entering": cells[3],
-                "passage": cells[7],
-            }
-        )
+    try:
+        rows = proposals(sheet_path)
+    except (ValueError, OSError) as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
 
     cache: dict[Path, list[ArchivePage]] = {}
     results: list[dict] = []
@@ -1355,13 +1350,8 @@ def main(argv=None) -> int:
             "passage_to_decide",
         )
     }
+    unresolved = len(results) - counts["at"]
     if args.summary:
-        waiting = (
-            counts["different_punctuation"]
-            + counts["not_found"]
-            + counts["source_unreadable"]
-            + counts["passage_to_decide"]
-        )
         print(f"Proposals: {len(results)}")
         print(f"Found at named page: {counts['at']}")
         print(f"Found on another page: {counts['moved']}")
@@ -1369,8 +1359,8 @@ def main(argv=None) -> int:
         print(f"Not found: {counts['not_found']}")
         print(f"Source unreadable: {counts['source_unreadable']}")
         print(f"Passage to decide: {counts['passage_to_decide']}")
-        print(f"Waiting: {waiting}")
-        return 0
+        print(f"Waiting: {unresolved}")
+        return int(args.check and unresolved > 0)
 
     no_text_ids = [
         r["row"]["id"]
@@ -1474,15 +1464,9 @@ def main(argv=None) -> int:
 
     if args.check:
         print()
-        unresolved = (
-            counts["different_punctuation"]
-            + counts["not_found"]
-            + counts["source_unreadable"]
-            + counts["passage_to_decide"]
-        )
         if unresolved > 0:
             print(
-                f"FAIL: {counts['not_found']} not found, "
+                f"FAIL: {counts['not_found']} not found, {counts['moved']} on another page, "
                 f"{counts['different_punctuation']} with different punctuation, "
                 f"{counts['source_unreadable']} source unreadable, "
                 f"{counts['passage_to_decide']} passage(s) to decide."
