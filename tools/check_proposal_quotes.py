@@ -1351,6 +1351,11 @@ def main(argv=None) -> int:
         )
     }
     unresolved = len(results) - counts["at"]
+    no_text_sources = []
+    for key in sorted(all_cited_keys):
+        if not source_files_for_key(key):
+            no_text_sources.append((key.upper(), sorted(all_cited_keys[key], key=int)))
+
     if args.summary:
         print(f"Proposals: {len(results)}")
         print(f"Found at named page: {counts['at']}")
@@ -1360,18 +1365,15 @@ def main(argv=None) -> int:
         print(f"Source unreadable: {counts['source_unreadable']}")
         print(f"Passage to decide: {counts['passage_to_decide']}")
         print(f"Waiting: {unresolved}")
-        return int(args.check and unresolved > 0)
+        if no_text_sources:
+            print("PENDING: no text for " + ", ".join(key for key, _ in no_text_sources))
+        return (1 if unresolved else 2 if no_text_sources else 0) if args.check else 0
 
     no_text_ids = [
         r["row"]["id"]
         for r in results
         if r["units"] and all(u["result"].status == "no_text" for u in r["units"])
     ]
-
-    no_text_sources = []
-    for key in sorted(all_cited_keys):
-        if not source_files_for_key(key):
-            no_text_sources.append((key.upper(), sorted(all_cited_keys[key], key=int)))
 
     print(f"Proposal quote check — {sheet_path.relative_to(ROOT) if sheet_path.is_relative_to(ROOT) else sheet_path}")
     no_named_page = sum(
@@ -1472,6 +1474,9 @@ def main(argv=None) -> int:
                 f"{counts['passage_to_decide']} passage(s) to decide."
             )
             return 1
+        if no_text_sources:
+            print("PENDING: matched passages do not verify the unavailable co-citations.")
+            return 2
         print("PASS: every checkable passage is found in its cited source.")
     return 0
 

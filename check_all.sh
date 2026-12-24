@@ -9,6 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 failed_checks=()
+pending_checks=()
 
 run_check() {
   local label="$1"
@@ -19,7 +20,9 @@ run_check() {
   "$@" || rc=$?
   end=$(date +%s)
   echo "CHECK: ${label} — exit ${rc} — $((end - start))s"
-  if (( rc != 0 )); then
+  if [[ "$label" == "proposal quotes" && "$rc" == 2 ]]; then
+    pending_checks+=("$label (exit $rc)")
+  elif (( rc != 0 )); then
     failed_checks+=("$label (exit $rc)")
   fi
 }
@@ -86,8 +89,15 @@ run_check "Python unit tests" python3 -m unittest discover -s tests -p 'test_*.p
 run_check "Node unit tests" node --test "tests/**/*.js"
 
 # Report every independent failure, even if later checks succeed.
+if (( ${#pending_checks[@]} )); then
+  printf 'Offline checks pending (%d):\n' "${#pending_checks[@]}" >&2
+  printf '  %s\n' "${pending_checks[@]}" >&2
+fi
 if (( ${#failed_checks[@]} )); then
   printf 'Offline checks failed (%d):\n' "${#failed_checks[@]}" >&2
   printf '  %s\n' "${failed_checks[@]}" >&2
   exit 1
+fi
+if (( ${#pending_checks[@]} )); then
+  exit 2
 fi

@@ -123,12 +123,13 @@ class PunctuationMatchTest(unittest.TestCase):
 
 
 class CheckerCliTest(unittest.TestCase):
-    def run_sheet(self, page_text, passage, *flags):
+    def run_sheet(self, page_text, passage, *flags, missing=False):
+        extra = "`[ISO-IEC-30134-2, §3.1.2]`" if missing else ""
         sheet = (
             "| ID | Location | Exiting text | Entering text | SHA-256 (exiting) | "
             "SHA-256 (entering) | Kind | Source passage (verbatim, with page) |\n"
             "|---:|---|---|---|---|---|---|---|\n"
-            f"| 1 | loc | old | new `[GHGP-S2, p. 5]` | x | y | mechanical | {passage} |\n"
+            f"| 1 | loc | old | new `[GHGP-S2, p. 5]` {extra} | x | y | mechanical | {passage} |\n"
         )
         page = checker.ArchivePage(
             printed=5,
@@ -139,7 +140,7 @@ class CheckerCliTest(unittest.TestCase):
         out = io.StringIO()
         with tempfile.TemporaryDirectory() as tmp, (
             mock.patch.object(
-                checker, "source_files_for_key", return_value=[page.source]
+                checker, "source_files_for_key", side_effect=lambda key: [] if "30134" in key else [page.source]
             )
         ), mock.patch.object(checker, "load_pages", return_value=[page]):
             sheet_path = Path(tmp) / "sheet.md"
@@ -147,6 +148,14 @@ class CheckerCliTest(unittest.TestCase):
             with contextlib.redirect_stdout(out):
                 rc = checker.main(["--sheet", str(sheet_path), "--check", *flags])
         return rc, out.getvalue()
+
+    def test_unavailable_secondary_source_is_pending_in_both_modes(self):
+        for flags in [(), ("--summary",)]:
+            rc, out = self.run_sheet("Quoted words.", "Quoted words. (p. 5)", *flags, missing=True)
+            self.assertEqual(rc, 2, out)
+            self.assertIn("PENDING", out)
+            rc, out = self.run_sheet("Other.", "Quoted words. (p. 5)", *flags, missing=True)
+            self.assertEqual(rc, 1, out)
 
     def test_summary_preserves_failed_check_status(self):
         rc, out = self.run_sheet("Unrelated text.", "Quoted words. (p. 5)", "--summary")
